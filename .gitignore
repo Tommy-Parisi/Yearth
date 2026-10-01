@@ -13,3 +13,6 @@ __pycache__/
 
 # OS
 .DS_Store
+
+# Local tool/session state
+.claude/
