@@ -1,20 +1,10 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import {
-    geoOrthographic,
-    geoPath,
-    geoGraticule10,
-    geoArea,
-    geoDistance,
-    geoContains,
-    geoCentroid,
-    type GeoPermissibleObjects,
-  } from 'd3-geo';
+  import { geoOrthographic, geoPath, geoGraticule10, geoContains, type GeoPermissibleObjects } from 'd3-geo';
   import { drag } from 'd3-drag';
   import { zoom } from 'd3-zoom';
-  import { select } from 'd3-selection';
-  import { feature, mesh } from 'topojson-client';
-  import polylabel from 'polylabel';
+  import { select, pointer } from 'd3-selection';
+  import { feature, mesh, neighbors } from 'topojson-client';
   import type { Topology, GeometryCollection } from 'topojson-specification';
 
   let { topoUrl }: { topoUrl: string } = $props();
@@ -22,180 +12,25 @@
   let canvas: HTMLCanvasElement;
   let container: HTMLDivElement;
 
+  let hoveredName: string | null = $state(null);
+  let tooltipX = $state(0);
+  let tooltipY = $state(0);
+
   const MIN_SCALE_FACTOR = 0.4;
   const MAX_SCALE_FACTOR = 12;
-  const LABEL_HORIZON_RADIANS = 1.4; // ~80°, keeps labels off the clipped edge
-  const LABEL_FONT_FAMILY = 'Georgia, "Times New Roman", Times, serif';
-  const LABEL_PROBE_SIZE = 100; // px used once to measure each name's font metrics
-  const LABEL_SHAPE_FRACTION = 0.6; // fraction of the country's equivalent-circle diameter a name may fill
-  const LABEL_MIN_SIZE = 8; // px; floor so true microstates still show something legible
-  const LABEL_MAX_SIZE = 48; // px; keeps a huge country's label from overlapping its neighbors' labels
 
-  // Natural Earth bundles a sovereign state's far-flung overseas territories
-  // into the same MultiPolygon as its mainland (French Guiana inside
-  // "France", Alaska/Hawaii inside "USA", Caribbean islands inside "the
-  // Netherlands"...). Using the whole thing for a centroid or width estimate
-  // drags the label toward those exclaves and wildly inflates the apparent
-  // size. Label placement should only ever look at the largest ring.
-  // Always returns a bare { type: 'Polygon', coordinates } — never the
-  // original Feature wrapper — so every caller can rely on .coordinates
-  // being present directly, regardless of whether the source geometry was
-  // already a single Polygon or a MultiPolygon.
-  function mainPolygonFeature(feature: { geometry?: unknown }): GeoPermissibleObjects {
-    const geometry = feature.geometry as
-      | { type: string; coordinates: number[][][] | number[][][][] }
-      | undefined;
-    if (!geometry) {
-      return { type: 'Polygon', coordinates: [] } as unknown as GeoPermissibleObjects;
-    }
-    if (geometry.type !== 'MultiPolygon') {
-      return { type: 'Polygon', coordinates: geometry.coordinates } as unknown as GeoPermissibleObjects;
-    }
-    const polygons = geometry.coordinates as number[][][][];
-    let bestRing = polygons[0];
-    let bestArea = -Infinity;
-    for (const polygonCoords of polygons) {
-      const candidate = { type: 'Polygon', coordinates: polygonCoords };
-      const a = geoArea(candidate as unknown as GeoPermissibleObjects);
-      if (a > bestArea) {
-        bestArea = a;
-        bestRing = polygonCoords;
-      }
-    }
-    return { type: 'Polygon', coordinates: bestRing } as unknown as GeoPermissibleObjects;
-  }
-
-  // polylabel's very first step is a flat min/max over the raw longitude
-  // numbers to build a bounding box. A ring that crosses the antimeridian
-  // (Russia: touches both -180 and +180) reads as spanning the entire
-  // globe, corrupting everything downstream. Unwrapping makes the ring's
-  // longitudes a continuous number line — e.g. ...,178, 179, 181, 183,...
-  // instead of jumping to -179 — matching the actual, much narrower extent.
-  function unwrapAntimeridian(ring: [number, number][]): [number, number][] {
-    let offset = 0;
-    let prevLon = ring[0][0];
-    return ring.map(([lon, lat]) => {
-      const delta = lon - prevLon;
-      if (delta > 180) offset -= 360;
-      else if (delta < -180) offset += 360;
-      prevLon = lon;
-      return [lon + offset, lat];
-    });
-  }
-
-  function wrapLongitude(lon: number): number {
-    return ((((lon + 180) % 360) + 360) % 360) - 180;
-  }
-
-  function distancePointToSegment(
-    p: [number, number],
-    a: [number, number],
-    b: [number, number],
-  ): number {
-    const dx = b[0] - a[0];
-    const dy = b[1] - a[1];
-    if (dx === 0 && dy === 0) return Math.hypot(p[0] - a[0], p[1] - a[1]);
-    const t = Math.max(0, Math.min(1, ((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / (dx * dx + dy * dy)));
-    return Math.hypot(p[0] - (a[0] + t * dx), p[1] - (a[1] + t * dy));
-  }
-
-  // How much room is actually available at this exact point — the distance
-  // to the nearest edge of any ring (exterior or a hole), in any direction.
-  // Used only as a last-resort fallback below: it's directionally blind, so
-  // a shape that's wide open above/below but pinched left/right right there
-  // (Norway's panhandle) still reads as "clear" by this measure even though
-  // horizontal text has nowhere to go. horizontalSpanAt is the real fix.
-  function clearanceAtPoint(point: [number, number], rings: [number, number][][]): number {
-    let min = Infinity;
-    for (const ring of rings) {
-      for (let i = 0; i < ring.length; i++) {
-        const d = distancePointToSegment(point, ring[i], ring[(i + 1) % ring.length]);
-        if (d < min) min = d;
-      }
-    }
-    return min;
-  }
-
-  // Every run of land at a given latitude — found the way a horizontal
-  // scanline fill works: collect every edge crossing of the line y, sort
-  // them, and the inside/outside intervals they produce alternate starting
-  // from "outside" at x = -Infinity, so every even-indexed gap is land.
-  function horizontalSpansAt(y: number, rings: [number, number][][]): { x0: number; x1: number }[] {
-    const crossings: number[] = [];
-    for (const ring of rings) {
-      for (let i = 0; i < ring.length; i++) {
-        const [ax, ay] = ring[i];
-        const [bx, by] = ring[(i + 1) % ring.length];
-        if (ay > y !== by > y) {
-          crossings.push(ax + ((y - ay) / (by - ay)) * (bx - ax));
-        }
-      }
-    }
-    crossings.sort((a, b) => a - b);
-    const spans: { x0: number; x1: number }[] = [];
-    for (let i = 0; i + 1 < crossings.length; i += 2) {
-      spans.push({ x0: crossings[i], x1: crossings[i + 1] });
-    }
-    return spans;
-  }
-
-  // The widest east-west run of land anywhere in the country — sampling
-  // latitudes from top to bottom like a stack of horizontal slices and
-  // keeping the widest one found. This is what a label actually needs
-  // (sideways room for horizontal text), which a single "center" point
-  // doesn't capture: geoCentroid or polylabel can easily land at a pinch
-  // in a crescent (Croatia) or a narrow N-S strip (Western Sahara) even
-  // though a wider row exists a short distance away.
-  function widestHorizontalRun(
-    rings: [number, number][][],
-  ): { x0: number; x1: number; y: number } | null {
-    let minLat = Infinity;
-    let maxLat = -Infinity;
-    for (const ring of rings) {
-      for (const [, lat] of ring) {
-        if (lat < minLat) minLat = lat;
-        if (lat > maxLat) maxLat = lat;
-      }
-    }
-    const SAMPLES = 40;
-    let best: { x0: number; x1: number; y: number } | null = null;
-    for (let i = 0; i <= SAMPLES; i++) {
-      const y = minLat + ((maxLat - minLat) * i) / SAMPLES;
-      for (const span of horizontalSpansAt(y, rings)) {
-        if (!best || span.x1 - span.x0 > best.x1 - best.x0) best = { ...span, y };
-      }
-    }
-    return best;
-  }
-
-  // Primary: the widest row of land in the whole country, sized to its real
-  // width — a label's size and position always describe the same patch of
-  // ground, by construction. Falls back to geoCentroid/polylabel plus an
-  // isotropic nearest-edge estimate only if the scanline search somehow
-  // finds nothing (a degenerate, zero-area ring).
-  function computeLabelPoint(mainland: GeoPermissibleObjects): {
-    point: [number, number];
-    radius: number;
-  } {
-    const coords = (mainland as unknown as { coordinates: [number, number][][] }).coordinates;
-    const unwrapped = coords.map(unwrapAntimeridian);
-    const run = widestHorizontalRun(unwrapped);
-    if (run) {
-      const point: [number, number] = [wrapLongitude((run.x0 + run.x1) / 2), run.y];
-      return { point, radius: ((run.x1 - run.x0) / 2) * (Math.PI / 180) };
-    }
-
-    const result = polylabel(unwrapped, 0.0001) as [number, number] & { distance: number };
-    const polylabelPoint: [number, number] = [wrapLongitude(result[0]), result[1]];
-    const centroidPoint = geoCentroid(mainland) as [number, number];
-    const point: [number, number] = geoContains(mainland, centroidPoint)
-      ? centroidPoint
-      : geoContains(mainland, polylabelPoint)
-        ? polylabelPoint
-        : centroidPoint;
-    const radiusDeg = Math.max(result.distance, clearanceAtPoint(point, unwrapped));
-    return { point, radius: Math.max(0, radiusDeg) * (Math.PI / 180) };
-  }
+  // A muted, old-atlas palette — same mid lightness/saturation band, spread
+  // across hue so adjacent countries (graph-colored below) read as clearly
+  // different regions without looking like a modern, saturated choropleth.
+  const COUNTRY_PALETTE = [
+    'hsl(20, 35%, 68%)', // terracotta
+    'hsl(50, 38%, 66%)', // muted gold
+    'hsl(95, 28%, 64%)', // sage green
+    'hsl(165, 25%, 60%)', // muted teal
+    'hsl(205, 30%, 66%)', // dusty blue
+    'hsl(275, 22%, 70%)', // muted lavender
+    'hsl(340, 30%, 70%)', // dusty rose
+  ];
 
   onMount(() => {
     const context = canvas.getContext('2d')!;
@@ -203,19 +38,18 @@
     const path = geoPath(projection, context);
     const graticule = geoGraticule10();
 
-    let land: GeoPermissibleObjects | null = null;
     let borders: GeoPermissibleObjects | null = null;
-    let labels: {
-      name: string;
-      centroid: [number, number];
-      geometry: GeoPermissibleObjects;
-      radius: number; // equivalent-circle radius of the country's mainland, in radians
-      probeWidth: number; // this name's measured width at LABEL_PROBE_SIZE
-    }[] = [];
+    let countries: { name: string; geometry: GeoPermissibleObjects; color: string }[] = [];
+    let hovered: { name: string; geometry: GeoPermissibleObjects; color: string } | null = null;
+
     let baseScale = 1;
     let width = 0;
     let height = 0;
     let rafId: number | null = null;
+    let currentZoom = 1;
+    let rotation: [number, number, number] = [0, -10, 0];
+    let isDragging = false;
+    projection.rotate(rotation);
 
     function scheduleDraw() {
       if (rafId !== null) return;
@@ -254,10 +88,20 @@
       context.lineWidth = 0.5;
       context.stroke();
 
-      if (land) {
+      for (const c of countries) {
         context.beginPath();
-        path(land);
-        context.fillStyle = '#e8dcc0';
+        path(c.geometry);
+        context.fillStyle = c.color;
+        context.fill();
+      }
+
+      // Hovered country gets a lightening overlay in its own color, drawn
+      // over the base fills but under the border strokes so borders stay
+      // crisp and the highlight works regardless of the country's hue.
+      if (hovered) {
+        context.beginPath();
+        path(hovered.geometry);
+        context.fillStyle = 'rgba(255, 255, 255, 0.35)';
         context.fill();
       }
 
@@ -269,42 +113,6 @@
         context.stroke();
       }
 
-      if (labels.length) {
-        const viewCenter: [number, number] = [-rotation[0], -rotation[1]];
-        const liveScale = baseScale * currentZoom;
-        context.fillStyle = '#4a4336';
-        context.textAlign = 'center';
-        context.textBaseline = 'middle';
-
-        for (const label of labels) {
-          if (geoDistance(label.centroid, viewCenter) > LABEL_HORIZON_RADIANS) continue;
-          const center = projection(label.centroid);
-          if (!center) continue;
-
-          // A name is sized so it fills a constant fraction of its own
-          // country's on-screen footprint, at whatever the current zoom
-          // happens to be — so the label-to-country ratio never changes,
-          // the same way ink on a physical globe would look the same
-          // relative size however close you stand to it.
-          const targetWidth = label.radius * 2 * liveScale * LABEL_SHAPE_FRACTION;
-          const fontSize = Math.max(
-            LABEL_MIN_SIZE,
-            Math.min(LABEL_MAX_SIZE, (LABEL_PROBE_SIZE * targetWidth) / label.probeWidth),
-          );
-          context.font = `${fontSize}px ${LABEL_FONT_FAMILY}`;
-
-          // Clip to the country's own shape so a name is always attempted,
-          // but only ever visible over its own territory — never bleeding
-          // across a border.
-          context.save();
-          context.beginPath();
-          path(label.geometry);
-          context.clip();
-          context.fillText(label.name, center[0], center[1]);
-          context.restore();
-        }
-      }
-
       context.beginPath();
       path({ type: 'Sphere' });
       context.strokeStyle = 'rgba(255,255,255,0.25)';
@@ -312,20 +120,23 @@
       context.stroke();
     }
 
-    let currentZoom = 1;
-    let rotation: [number, number, number] = [0, -10, 0];
-    projection.rotate(rotation);
-
-    const dragBehavior = drag<HTMLCanvasElement, unknown>().on('drag', (event) => {
-      const sensitivity = 75 / (baseScale * currentZoom);
-      rotation = [
-        rotation[0] + event.dx * sensitivity,
-        Math.max(-90, Math.min(90, rotation[1] - event.dy * sensitivity)),
-        rotation[2],
-      ];
-      projection.rotate(rotation);
-      scheduleDraw();
-    });
+    const dragBehavior = drag<HTMLCanvasElement, unknown>()
+      .on('start', () => {
+        isDragging = true;
+      })
+      .on('drag', (event) => {
+        const sensitivity = 75 / (baseScale * currentZoom);
+        rotation = [
+          rotation[0] + event.dx * sensitivity,
+          Math.max(-90, Math.min(90, rotation[1] - event.dy * sensitivity)),
+          rotation[2],
+        ];
+        projection.rotate(rotation);
+        scheduleDraw();
+      })
+      .on('end', () => {
+        isDragging = false;
+      });
 
     const zoomBehavior = zoom<HTMLCanvasElement, unknown>()
       .scaleExtent([MIN_SCALE_FACTOR, MAX_SCALE_FACTOR])
@@ -334,9 +145,61 @@
         currentZoom = event.transform.k;
         projection.scale(baseScale * currentZoom);
         scheduleDraw();
+        if (isDragging) updateHover(lastPointer);
       });
 
-    select(canvas).call(dragBehavior).call(zoomBehavior);
+    const selection = select(canvas).call(dragBehavior).call(zoomBehavior);
+
+    // Hit-testing is decoupled from the raw mousemove rate: a mousemove just
+    // records the latest pointer position, and the actual point-in-polygon
+    // scan over every country happens at most once per animation frame.
+    let lastPointer: [number, number] | null = null;
+    let hoverCheckPending = false;
+
+    function updateHover(p: [number, number] | null) {
+      hoverCheckPending = false;
+      if (!p || isDragging) {
+        if (hovered) {
+          hovered = null;
+          hoveredName = null;
+          scheduleDraw();
+        }
+        return;
+      }
+      const geo = projection.invert?.(p) ?? null;
+      let found: (typeof countries)[number] | null = null;
+      if (geo) {
+        for (const c of countries) {
+          if (geoContains(c.geometry, geo)) {
+            found = c;
+            break;
+          }
+        }
+      }
+      if (found?.name !== hovered?.name) {
+        hovered = found;
+        hoveredName = found ? found.name : null;
+        scheduleDraw();
+      }
+    }
+
+    function scheduleHoverCheck() {
+      if (hoverCheckPending) return;
+      hoverCheckPending = true;
+      requestAnimationFrame(() => updateHover(lastPointer));
+    }
+
+    selection.on('pointermove.hover', (event: PointerEvent) => {
+      lastPointer = pointer(event, canvas);
+      tooltipX = event.clientX;
+      tooltipY = event.clientY;
+      scheduleHoverCheck();
+    });
+
+    selection.on('pointerleave.hover', () => {
+      lastPointer = null;
+      scheduleHoverCheck();
+    });
 
     const resizeObserver = new ResizeObserver(resize);
     resizeObserver.observe(container);
@@ -346,29 +209,36 @@
       .then((topology: Topology) => {
         const objectNames = Object.keys(topology.objects);
         const countriesKey = objectNames.includes('countries') ? 'countries' : objectNames[0];
-        const landKey = objectNames.includes('land') ? 'land' : countriesKey;
         const countriesObject = topology.objects[countriesKey] as GeometryCollection;
-        const landObject = topology.objects[landKey] as GeometryCollection;
-        land = feature(topology, landObject) as unknown as GeoPermissibleObjects;
         borders = mesh(topology, countriesObject, (a, b) => a !== b) as unknown as GeoPermissibleObjects;
 
-        const countries = feature(topology, countriesObject) as unknown as {
+        const countryFeatures = feature(topology, countriesObject) as unknown as {
           features: Array<{ properties?: { name?: string }; geometry: unknown }>;
         };
-        context.font = `${LABEL_PROBE_SIZE}px ${LABEL_FONT_FAMILY}`;
-        labels = countries.features
-          .filter((f): f is typeof f & { properties: { name: string } } => !!f.properties?.name)
-          .map((f) => {
-            const mainland = mainPolygonFeature(f);
-            const { point, radius } = computeLabelPoint(mainland);
-            return {
-              name: f.properties.name,
-              centroid: point,
-              geometry: mainland,
-              radius,
-              probeWidth: context.measureText(f.properties.name).width,
-            };
-          });
+
+        // Greedy graph coloring: visit countries in order, give each the
+        // first palette color none of its already-colored neighbors have.
+        // `neighbors()` and `countryFeatures.features` are both index-
+        // aligned with the source GeometryCollection, so this has to run
+        // before the name filter below reindexes anything.
+        const adjacency = neighbors(countriesObject.geometries);
+        const colors: string[] = new Array(countryFeatures.features.length);
+        for (let i = 0; i < countryFeatures.features.length; i++) {
+          const used = new Set(adjacency[i].map((j) => colors[j]).filter(Boolean));
+          colors[i] = COUNTRY_PALETTE.find((c) => !used.has(c)) ?? COUNTRY_PALETTE[i % COUNTRY_PALETTE.length];
+        }
+
+        countries = countryFeatures.features
+          .map((f, i) => ({ f, i }))
+          .filter(
+            (entry): entry is { f: typeof entry.f & { properties: { name: string } }; i: number } =>
+              !!entry.f.properties?.name,
+          )
+          .map(({ f, i }) => ({
+            name: f.properties.name,
+            geometry: f as unknown as GeoPermissibleObjects,
+            color: colors[i],
+          }));
 
         resize();
       });
@@ -384,6 +254,12 @@
   <canvas bind:this={canvas}></canvas>
 </div>
 
+{#if hoveredName}
+  <div class="tooltip" style="left: {tooltipX + 14}px; top: {tooltipY + 14}px;">
+    {hoveredName}
+  </div>
+{/if}
+
 <style>
   .globe-container {
     width: 100%;
@@ -396,5 +272,17 @@
   }
   canvas {
     display: block;
+  }
+  .tooltip {
+    position: fixed;
+    z-index: 10;
+    pointer-events: none;
+    background: #e8dcc0;
+    color: #3c3528;
+    border: 1px solid #5b5143;
+    border-radius: 3px;
+    padding: 4px 10px;
+    font: 14px Georgia, 'Times New Roman', Times, serif;
+    white-space: nowrap;
   }
 </style>
