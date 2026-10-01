@@ -1,6 +1,15 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { geoOrthographic, geoPath, geoGraticule10, geoContains, type GeoPermissibleObjects } from 'd3-geo';
+  import {
+    geoOrthographic,
+    geoPath,
+    geoGraticule10,
+    geoContains,
+    geoArea,
+    geoCentroid,
+    geoDistance,
+    type GeoPermissibleObjects,
+  } from 'd3-geo';
   import { drag } from 'd3-drag';
   import { zoom } from 'd3-zoom';
   import { select, pointer } from 'd3-selection';
@@ -18,6 +27,15 @@
 
   const MIN_SCALE_FACTOR = 0.4;
   const MAX_SCALE_FACTOR = 12;
+  const EARTH_RADIUS_KM = 6371;
+  const TINY_COUNTRY_RADIUS_KM = 80; // below this, a precise point-in-polygon hover is nearly impossible to land
+  const TINY_HOVER_SNAP_PX = 12; // forgiving hit-radius around a tiny country's center
+
+  // Natural Earth ships a couple of oddly-cased names; correct the ones
+  // that would otherwise show up wrong in the hover tooltip.
+  const NAME_OVERRIDES: Record<string, string> = {
+    eSwatini: 'Eswatini',
+  };
 
   // A muted, old-atlas palette — same mid lightness/saturation band, spread
   // across hue so adjacent countries (graph-colored below) read as clearly
@@ -39,8 +57,15 @@
     const graticule = geoGraticule10();
 
     let borders: GeoPermissibleObjects | null = null;
-    let countries: { name: string; geometry: GeoPermissibleObjects; color: string }[] = [];
-    let hovered: { name: string; geometry: GeoPermissibleObjects; color: string } | null = null;
+    let countries: {
+      name: string;
+      geometry: GeoPermissibleObjects;
+      color: string;
+      centroid: [number, number];
+      isTiny: boolean;
+    }[] = [];
+    let tinyCountries: (typeof countries)[number][] = [];
+    let hovered: (typeof countries)[number] | null = null;
 
     let baseScale = 1;
     let width = 0;
@@ -166,13 +191,35 @@
         }
         return;
       }
-      const geo = projection.invert?.(p) ?? null;
+      // A truly tiny country (Vatican, Monaco, San Marino...) can be only a
+      // few screen pixels across, so landing inside its exact polygon is
+      // nearly impossible. Snapping to the nearest tiny country's center
+      // within a small pixel radius — checked first, so it can win out
+      // over an exact match on whatever larger country surrounds it —
+      // makes it hoverable without changing its rendered size or the
+      // globe's zoom range at all.
+      const viewCenter: [number, number] = [-rotation[0], -rotation[1]];
       let found: (typeof countries)[number] | null = null;
-      if (geo) {
-        for (const c of countries) {
-          if (geoContains(c.geometry, geo)) {
-            found = c;
-            break;
+      let bestSnapDist = TINY_HOVER_SNAP_PX;
+      for (const c of tinyCountries) {
+        if (geoDistance(c.centroid, viewCenter) > Math.PI / 2) continue; // far side of the globe
+        const proj = projection(c.centroid);
+        if (!proj) continue;
+        const d = Math.hypot(proj[0] - p[0], proj[1] - p[1]);
+        if (d < bestSnapDist) {
+          bestSnapDist = d;
+          found = c;
+        }
+      }
+
+      if (!found) {
+        const geo = projection.invert?.(p) ?? null;
+        if (geo) {
+          for (const c of countries) {
+            if (geoContains(c.geometry, geo)) {
+              found = c;
+              break;
+            }
           }
         }
       }
@@ -228,17 +275,26 @@
           colors[i] = COUNTRY_PALETTE.find((c) => !used.has(c)) ?? COUNTRY_PALETTE[i % COUNTRY_PALETTE.length];
         }
 
+        const tinyRadiusRadians = TINY_COUNTRY_RADIUS_KM / EARTH_RADIUS_KM;
         countries = countryFeatures.features
           .map((f, i) => ({ f, i }))
           .filter(
             (entry): entry is { f: typeof entry.f & { properties: { name: string } }; i: number } =>
               !!entry.f.properties?.name,
           )
-          .map(({ f, i }) => ({
-            name: f.properties.name,
-            geometry: f as unknown as GeoPermissibleObjects,
-            color: colors[i],
-          }));
+          .map(({ f, i }) => {
+            const geometry = f as unknown as GeoPermissibleObjects;
+            const rawName = f.properties.name;
+            const radius = Math.sqrt(geoArea(geometry) / Math.PI);
+            return {
+              name: NAME_OVERRIDES[rawName] ?? rawName,
+              geometry,
+              color: colors[i],
+              centroid: geoCentroid(geometry) as [number, number],
+              isTiny: radius < tinyRadiusRadians,
+            };
+          });
+        tinyCountries = countries.filter((c) => c.isTiny);
 
         resize();
       });
