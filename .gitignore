@@ -1,0 +1,15 @@
+# Raw fetched data (OHM extracts, Wikidata dumps, Natural Earth) — pulled by pipeline/fetch.py
+data/raw/
+
+# QA-only comparison datasets (CShapes, historical-basemaps) — never committed, see pipeline/qa_compare.py
+data/qa/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.mypy_cache/
+.pytest_cache/
+
+# OS
+.DS_Store
