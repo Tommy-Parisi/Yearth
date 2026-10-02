@@ -12,9 +12,26 @@ relation for ~1970-2010 does exactly this, inflating its area ~4x.
 This is the standard, well-understood OSM multipolygon assembly
 algorithm (match way endpoints until rings close), just careful about
 that one edge case osm2geojson misses.
+
+A handful of relations (large countries with heavily-edited historical
+boundaries) have 1,000-2,500 member ways. The first version of this
+chained ways by scanning the *entire* remaining open_ways list for each
+step and rebuilding the chain with `current + w[1:]` list concatenation
+— O(ways) per step and O(points-so-far) per concatenation, so a
+2,500-way relation did on the order of points^2 work. On the real
+fetched data that meant single relations taking minutes, enough that a
+full license_filter.py run over all ~4,100 relations was projected at
+~20 hours before being killed. This version indexes ways by endpoint in
+a dict (so each step looks up only the handful of ways sharing that
+exact endpoint, not every remaining way) and grows each chain with a
+deque (O(1) amortized append/appendleft instead of full-list rebuilds).
+Output is identical to the original algorithm; only the complexity
+changed.
 """
 
 from __future__ import annotations
+
+from collections import deque
 
 Point = tuple[float, float]
 
@@ -45,26 +62,52 @@ def assemble_rings(ways: list[list[Point]], close_gap_tolerance_deg: float = 0.0
         else:
             open_ways.append(list(w))
 
-    while open_ways:
-        current = open_ways.pop(0)
-        changed = True
-        while current[0] != current[-1] and changed:
-            changed = False
-            for i, w in enumerate(open_ways):
-                if w[0] == current[-1]:
-                    current = current + w[1:]
-                elif w[-1] == current[-1]:
-                    current = current + list(reversed(w))[1:]
-                elif w[-1] == current[0]:
-                    current = w[:-1] + current
-                elif w[0] == current[0]:
-                    current = list(reversed(w))[:-1] + current
-                else:
-                    continue
-                open_ways.pop(i)
-                changed = True
-                break
+    n = len(open_ways)
+    used = [False] * n
+    endpoint_index: dict[Point, list[int]] = {}
+    for i, w in enumerate(open_ways):
+        endpoint_index.setdefault(w[0], []).append(i)
+        endpoint_index.setdefault(w[-1], []).append(i)
 
+    def find_unused_at(point: Point) -> int | None:
+        for i in endpoint_index.get(point, ()):
+            if not used[i]:
+                return i
+        return None
+
+    for start_i in range(n):
+        if used[start_i]:
+            continue
+        used[start_i] = True
+        chain: deque[Point] = deque(open_ways[start_i])
+
+        changed = True
+        while chain[0] != chain[-1] and changed:
+            changed = False
+
+            j = find_unused_at(chain[-1])
+            if j is not None:
+                w = open_ways[j]
+                used[j] = True
+                if w[0] == chain[-1]:
+                    chain.extend(w[1:])
+                else:  # w[-1] == chain[-1]
+                    chain.extend(reversed(w[:-1]))
+                changed = True
+                continue
+
+            j = find_unused_at(chain[0])
+            if j is not None:
+                w = open_ways[j]
+                used[j] = True
+                if w[-1] == chain[0]:
+                    chain.extendleft(reversed(w[:-1]))
+                else:  # w[0] == chain[0]
+                    chain.extendleft(w[1:])
+                changed = True
+                continue
+
+        current = list(chain)
         if current[0] != current[-1]:
             gap = max(abs(current[0][0] - current[-1][0]), abs(current[0][1] - current[-1][1]))
             if gap <= close_gap_tolerance_deg:

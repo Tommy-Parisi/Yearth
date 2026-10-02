@@ -1,5 +1,4 @@
 geopandas==1.2.0
-osm2geojson==0.3.2
 pandas==3.0.6
 pyproj==3.8.0
 requests==2.34.2
