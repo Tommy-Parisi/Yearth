@@ -1,0 +1,22 @@
+# Printed conventions: how globes of a given period actually drew disputed
+# or ambiguous areas, not how they legally stood. See SPEC.md's "Printed
+# conventions" section for the schema and rationale.
+#
+# Each interval needs at least 3 cited, verified, public-domain printed
+# examples (data/evidence/*.yaml) -- this file only includes areas that
+# clear that bar. Kashmir was researched and deliberately left out: general
+# web research couldn't verify how specific commercial globe publishers
+# (Rand McNally, Replogle, etc.) depicted the dispute in a given decade,
+# only unrelated reference maps -- rather than fabricate or weakly source
+# it, it's left for separate research (globe-collector archives, or
+# physical/archival access this pipeline doesn't have).
+
+- area: africa-interior
+  intervals:
+    - from: 1800-01-01
+      to: 1890-01-01
+      depict: unexplored # blank interior, or the invented "Mountains of
+        # Kong" range -- publishers used both; either reads as
+        # "unexplored" on a rendered globe
+      label: "Africa (interior unexplored)"
+      evidence: [cary-1805-map, cary-1808-atlas, mitchell-1839-atlas]

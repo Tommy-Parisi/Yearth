@@ -1,12 +1,11 @@
 """M2: borders + names + conventions as of a date (spec's snapshot.py).
 
-Right now this only does borders -- data/names.csv and data/conventions.yaml
-don't exist yet (the spec wants names hand-checked against period globes and
-conventions cited from 3+ printed globe scans per interval; neither is
-something to fabricate). snapshot() returns an empty names/conventions list
-so breakpoints.py and window.py have a stable shape to build against now,
-and so this file doesn't need a rewrite once those land -- just real data in
-the lists.
+data/names.csv still doesn't exist (the spec wants renames hand-checked
+against period globes for their English exonyms, not auto-generated from
+Wikidata labels), so "names" stays an empty stub. data/conventions.yaml
+now has one area (africa-interior, researched and cited -- see
+data/evidence/) so "conventions" is live; more areas slot in the same way
+as they get properly sourced.
 
 Usage:
     python pipeline/snapshot.py 1977-06-01
@@ -16,13 +15,17 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import datetime
 import json
 import re
 import sys
 from collections.abc import Iterator
 from pathlib import Path
 
+import yaml
+
 ATLAS_DIR = Path(__file__).parent.parent / "data" / "atlas"
+CONVENTIONS_PATH = Path(__file__).parent.parent / "data" / "conventions.yaml"
 
 DATE_RE = re.compile(r"(-?\d+)(?:-(\d{2}))?(?:-(\d{2}))?")
 
@@ -64,12 +67,51 @@ def borders_at(date: str) -> list[dict]:
     return result
 
 
+def _as_date_tuple(value: str | int | datetime.date | None) -> tuple[int, int, int] | None:
+    """PyYAML auto-parses an unquoted ISO date like 1800-01-01 into a
+    datetime.date; handles that plus plain strings/ints for robustness."""
+    if value is None:
+        return None
+    if isinstance(value, datetime.date):
+        return (value.year, value.month, value.day)
+    if isinstance(value, int):
+        return (value, 1, 1)
+    return parse_date(str(value))
+
+
+def conventions_at(date: str) -> list[dict]:
+    """Entries from data/conventions.yaml whose interval contains `date`,
+    same half-open [from, to) rule as borders_at -- for the renderer to
+    apply over the raw borders (see SPEC.md's "Printed conventions")."""
+    if not CONVENTIONS_PATH.exists():
+        return []
+    target = parse_date(date)
+    areas = yaml.safe_load(CONVENTIONS_PATH.read_text()) or []
+    result = []
+    for area in areas:
+        for interval in area["intervals"]:
+            if target < _as_date_tuple(interval["from"]):
+                continue
+            to_tuple = _as_date_tuple(interval.get("to"))
+            if to_tuple is not None and target >= to_tuple:
+                continue
+            result.append(
+                {
+                    "area": area["area"],
+                    "depict": interval["depict"],
+                    "label": interval.get("label"),
+                    "evidence": interval.get("evidence", []),
+                }
+            )
+    return result
+
+
 def snapshot(date: str) -> dict:
     return {
         "date": date,
         "borders": borders_at(date),
         "names": [],  # TODO: data/names.csv doesn't exist yet
-        "conventions": [],  # TODO: data/conventions.yaml doesn't exist yet
+        "conventions": conventions_at(date),
     }
 
 
