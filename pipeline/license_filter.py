@@ -28,6 +28,7 @@ Usage:
 from __future__ import annotations
 
 import json
+import re
 import sys
 from collections.abc import Iterator
 from pathlib import Path
@@ -38,15 +39,51 @@ from shapely.geometry.base import BaseGeometry
 sys.path.insert(0, str(Path(__file__).parent))
 from rings import relation_to_polygons  # noqa: E402
 
-RAW_OHM_DIR = Path(__file__).parent.parent / "data" / "raw" / "ohm"
+DATA_DIR = Path(__file__).parent.parent / "data"
+RAW_OHM_DIR = DATA_DIR / "raw" / "ohm"
 CATALOG_PATH = RAW_OHM_DIR / "catalog.json"
 GEOMETRY_DIR = RAW_OHM_DIR / "geometry"
-ATLAS_DIR = Path(__file__).parent.parent / "data" / "atlas"
+WIKIDATA_DIR = DATA_DIR / "raw" / "wikidata"
+ATLAS_DIR = DATA_DIR / "atlas"
+
+QID_RE = re.compile(r"Q\d+")
 
 
 def load_catalog() -> dict[int, dict]:
     data = json.loads(CATALOG_PATH.read_bytes())
     return {el["id"]: el for el in data["elements"]}
+
+
+def qid_from_uri(uri: str) -> str:
+    return uri.rsplit("/", 1)[-1]
+
+
+def load_wikidata() -> dict[str, dict]:
+    """QID -> {label, inception_year, dissolved_year, sovereign_qids},
+    merged from every fetch.py SPARQL batch (see wikidata_batch_query)."""
+    entities: dict[str, dict] = {}
+    for path in sorted(WIKIDATA_DIR.glob("batch_*.json")):
+        if path.name.endswith(".meta.json"):
+            continue
+        data = json.loads(path.read_bytes())
+        for row in data["results"]["bindings"]:
+            qid = qid_from_uri(row["item"]["value"])
+            countries = row.get("countries", {}).get("value", "")
+            sovereign_qids = {qid_from_uri(c) for c in countries.split(";") if c}
+            entities[qid] = {
+                "label": row.get("itemLabel", {}).get("value"),
+                "inception_year": year_of(row.get("inception", {}).get("value")),
+                "dissolved_year": year_of(row.get("dissolved", {}).get("value")),
+                "sovereign_qids": sovereign_qids,
+            }
+    return entities
+
+
+def year_of(date_str: str | None) -> int | None:
+    if not date_str:
+        return None
+    m = re.match(r"-?\d+", date_str)
+    return int(m.group()) if m else None
 
 
 def iter_geometry_batches() -> Iterator[tuple[int, list[dict]]]:
@@ -86,16 +123,60 @@ def entity_name(tags: dict) -> str:
     return tags.get("name:en") or tags.get("name") or "?"
 
 
+def resolve_sovereign(
+    tags: dict, wikidata: dict[str, dict]
+) -> tuple[str | None, str]:
+    """sovereign_id from Wikidata's P17 ("country"), joined via the OHM
+    `wikidata` tag. Returns (sovereign_id, status) where status is one of
+    "self" (independent, no separate sovereign), "assigned", "ambiguous"
+    (more than one distinct non-self P17 value), "anachronistic" (the
+    candidate sovereign's own Wikidata inception/dissolved dates don't
+    overlap this entity's OHM-dated period -- P17 is frequently just "the
+    modern country this historical place is in", e.g. ancient Sparta's
+    P17 is modern Greece, inception 1821), or "unmatched" (no wikidata
+    tag, or the tag's QID wasn't in the fetched data)."""
+    wd_tag = tags.get("wikidata", "")
+    if not QID_RE.fullmatch(wd_tag):
+        return None, "unmatched"
+    entity = wikidata.get(wd_tag)
+    if entity is None:
+        return None, "unmatched"
+
+    sovereign_qids = entity["sovereign_qids"] - {wd_tag}
+    if not sovereign_qids:
+        return None, "self"
+    if len(sovereign_qids) > 1:
+        return None, "ambiguous"
+
+    (sovereign_qid,) = sovereign_qids
+    sovereign = wikidata.get(sovereign_qid)
+    if sovereign is not None:
+        entity_start = year_of(tags.get("start_date"))
+        entity_end = year_of(tags.get("end_date"))
+        sov_start = sovereign["inception_year"]
+        sov_end = sovereign["dissolved_year"]
+        if entity_end is not None and sov_start is not None and entity_end < sov_start:
+            return None, "anachronistic"
+        if entity_start is not None and sov_end is not None and entity_start > sov_end:
+            return None, "anachronistic"
+
+    return f"wikidata:{sovereign_qid}", "assigned"
+
+
 def main() -> None:
     ATLAS_DIR.mkdir(parents=True, exist_ok=True)
     catalog = load_catalog()
-    print(f"Catalog: {len(catalog)} relations", file=sys.stderr)
+    wikidata = load_wikidata()
+    print(f"Catalog: {len(catalog)} relations; {len(wikidata)} Wikidata entities", file=sys.stderr)
 
     written = 0
     seen_ids: set[int] = set()
     dropped_non_cc0: list[str] = []
     conversion_failures: list[str] = []
     invalid_geometry: list[str] = []
+    sovereign_status_counts: dict[str, int] = {}
+    sovereign_anachronistic: list[str] = []
+    sovereign_ambiguous: list[str] = []
 
     for idx, (rel_id, members) in enumerate(iter_geometry_batches()):
         seen_ids.add(rel_id)
@@ -121,11 +202,18 @@ def main() -> None:
             invalid_geometry.append(name)
             continue
 
+        sovereign_id, sovereign_status = resolve_sovereign(tags, wikidata)
+        sovereign_status_counts[sovereign_status] = sovereign_status_counts.get(sovereign_status, 0) + 1
+        if sovereign_status == "anachronistic":
+            sovereign_anachronistic.append(name)
+        elif sovereign_status == "ambiguous":
+            sovereign_ambiguous.append(name)
+
         feature = {
             "type": "Feature",
             "properties": {
                 "entity_id": f"ohm:{rel_id}",
-                "sovereign_id": None,  # TODO: needs Wikidata P1001/dependency data, not yet fetched
+                "sovereign_id": sovereign_id,
                 "name": name,
                 "valid_from": tags.get("start_date"),
                 "valid_to": tags.get("end_date"),
@@ -146,6 +234,7 @@ def main() -> None:
     print(f"No geometry fetched: {len(no_geometry_fetched)}", file=sys.stderr)
     print(f"Conversion failures: {len(conversion_failures)}", file=sys.stderr)
     print(f"Invalid geometry: {len(invalid_geometry)}", file=sys.stderr)
+    print(f"sovereign_id status counts: {sovereign_status_counts}", file=sys.stderr)
 
     log = {
         "written": written,
@@ -153,6 +242,9 @@ def main() -> None:
         "no_geometry_fetched": no_geometry_fetched,
         "conversion_failures": conversion_failures,
         "invalid_geometry": invalid_geometry,
+        "sovereign_status_counts": sovereign_status_counts,
+        "sovereign_anachronistic": sovereign_anachronistic,
+        "sovereign_ambiguous": sovereign_ambiguous,
     }
     log_path = Path(__file__).parent.parent / "build" / "license_filter_log.json"
     log_path.parent.mkdir(parents=True, exist_ok=True)
