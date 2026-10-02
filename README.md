@@ -3,9 +3,8 @@
 A daily browser game: spin a globe drawn as it would have been printed on a
 secret date, and guess the year from its borders and names in six tries.
 
-Full design — gameplay, data model, build pipeline, milestones — is in the
-repo spec (not yet committed here as a doc; ask for it if you need the
-rationale behind a decision).
+Full design — gameplay, data model, build pipeline, milestones — is in
+[SPEC.md](SPEC.md).
 
 ## Status: M0 spike
 
