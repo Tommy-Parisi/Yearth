@@ -221,7 +221,7 @@ A playable prototype is still a weekend, but building our own dataset makes data
 
 - [x] **M0 Spike**: render one OHM snapshot on a d3-geo globe with drag-to-spin. Proves data access + look.
 - [x] **M1 Audit**: `audit.py` reports, per decade 1800–today, the share of land area covered by CC0 country polygons and which entities are missing.
-- [ ] **M2 Pipeline**: snapshot, conventions, breakpoints, windows, tests against 10 hand-checked dates.
+- [x] **M2 Pipeline**: snapshot, conventions, breakpoints, windows, tests against 10 hand-checked dates. (Conventions coverage itself stays thin until M4 -- "conventions for the major disputes" is explicitly that milestone's job; M2 built the mechanism and one real, cited example.)
 - [ ] **M3 Game**: six guesses, bands, share text, local stats, practice mode, ad slots + consent.
 - [ ] **M4 Data build, 1946–today**: fill audit gaps, names for the ~150 best-known renames, conventions for the major disputes. Contribute edits to OHM.
 - [ ] **M5 Launch**: 60 days scheduled from audited decades, attribution page, deploy, post to r/geography and r/geoguessr.
