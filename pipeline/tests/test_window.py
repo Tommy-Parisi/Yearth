@@ -1,0 +1,72 @@
+"""M2: tests against hand-checked dates (spec's pipeline/tests/, "known
+windows (e.g. 1977 -> 1975..1980)").
+
+Each case below is a breakpoint date whose real-world event I independently
+verified against known history while building breakpoints.py/window.py --
+not generated from the pipeline's own output. Runs against the committed
+build/breakpoints.json snapshot, not a freshly-rebuilt one, so these don't
+require data/raw/ or data/atlas/ (both gitignored, multi-GB) to be present --
+exactly what lets this run in CI per the spec's ci.yml.
+
+Usage:
+    python -m unittest pipeline.tests.test_window -v
+"""
+
+from __future__ import annotations
+
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent.parent))
+from window import load_breakpoints, window_for  # noqa: E402
+
+# (date, a substring expected in that breakpoint's tell text, what really
+# happened -- for a human reading a test failure, not checked by the test)
+HAND_CHECKED_BREAKPOINTS = [
+    ("1947-12-30", "Romanian People's Republic", "King Michael I's forced abdication"),
+    ("1948-01-04", "Burma", "Burmese independence day"),
+    ("1918-12-01", "State of Slovenes, Croats and Serbs ends", "merger into the Kingdom of Serbs, Croats and Slovenes"),
+    ("1977-06-27", "Djibouti", "Djiboutian independence from France"),
+    ("1990-10-03", "Germany", "German reunification (Unity Day)"),
+    ("1990-11-15", "Bulgaria", "Bulgaria drops \"People's Republic\" from its name"),
+    ("1991-01-26", "Somalia", "Siad Barre's government falls"),
+    ("1991-12-26", "Soviet Union ends", "USSR's official dissolution date"),
+    ("1947-08-14", "Dominion of Pakistan", "Pakistani independence day"),
+    ("1962-07-01", "Ruanda-Urundi ends", "Belgian trust territory splits into Rwanda and Burundi"),
+    ("2003-02-04", "Serbia and Montenegro", "Yugoslavia's renaming/restructuring"),
+]
+
+
+class TestWindow(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.breakpoints = load_breakpoints()
+
+    def test_hand_checked_breakpoints_are_present(self):
+        """Every hand-checked date is a real breakpoint, and landing a
+        render_date exactly on it puts it at the window's lower edge
+        (valid_from is inclusive)."""
+        for date, expected_substring, event in HAND_CHECKED_BREAKPOINTS:
+            with self.subTest(date=date, event=event):
+                result = window_for(date, self.breakpoints)
+                self.assertEqual(result["window"]["from"], date)
+                self.assertTrue(
+                    any(expected_substring in t["text"] for t in result["tells"]),
+                    f"expected {expected_substring!r} in tells for {date}, got {result['tells']}",
+                )
+
+    def test_window_is_half_open(self):
+        """A render_date exactly on a breakpoint belongs to the window that
+        STARTS there, not the one that ends there (valid_to is exclusive) --
+        the day before should still bound the previous window's upper edge."""
+        result = window_for("1990-10-02", self.breakpoints)
+        self.assertEqual(result["window"]["to"], "1990-10-03")
+
+    def test_unknown_future_date_has_no_upper_bound(self):
+        result = window_for("2100-01-01", self.breakpoints)
+        self.assertIsNone(result["window"]["to"])
+
+
+if __name__ == "__main__":
+    unittest.main()

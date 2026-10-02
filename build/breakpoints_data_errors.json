@@ -1,0 +1,6662 @@
+[
+  {
+    "date": "-4999",
+    "start": {
+      "date": "-4999",
+      "type": "start",
+      "entity_id": "ohm:2827656",
+      "name": "Cucuteni\u2013Trypillia culture",
+      "area_km2": 170144.18536773676
+    },
+    "end": {
+      "date": "-4999",
+      "type": "end",
+      "entity_id": "ohm:2827657",
+      "name": "Cucuteni\u2013Trypillia culture",
+      "area_km2": 95898.95831966704
+    },
+    "ratio": 1.77420264358433
+  },
+  {
+    "date": "-3499",
+    "start": {
+      "date": "-3499",
+      "type": "start",
+      "entity_id": "ohm:2827655",
+      "name": "Cucuteni\u2013Trypillia culture",
+      "area_km2": 281295.25803451263
+    },
+    "end": {
+      "date": "-3499",
+      "type": "end",
+      "entity_id": "ohm:2827656",
+      "name": "Cucuteni\u2013Trypillia culture",
+      "area_km2": 170144.18536773676
+    },
+    "ratio": 1.6532757638854503
+  },
+  {
+    "date": "-3299",
+    "start": {
+      "date": "-3299",
+      "type": "start",
+      "entity_id": "ohm:2827631",
+      "name": "Yamnaya culture",
+      "area_km2": 1684063.8379384999
+    },
+    "end": {
+      "date": "-3299",
+      "type": "end",
+      "entity_id": "ohm:2827632",
+      "name": "Yamnaya culture",
+      "area_km2": 94305.0312806403
+    },
+    "ratio": 17.857624509204932
+  },
+  {
+    "date": "-0630",
+    "start": {
+      "date": "-0630",
+      "type": "start",
+      "entity_id": "ohm:2849407",
+      "name": "Roman Kingdom",
+      "area_km2": 70.05459626523479
+    },
+    "end": {
+      "date": "-0630",
+      "type": "end",
+      "entity_id": "ohm:2849408",
+      "name": "Roman Kingdom",
+      "area_km2": 24.398891840616823
+    },
+    "ratio": 2.871220411273554
+  },
+  {
+    "date": "-0338",
+    "start": {
+      "date": "-0338",
+      "type": "start",
+      "entity_id": "ohm:2849406",
+      "name": "Roman Republic",
+      "area_km2": 11887.512744295083
+    },
+    "end": {
+      "date": "-0338",
+      "type": "end",
+      "entity_id": "ohm:2849148",
+      "name": "Roman Republic",
+      "area_km2": 1157.5722197868997
+    },
+    "ratio": 10.269348677427214
+  },
+  {
+    "date": "-0298",
+    "start": {
+      "date": "-0298",
+      "type": "start",
+      "entity_id": "ohm:2849405",
+      "name": "Roman Republic",
+      "area_km2": 38284.89559857254
+    },
+    "end": {
+      "date": "-0298",
+      "type": "end",
+      "entity_id": "ohm:2849406",
+      "name": "Roman Republic",
+      "area_km2": 11887.512744295083
+    },
+    "ratio": 3.2205976491546378
+  },
+  {
+    "date": "-0290",
+    "start": {
+      "date": "-0290",
+      "type": "start",
+      "entity_id": "ohm:2849404",
+      "name": "Roman Republic",
+      "area_km2": 59573.04248462398
+    },
+    "end": {
+      "date": "-0290",
+      "type": "end",
+      "entity_id": "ohm:2849405",
+      "name": "Roman Republic",
+      "area_km2": 38284.89559857254
+    },
+    "ratio": 1.5560455775892248
+  },
+  {
+    "date": "-0272",
+    "start": {
+      "date": "-0272",
+      "type": "start",
+      "entity_id": "ohm:2849403",
+      "name": "Roman Republic",
+      "area_km2": 134686.24488321226
+    },
+    "end": {
+      "date": "-0272",
+      "type": "end",
+      "entity_id": "ohm:2849404",
+      "name": "Roman Republic",
+      "area_km2": 59573.04248462398
+    },
+    "ratio": 2.260858926551809
+  },
+  {
+    "date": "-0206",
+    "start": {
+      "date": "-0206",
+      "type": "start",
+      "entity_id": "ohm:2850173",
+      "name": "Roman Republic",
+      "area_km2": 524534.2640319258
+    },
+    "end": {
+      "date": "-0206",
+      "type": "end",
+      "entity_id": "ohm:2849307",
+      "name": "Roman Republic",
+      "area_km2": 252755.30619289275
+    },
+    "ratio": 2.075265093076314
+  },
+  {
+    "date": "-0146",
+    "start": {
+      "date": "-0146",
+      "type": "start",
+      "entity_id": "ohm:2849152",
+      "name": "Roman Republic",
+      "area_km2": 454854.7738434051
+    },
+    "end": {
+      "date": "-0146",
+      "type": "end",
+      "entity_id": "ohm:2849471",
+      "name": "Roman Republic",
+      "area_km2": 684320.6350552007
+    },
+    "ratio": 1.5044815937026854
+  },
+  {
+    "date": "-0116",
+    "start": {
+      "date": "-0116",
+      "type": "start",
+      "entity_id": "ohm:2849804",
+      "name": "Kingdom of Pontus",
+      "area_km2": 282096.97144590423
+    },
+    "end": {
+      "date": "-0116",
+      "type": "end",
+      "entity_id": "ohm:2849805",
+      "name": "Kingdom of Pontus",
+      "area_km2": 95380.43195694697
+    },
+    "ratio": 2.9575979648869466
+  },
+  {
+    "date": "-0096",
+    "start": {
+      "date": "-0096",
+      "type": "start",
+      "entity_id": "ohm:2849189",
+      "name": "Roman Republic",
+      "area_km2": 1089144.249575159
+    },
+    "end": {
+      "date": "-0096",
+      "type": "end",
+      "entity_id": "ohm:2849413",
+      "name": "Roman Republic",
+      "area_km2": 535947.9157274473
+    },
+    "ratio": 2.032183011845196
+  },
+  {
+    "date": "-0089",
+    "start": {
+      "date": "-0089",
+      "type": "start",
+      "entity_id": "ohm:2849806",
+      "name": "Kingdom of Pontus",
+      "area_km2": 671753.5065098656
+    },
+    "end": {
+      "date": "-0089",
+      "type": "end",
+      "entity_id": "ohm:2849804",
+      "name": "Kingdom of Pontus",
+      "area_km2": 282096.97144590423
+    },
+    "ratio": 2.3812857793784685
+  },
+  {
+    "date": "-0065",
+    "start": {
+      "date": "-0065",
+      "type": "start",
+      "entity_id": "ohm:2849803",
+      "name": "Kingdom of Pontus",
+      "area_km2": 58617.21490147127
+    },
+    "end": {
+      "date": "-0065",
+      "type": "end",
+      "entity_id": "ohm:2849806",
+      "name": "Kingdom of Pontus",
+      "area_km2": 671753.5065098656
+    },
+    "ratio": 11.46000381695045
+  },
+  {
+    "date": "-0058",
+    "start": {
+      "date": "-0058",
+      "type": "start",
+      "entity_id": "ohm:2849155",
+      "name": "Roman Republic",
+      "area_km2": 1561354.035241737
+    },
+    "end": {
+      "date": "-0058",
+      "type": "end",
+      "entity_id": "ohm:2849543",
+      "name": "Roman Republic",
+      "area_km2": 961213.5019756573
+    },
+    "ratio": 1.6243571610600183
+  },
+  {
+    "date": "-0015",
+    "start": {
+      "date": "-0015",
+      "type": "start",
+      "entity_id": "ohm:2849490",
+      "name": "Roman Empire",
+      "area_km2": 3768378.9641261664
+    },
+    "end": {
+      "date": "-0015",
+      "type": "end",
+      "entity_id": "ohm:2849488",
+      "name": "Roman Empire",
+      "area_km2": 2214471.97074839
+    },
+    "ratio": 1.7017054240937748
+  },
+  {
+    "date": "-0014",
+    "start": {
+      "date": "-0014",
+      "type": "start",
+      "entity_id": "ohm:2849417",
+      "name": "Roman Empire",
+      "area_km2": 2317137.5131957037
+    },
+    "end": {
+      "date": "-0014",
+      "type": "end",
+      "entity_id": "ohm:2849490",
+      "name": "Roman Empire",
+      "area_km2": 3768378.9641261664
+    },
+    "ratio": 1.6263078659190011
+  },
+  {
+    "date": "0006",
+    "start": {
+      "date": "0006",
+      "type": "start",
+      "entity_id": "ohm:2849198",
+      "name": "Roman Empire",
+      "area_km2": 3811491.796317667
+    },
+    "end": {
+      "date": "0006",
+      "type": "end",
+      "entity_id": "ohm:2849417",
+      "name": "Roman Empire",
+      "area_km2": 2317137.5131957037
+    },
+    "ratio": 1.6449139399849468
+  },
+  {
+    "date": "0409",
+    "start": {
+      "date": "0409",
+      "type": "start",
+      "entity_id": "ohm:2849483",
+      "name": "Western Roman Empire",
+      "area_km2": 1401358.756370757
+    },
+    "end": {
+      "date": "0409",
+      "type": "end",
+      "entity_id": "ohm:2849321",
+      "name": "Western Roman Empire",
+      "area_km2": 2267062.558500881
+    },
+    "ratio": 1.6177602974217153
+  },
+  {
+    "date": "0471",
+    "start": {
+      "date": "0471",
+      "type": "start",
+      "entity_id": "ohm:2850076",
+      "name": "Western Roman Empire",
+      "area_km2": 793965.7337690804
+    },
+    "end": {
+      "date": "0471",
+      "type": "end",
+      "entity_id": "ohm:2849468",
+      "name": "Western Roman Empire",
+      "area_km2": 1592273.9938054902
+    },
+    "ratio": 2.005469412699607
+  },
+  {
+    "date": "0471",
+    "start": {
+      "date": "0471",
+      "type": "start",
+      "entity_id": "ohm:2831557",
+      "name": "Visigothic Kingdom",
+      "area_km2": 691015.0265444597
+    },
+    "end": {
+      "date": "0471",
+      "type": "end",
+      "entity_id": "ohm:2750695",
+      "name": "Visigothic Kingdom",
+      "area_km2": 35217.0746965433
+    },
+    "ratio": 19.621590734005107
+  },
+  {
+    "date": "0496",
+    "start": {
+      "date": "0496",
+      "type": "start",
+      "entity_id": "ohm:2891496",
+      "name": "Frankish Kingdom",
+      "area_km2": 2682.512402617029
+    },
+    "end": {
+      "date": "0496",
+      "type": "end",
+      "entity_id": "ohm:2849481",
+      "name": "Frankish Kingdom",
+      "area_km2": 205796.81980215586
+    },
+    "ratio": 76.717937856087
+  },
+  {
+    "date": "0570",
+    "start": {
+      "date": "0570",
+      "type": "start",
+      "entity_id": "ohm:2805290",
+      "name": "Lombard Kingdom",
+      "area_km2": 152920.49400423578
+    },
+    "end": {
+      "date": "0570",
+      "type": "end",
+      "entity_id": "ohm:2888120",
+      "name": "Lombard Kingdom",
+      "area_km2": 90943.02849791964
+    },
+    "ratio": 1.681497708290349
+  },
+  {
+    "date": "0635",
+    "start": {
+      "date": "0635",
+      "type": "start",
+      "entity_id": "ohm:2849542",
+      "name": "Eastern Roman Empire",
+      "area_km2": 161063.2654160414
+    },
+    "end": {
+      "date": "0635",
+      "type": "end",
+      "entity_id": "ohm:2850081",
+      "name": "Eastern Roman Empire",
+      "area_km2": 2454554.719258991
+    },
+    "ratio": 15.239693004600694
+  },
+  {
+    "date": "0637",
+    "start": {
+      "date": "0637",
+      "type": "start",
+      "entity_id": "ohm:2849541",
+      "name": "Eastern Roman Empire",
+      "area_km2": 69805.67328617052
+    },
+    "end": {
+      "date": "0637",
+      "type": "end",
+      "entity_id": "ohm:2849542",
+      "name": "Eastern Roman Empire",
+      "area_km2": 161063.2654160414
+    },
+    "ratio": 2.3073091030260184
+  },
+  {
+    "date": "0641-04",
+    "start": {
+      "date": "0641-04",
+      "type": "start",
+      "entity_id": "ohm:2883428",
+      "name": "Eastern Roman Empire",
+      "area_km2": 684180.3613977091
+    },
+    "end": {
+      "date": "0641-04",
+      "type": "end",
+      "entity_id": "ohm:2849541",
+      "name": "Eastern Roman Empire",
+      "area_km2": 69805.67328617052
+    },
+    "ratio": 9.801214273700799
+  },
+  {
+    "date": "0711",
+    "start": {
+      "date": "0711",
+      "type": "start",
+      "entity_id": "ohm:2850077",
+      "name": "Visigothic Kingdom",
+      "area_km2": 19232.27404731574
+    },
+    "end": {
+      "date": "0711",
+      "type": "end",
+      "entity_id": "ohm:2850079",
+      "name": "Visigothic Kingdom",
+      "area_km2": 619730.7992418008
+    },
+    "ratio": 32.22348005842279
+  },
+  {
+    "date": "0734",
+    "start": {
+      "date": "0734",
+      "type": "start",
+      "entity_id": "ohm:2831688",
+      "name": "Frisian Kingdom",
+      "area_km2": 9811.554309748462
+    },
+    "end": {
+      "date": "0734",
+      "type": "end",
+      "entity_id": "ohm:2831689",
+      "name": "Frisian Kingdom",
+      "area_km2": 15600.204909601372
+    },
+    "ratio": 1.5899830360314555
+  },
+  {
+    "date": "0756",
+    "start": {
+      "date": "0756",
+      "type": "start",
+      "entity_id": "ohm:2888201",
+      "name": "Papal States",
+      "area_km2": 24317.38447566963
+    },
+    "end": {
+      "date": "0756",
+      "type": "end",
+      "entity_id": "ohm:2888207",
+      "name": "Papal States",
+      "area_km2": 12840.099406244532
+    },
+    "ratio": 1.8938626334811197
+  },
+  {
+    "date": "0788",
+    "start": {
+      "date": "0788",
+      "type": "start",
+      "entity_id": "ohm:2890859",
+      "name": "Frankish Kingdom",
+      "area_km2": 14454.634250646694
+    },
+    "end": {
+      "date": "0788",
+      "type": "end",
+      "entity_id": "ohm:2890860",
+      "name": "Frankish Kingdom",
+      "area_km2": 1099094.7452885504
+    },
+    "ratio": 76.03753413818669
+  },
+  {
+    "date": "0877",
+    "start": {
+      "date": "0877",
+      "type": "start",
+      "entity_id": "ohm:2851756",
+      "name": "Sodor",
+      "area_km2": 3278.725116425458
+    },
+    "end": {
+      "date": "0877",
+      "type": "end",
+      "entity_id": "ohm:2851757",
+      "name": "Sodor",
+      "area_km2": 16831.026292131588
+    },
+    "ratio": 5.133405727675385
+  },
+  {
+    "date": "0969",
+    "start": {
+      "date": "0969",
+      "type": "start",
+      "entity_id": "ohm:2860246",
+      "name": "Fatimid Caliphate",
+      "area_km2": 980535.9985159413
+    },
+    "end": {
+      "date": "0969",
+      "type": "end",
+      "entity_id": "ohm:2860247",
+      "name": "Fatimid Caliphate",
+      "area_km2": 227083.41935825322
+    },
+    "ratio": 4.31795505496163
+  },
+  {
+    "date": "0999",
+    "start": {
+      "date": "0999",
+      "type": "start",
+      "entity_id": "ohm:2839591",
+      "name": "Duchy of Bohemia",
+      "area_km2": 85848.8865721335
+    },
+    "end": {
+      "date": "0999",
+      "type": "end",
+      "entity_id": "ohm:2891977",
+      "name": "Duchy of Bohemia",
+      "area_km2": 168176.31481634386
+    },
+    "ratio": 1.9589807338390548
+  },
+  {
+    "date": "1064",
+    "start": {
+      "date": "1064",
+      "type": "start",
+      "entity_id": "ohm:2740161",
+      "name": "Kingdom of Le\u00f3n",
+      "area_km2": 50175.03964359944
+    },
+    "end": {
+      "date": "1064",
+      "type": "end",
+      "entity_id": "ohm:2740148",
+      "name": "Kingdom of Le\u00f3n",
+      "area_km2": 149574.15689284416
+    },
+    "ratio": 2.981047109385284
+  },
+  {
+    "date": "1100",
+    "start": {
+      "date": "1100",
+      "type": "start",
+      "entity_id": "ohm:2851867",
+      "name": "Kingdom of Sweden",
+      "area_km2": 744563.276570521
+    },
+    "end": {
+      "date": "1100",
+      "type": "end",
+      "entity_id": "ohm:2851868",
+      "name": "Kingdom of Sweden",
+      "area_km2": 201332.72719456305
+    },
+    "ratio": 3.6981731035262495
+  },
+  {
+    "date": "1109-07-12",
+    "start": {
+      "date": "1109-07-12",
+      "type": "start",
+      "entity_id": "ohm:2839732",
+      "name": "County of Tripoli",
+      "area_km2": 5726.735648970635
+    },
+    "end": {
+      "date": "1109-07-12",
+      "type": "end",
+      "entity_id": "ohm:2839731",
+      "name": "County of Tripoli",
+      "area_km2": 2381.099554735568
+    },
+    "ratio": 2.4050803073652314
+  },
+  {
+    "date": "1110",
+    "start": {
+      "date": "1110",
+      "type": "start",
+      "entity_id": "ohm:2739941",
+      "name": "Kingdom of Aragon",
+      "area_km2": 37259.36477150042
+    },
+    "end": {
+      "date": "1110",
+      "type": "end",
+      "entity_id": "ohm:2739940",
+      "name": "Kingdom of Aragon",
+      "area_km2": 18045.6282970833
+    },
+    "ratio": 2.064730812255654
+  },
+  {
+    "date": "1224",
+    "start": {
+      "date": "1224",
+      "type": "start",
+      "entity_id": "ohm:2850422",
+      "name": "Empire of Thessalonica",
+      "area_km2": 109893.2775073337
+    },
+    "end": {
+      "date": "1224",
+      "type": "end",
+      "entity_id": "ohm:2850423",
+      "name": "Empire of Thessalonica",
+      "area_km2": 57820.74414484174
+    },
+    "ratio": 1.9005856657958182
+  },
+  {
+    "date": "1230",
+    "start": {
+      "date": "1230",
+      "type": "start",
+      "entity_id": "ohm:2850421",
+      "name": "Empire of Thessalonica",
+      "area_km2": 59461.482628264865
+    },
+    "end": {
+      "date": "1230",
+      "type": "end",
+      "entity_id": "ohm:2850422",
+      "name": "Empire of Thessalonica",
+      "area_km2": 109893.2775073337
+    },
+    "ratio": 1.8481422367880247
+  },
+  {
+    "date": "1261",
+    "start": {
+      "date": "1261",
+      "type": "start",
+      "entity_id": "ohm:2960095",
+      "name": "Mamluk Sultanate",
+      "area_km2": 1059918.8938603918
+    },
+    "end": {
+      "date": "1261",
+      "type": "end",
+      "entity_id": "ohm:2960099",
+      "name": "Mamluk Sultanate",
+      "area_km2": 641888.5737568097
+    },
+    "ratio": 1.651250602042902
+  },
+  {
+    "date": "1265",
+    "start": {
+      "date": "1265",
+      "type": "start",
+      "entity_id": "ohm:2960098",
+      "name": "Mamluk Sultanate",
+      "area_km2": 1611324.877249273
+    },
+    "end": {
+      "date": "1265",
+      "type": "end",
+      "entity_id": "ohm:2960095",
+      "name": "Mamluk Sultanate",
+      "area_km2": 1059918.8938603918
+    },
+    "ratio": 1.5202341297838118
+  },
+  {
+    "date": "1337",
+    "start": {
+      "date": "1337",
+      "type": "start",
+      "entity_id": "ohm:2850429",
+      "name": "Ottoman Empire",
+      "area_km2": 51104.52981454136
+    },
+    "end": {
+      "date": "1337",
+      "type": "end",
+      "entity_id": "ohm:2850430",
+      "name": "Ottoman Empire",
+      "area_km2": 15056.433178094294
+    },
+    "ratio": 3.394198958681242
+  },
+  {
+    "date": "1377",
+    "start": {
+      "date": "1377",
+      "type": "start",
+      "entity_id": "ohm:2856632",
+      "name": "Mexico-Tenochtitlan",
+      "area_km2": 62.6147317327659
+    },
+    "end": {
+      "date": "1377",
+      "type": "end",
+      "entity_id": "ohm:2856558",
+      "name": "Mexico-Tenochtitlan",
+      "area_km2": 10.145144241822646
+    },
+    "ratio": 6.17189171886202
+  },
+  {
+    "date": "1412",
+    "start": {
+      "date": "1412",
+      "type": "start",
+      "entity_id": "ohm:2751412",
+      "name": "Republic of Venice",
+      "area_km2": 2575.993647960871
+    },
+    "end": {
+      "date": "1412",
+      "type": "end",
+      "entity_id": "ohm:2830034",
+      "name": "Republic of Venice",
+      "area_km2": 26210.028127338275
+    },
+    "ratio": 10.174725449375954
+  },
+  {
+    "date": "1421",
+    "start": {
+      "date": "1421",
+      "type": "start",
+      "entity_id": "ohm:2751411",
+      "name": "Republic of Venice",
+      "area_km2": 35631.69605703096
+    },
+    "end": {
+      "date": "1421",
+      "type": "end",
+      "entity_id": "ohm:2751412",
+      "name": "Republic of Venice",
+      "area_km2": 2575.993647960871
+    },
+    "ratio": 13.832214254579638
+  },
+  {
+    "date": "1431",
+    "start": {
+      "date": "1431",
+      "type": "start",
+      "entity_id": "ohm:2751479",
+      "name": "Republic of Venice",
+      "area_km2": 7944.444886769119
+    },
+    "end": {
+      "date": "1431",
+      "type": "end",
+      "entity_id": "ohm:2751411",
+      "name": "Republic of Venice",
+      "area_km2": 35631.69605703096
+    },
+    "ratio": 4.485108344872893
+  },
+  {
+    "date": "1438",
+    "start": {
+      "date": "1438",
+      "type": "start",
+      "entity_id": "ohm:2694211",
+      "name": "Cuzco",
+      "area_km2": 4108.218961742816
+    },
+    "end": {
+      "date": "1438",
+      "type": "end",
+      "entity_id": "ohm:2744853",
+      "name": "Cuzco",
+      "area_km2": 14926.975044470084
+    },
+    "ratio": 3.6334419327390632
+  },
+  {
+    "date": "1441",
+    "start": {
+      "date": "1441",
+      "type": "start",
+      "entity_id": "ohm:2800701",
+      "name": "Republic of Venice",
+      "area_km2": 18703.85650623694
+    },
+    "end": {
+      "date": "1441",
+      "type": "end",
+      "entity_id": "ohm:2751479",
+      "name": "Republic of Venice",
+      "area_km2": 7944.444886769119
+    },
+    "ratio": 2.354331457114999
+  },
+  {
+    "date": "1442",
+    "start": {
+      "date": "1442",
+      "type": "start",
+      "entity_id": "ohm:2751179",
+      "name": "Crown of Aragon",
+      "area_km2": 234052.3387239747
+    },
+    "end": {
+      "date": "1442",
+      "type": "end",
+      "entity_id": "ohm:2860663",
+      "name": "Crown of Aragon",
+      "area_km2": 87172.8585578176
+    },
+    "ratio": 2.684922148890402
+  },
+  {
+    "date": "1444",
+    "start": {
+      "date": "1444",
+      "type": "start",
+      "entity_id": "ohm:2856556",
+      "name": "Tlatelolco",
+      "area_km2": 320.302208683617
+    },
+    "end": {
+      "date": "1444",
+      "type": "end",
+      "entity_id": "ohm:2856557",
+      "name": "Tlatelolco",
+      "area_km2": 4.156603314001202
+    },
+    "ratio": 77.05864247490332
+  },
+  {
+    "date": "1449",
+    "start": {
+      "date": "1449",
+      "type": "start",
+      "entity_id": "ohm:2800700",
+      "name": "Republic of Venice",
+      "area_km2": 9985.558984977863
+    },
+    "end": {
+      "date": "1449",
+      "type": "end",
+      "entity_id": "ohm:2800701",
+      "name": "Republic of Venice",
+      "area_km2": 18703.85650623694
+    },
+    "ratio": 1.87309058354918
+  },
+  {
+    "date": "1460",
+    "start": {
+      "date": "1460",
+      "type": "start",
+      "entity_id": "ohm:2923447",
+      "name": "Ottoman Empire",
+      "area_km2": 80413.15372407065
+    },
+    "end": {
+      "date": "1460",
+      "type": "end",
+      "entity_id": "ohm:2851371",
+      "name": "Ottoman Empire",
+      "area_km2": 52240.43633756673
+    },
+    "ratio": 1.5392894730904951
+  },
+  {
+    "date": "1463-06-27",
+    "start": {
+      "date": "1463-06-27",
+      "type": "start",
+      "entity_id": "ohm:2692735",
+      "name": "San Marino",
+      "area_km2": 61.20847374718956
+    },
+    "end": {
+      "date": "1463-06-27",
+      "type": "end",
+      "entity_id": "ohm:2692734",
+      "name": "San Marino",
+      "area_km2": 26.92182935391478
+    },
+    "ratio": 2.2735629493279235
+  },
+  {
+    "date": "1466-10-19",
+    "start": {
+      "date": "1466-10-19",
+      "type": "start",
+      "entity_id": "ohm:2748600",
+      "name": "State of the Teutonic Order",
+      "area_km2": 37559.835122360746
+    },
+    "end": {
+      "date": "1466-10-19",
+      "type": "end",
+      "entity_id": "ohm:2748599",
+      "name": "State of the Teutonic Order",
+      "area_km2": 65730.98738151391
+    },
+    "ratio": 1.7500339702604777
+  },
+  {
+    "date": "1480",
+    "start": {
+      "date": "1480",
+      "type": "start",
+      "entity_id": "ohm:2747247",
+      "name": "Ottoman Empire",
+      "area_km2": 973738.4664080786
+    },
+    "end": {
+      "date": "1480",
+      "type": "end",
+      "entity_id": "ohm:2850424",
+      "name": "Ottoman Empire",
+      "area_km2": 70674.87697532531
+    },
+    "ratio": 13.777717175907352
+  },
+  {
+    "date": "1486",
+    "start": {
+      "date": "1486",
+      "type": "start",
+      "entity_id": "ohm:2856638",
+      "name": "Aztec Empire 1428-1465",
+      "area_km2": 13005.762203785973
+    },
+    "end": {
+      "date": "1486",
+      "type": "end",
+      "entity_id": "ohm:2856636",
+      "name": "Aztec Empire 1428-1465",
+      "area_km2": 5675.241692012619
+    },
+    "ratio": 2.2916666654197986
+  },
+  {
+    "date": "1489",
+    "start": {
+      "date": "1489",
+      "type": "start",
+      "entity_id": "ohm:2835826",
+      "name": "Republic of Venice",
+      "area_km2": 28504.037419417946
+    },
+    "end": {
+      "date": "1489",
+      "type": "end",
+      "entity_id": "ohm:2923330",
+      "name": "Republic of Venice",
+      "area_km2": 16024.769939749112
+    },
+    "ratio": 1.778748620204167
+  },
+  {
+    "date": "1510",
+    "start": {
+      "date": "1510",
+      "type": "start",
+      "entity_id": "ohm:2835817",
+      "name": "Republic of Venice",
+      "area_km2": 5874.1393773089285
+    },
+    "end": {
+      "date": "1510",
+      "type": "end",
+      "entity_id": "ohm:2923329",
+      "name": "Republic of Venice",
+      "area_km2": 29501.379195804795
+    },
+    "ratio": 5.022247056269206
+  },
+  {
+    "date": "1516-08-24",
+    "start": {
+      "date": "1516-08-24",
+      "type": "start",
+      "entity_id": "ohm:2960091",
+      "name": "Ottoman Empire",
+      "area_km2": 2545664.9660882326
+    },
+    "end": {
+      "date": "1516-08-24",
+      "type": "end",
+      "entity_id": "ohm:2747247",
+      "name": "Ottoman Empire",
+      "area_km2": 973738.4664080786
+    },
+    "ratio": 2.614321046059388
+  },
+  {
+    "date": "1517-01-22",
+    "start": {
+      "date": "1517-01-22",
+      "type": "start",
+      "entity_id": "ohm:2960100",
+      "name": "Ottoman Empire",
+      "area_km2": 4436804.779004364
+    },
+    "end": {
+      "date": "1517-01-22",
+      "type": "end",
+      "entity_id": "ohm:2960091",
+      "name": "Ottoman Empire",
+      "area_km2": 2545664.9660882326
+    },
+    "ratio": 1.7428863727586785
+  },
+  {
+    "date": "1519-04-16",
+    "start": {
+      "date": "1519-04-16",
+      "type": "start",
+      "entity_id": "ohm:2845473",
+      "name": "Viceroyalty of the Indies",
+      "area_km2": 323898.7100254265
+    },
+    "end": {
+      "date": "1519-04-16",
+      "type": "end",
+      "entity_id": "ohm:2845873",
+      "name": "Viceroyalty of the Indies",
+      "area_km2": 158225.0361734957
+    },
+    "ratio": 2.0470762267373894
+  },
+  {
+    "date": "1520",
+    "start": {
+      "date": "1520",
+      "type": "start",
+      "entity_id": "ohm:2849531",
+      "name": "Nogai Horde",
+      "area_km2": 306281.6497482219
+    },
+    "end": {
+      "date": "1520",
+      "type": "end",
+      "entity_id": "ohm:2849493",
+      "name": "Nogai Horde",
+      "area_km2": 695900.1040876036
+    },
+    "ratio": 2.2720920585992226
+  },
+  {
+    "date": "1521-08-18",
+    "start": {
+      "date": "1521-08-18",
+      "type": "start",
+      "entity_id": "ohm:2842082",
+      "name": "Kingdom of Mexico",
+      "area_km2": 222928.95414050948
+    },
+    "end": {
+      "date": "1521-08-18",
+      "type": "end",
+      "entity_id": "ohm:2842092",
+      "name": "Kingdom of Mexico",
+      "area_km2": 116046.45319358632
+    },
+    "ratio": 1.9210320350646475
+  },
+  {
+    "date": "1539",
+    "start": {
+      "date": "1539",
+      "type": "start",
+      "entity_id": "ohm:2922067",
+      "name": "Portuguese India",
+      "area_km2": 243.56645549336184
+    },
+    "end": {
+      "date": "1539",
+      "type": "end",
+      "entity_id": "ohm:2922065",
+      "name": "Portuguese India",
+      "area_km2": 118.74161527907975
+    },
+    "ratio": 2.051230774660635
+  },
+  {
+    "date": "1540",
+    "start": {
+      "date": "1540",
+      "type": "start",
+      "entity_id": "ohm:2871335",
+      "name": "Sultanate of Banjar",
+      "area_km2": 409050.0464652755
+    },
+    "end": {
+      "date": "1540",
+      "type": "end",
+      "entity_id": "ohm:2871336",
+      "name": "Sultanate of Banjar",
+      "area_km2": 192280.8402998992
+    },
+    "ratio": 2.127357285454353
+  },
+  {
+    "date": "1540",
+    "start": {
+      "date": "1540",
+      "type": "start",
+      "entity_id": "ohm:2748407",
+      "name": "Dai Viet (M\u1ea1c dynasty)",
+      "area_km2": 46762.49648190931
+    },
+    "end": {
+      "date": "1540",
+      "type": "end",
+      "entity_id": "ohm:2748069",
+      "name": "Dai Viet (M\u1ea1c dynasty)",
+      "area_km2": 188883.8109547795
+    },
+    "ratio": 4.039215721253285
+  },
+  {
+    "date": "1546",
+    "start": {
+      "date": "1546",
+      "type": "start",
+      "entity_id": "ohm:2842589",
+      "name": "Province of Caracas",
+      "area_km2": 565637.4946307458
+    },
+    "end": {
+      "date": "1546",
+      "type": "end",
+      "entity_id": "ohm:2842616",
+      "name": "Province of Caracas",
+      "area_km2": 113880.82743404384
+    },
+    "ratio": 4.96692469993112
+  },
+  {
+    "date": "1550",
+    "start": {
+      "date": "1550",
+      "type": "start",
+      "entity_id": "ohm:2863643",
+      "name": "Kingdom of Rwanda",
+      "area_km2": 9931.376890866013
+    },
+    "end": {
+      "date": "1550",
+      "type": "end",
+      "entity_id": "ohm:2863644",
+      "name": "Kingdom of Rwanda",
+      "area_km2": 868.0297876561012
+    },
+    "ratio": 11.441285808501144
+  },
+  {
+    "date": "1554",
+    "start": {
+      "date": "1554",
+      "type": "start",
+      "entity_id": "ohm:2748460",
+      "name": "Dai Viet (M\u1ea1c dynasty)",
+      "area_km2": 87573.74722203301
+    },
+    "end": {
+      "date": "1554",
+      "type": "end",
+      "entity_id": "ohm:2748407",
+      "name": "Dai Viet (M\u1ea1c dynasty)",
+      "area_km2": 46762.49648190931
+    },
+    "ratio": 1.8727346444369597
+  },
+  {
+    "date": "1570",
+    "start": {
+      "date": "1570",
+      "type": "start",
+      "entity_id": "ohm:2860737",
+      "name": "Spanish Philippines",
+      "area_km2": 331842.18813136284
+    },
+    "end": {
+      "date": "1570",
+      "type": "end",
+      "entity_id": "ohm:2860738",
+      "name": "Spanish Philippines",
+      "area_km2": 7665.088890569155
+    },
+    "ratio": 43.2926731664716
+  },
+  {
+    "date": "1572",
+    "start": {
+      "date": "1572",
+      "type": "start",
+      "entity_id": "ohm:2835825",
+      "name": "Republic of Venice",
+      "area_km2": 40776.55521717298
+    },
+    "end": {
+      "date": "1572",
+      "type": "end",
+      "entity_id": "ohm:2923227",
+      "name": "Republic of Venice",
+      "area_km2": 4174.603522542443
+    },
+    "ratio": 9.767767165668223
+  },
+  {
+    "date": "1585",
+    "start": {
+      "date": "1585",
+      "type": "start",
+      "entity_id": "ohm:2842588",
+      "name": "Province of Caracas",
+      "area_km2": 1039919.0038297788
+    },
+    "end": {
+      "date": "1585",
+      "type": "end",
+      "entity_id": "ohm:2842589",
+      "name": "Province of Caracas",
+      "area_km2": 565637.4946307458
+    },
+    "ratio": 1.838490223334026
+  },
+  {
+    "date": "1588",
+    "start": {
+      "date": "1588",
+      "type": "start",
+      "entity_id": "ohm:2962010",
+      "name": "Portuguese Cape Verde",
+      "area_km2": 30397.66814066252
+    },
+    "end": {
+      "date": "1588",
+      "type": "end",
+      "entity_id": "ohm:2962006",
+      "name": "Portuguese Cape Verde",
+      "area_km2": 10167.773868358277
+    },
+    "ratio": 2.9896089875935283
+  },
+  {
+    "date": "1603",
+    "start": {
+      "date": "1603",
+      "type": "start",
+      "entity_id": "ohm:2861317",
+      "name": "New France",
+      "area_km2": 1419872.8659449907
+    },
+    "end": {
+      "date": "1603",
+      "type": "end",
+      "entity_id": "ohm:2861318",
+      "name": "New France",
+      "area_km2": 405203.63884317747
+    },
+    "ratio": 3.5040970263707627
+  },
+  {
+    "date": "1603",
+    "start": {
+      "date": "1603",
+      "type": "start",
+      "entity_id": "ohm:2861306",
+      "name": "Colony of Canada",
+      "area_km2": 1364289.7891340954
+    },
+    "end": {
+      "date": "1603",
+      "type": "end",
+      "entity_id": "ohm:2861296",
+      "name": "Colony of Canada",
+      "area_km2": 405203.63884317747
+    },
+    "ratio": 3.366923833727231
+  },
+  {
+    "date": "1606",
+    "start": {
+      "date": "1606",
+      "type": "start",
+      "entity_id": "ohm:2864422",
+      "name": "Portuguese East Indies",
+      "area_km2": 77207.49891232161
+    },
+    "end": {
+      "date": "1606",
+      "type": "end",
+      "entity_id": "ohm:2864423",
+      "name": "Portuguese East Indies",
+      "area_km2": 117078.57313470017
+    },
+    "ratio": 1.5164145294702132
+  },
+  {
+    "date": "1617",
+    "start": {
+      "date": "1617",
+      "type": "start",
+      "entity_id": "ohm:2962057",
+      "name": "Portuguese Angola",
+      "area_km2": 348198.93092772766
+    },
+    "end": {
+      "date": "1617",
+      "type": "end",
+      "entity_id": "ohm:2962058",
+      "name": "Portuguese Angola",
+      "area_km2": 186620.22844692503
+    },
+    "ratio": 1.8658155861531152
+  },
+  {
+    "date": "1629",
+    "start": {
+      "date": "1629",
+      "type": "start",
+      "entity_id": "ohm:2847786",
+      "name": "Province of Maine",
+      "area_km2": 22095.7545741601
+    },
+    "end": {
+      "date": "1629",
+      "type": "end",
+      "entity_id": "ohm:2847787",
+      "name": "Province of Maine",
+      "area_km2": 46315.56337254512
+    },
+    "ratio": 2.0961295174191017
+  },
+  {
+    "date": "1633",
+    "start": {
+      "date": "1633",
+      "type": "start",
+      "entity_id": "ohm:2871333",
+      "name": "Sultanate of Banjar",
+      "area_km2": 166531.40831053592
+    },
+    "end": {
+      "date": "1633",
+      "type": "end",
+      "entity_id": "ohm:2871334",
+      "name": "Sultanate of Banjar",
+      "area_km2": 371035.13983016886
+    },
+    "ratio": 2.2280189880955605
+  },
+  {
+    "date": "1635-06-28",
+    "start": {
+      "date": "1635-06-28",
+      "type": "start",
+      "entity_id": "ohm:2861783",
+      "name": "Company of the American Islands",
+      "area_km2": 4408.872693795032
+    },
+    "end": {
+      "date": "1635-06-28",
+      "type": "end",
+      "entity_id": "ohm:2861784",
+      "name": "Company of the American Islands",
+      "area_km2": 312.4049044404567
+    },
+    "ratio": 14.112687192576866
+  },
+  {
+    "date": "1635-09-15",
+    "start": {
+      "date": "1635-09-15",
+      "type": "start",
+      "entity_id": "ohm:2861782",
+      "name": "Company of the American Islands",
+      "area_km2": 2033.7634827877216
+    },
+    "end": {
+      "date": "1635-09-15",
+      "type": "end",
+      "entity_id": "ohm:2861783",
+      "name": "Company of the American Islands",
+      "area_km2": 4408.872693795032
+    },
+    "ratio": 2.16783944205336
+  },
+  {
+    "date": "1640",
+    "start": {
+      "date": "1640",
+      "type": "start",
+      "entity_id": "ohm:2961395",
+      "name": "Tsardom of Russia",
+      "area_km2": 10026861.357976284
+    },
+    "end": {
+      "date": "1640",
+      "type": "end",
+      "entity_id": "ohm:2851884",
+      "name": "Tsardom of Russia",
+      "area_km2": 3660771.2474783817
+    },
+    "ratio": 2.7390024342228436
+  },
+  {
+    "date": "1640",
+    "start": {
+      "date": "1640",
+      "type": "start",
+      "entity_id": "ohm:2841734",
+      "name": "Captaincy General of Santo Domingo",
+      "area_km2": 60073.766020536954
+    },
+    "end": {
+      "date": "1640",
+      "type": "end",
+      "entity_id": "ohm:2841735",
+      "name": "Captaincy General of Santo Domingo",
+      "area_km2": 91903.7367099838
+    },
+    "ratio": 1.5298480983956522
+  },
+  {
+    "date": "1643",
+    "start": {
+      "date": "1643",
+      "type": "start",
+      "entity_id": "ohm:2841321",
+      "name": "New Kingdom of Le\u00f3n",
+      "area_km2": 196894.9510472149
+    },
+    "end": {
+      "date": "1643",
+      "type": "end",
+      "entity_id": "ohm:2841322",
+      "name": "New Kingdom of Le\u00f3n",
+      "area_km2": 702133.8898887985
+    },
+    "ratio": 3.566032984362451
+  },
+  {
+    "date": "1644-06-05",
+    "start": {
+      "date": "1644-06-05",
+      "type": "start",
+      "entity_id": "ohm:2694501",
+      "name": "Qing",
+      "area_km2": 8571618.759746151
+    },
+    "end": {
+      "date": "1644-06-05",
+      "type": "end",
+      "entity_id": "ohm:2918531",
+      "name": "Qing",
+      "area_km2": 2845289.826424087
+    },
+    "ratio": 3.0125643722273523
+  },
+  {
+    "date": "1646",
+    "start": {
+      "date": "1646",
+      "type": "start",
+      "entity_id": "ohm:2864418",
+      "name": "Portuguese East Indies",
+      "area_km2": 17643.80425900472
+    },
+    "end": {
+      "date": "1646",
+      "type": "end",
+      "entity_id": "ohm:2864419",
+      "name": "Portuguese East Indies",
+      "area_km2": 74210.49191588801
+    },
+    "ratio": 4.206036908282624
+  },
+  {
+    "date": "1649",
+    "start": {
+      "date": "1649",
+      "type": "start",
+      "entity_id": "ohm:2861781",
+      "name": "Company of the American Islands",
+      "area_km2": 902.9901665805564
+    },
+    "end": {
+      "date": "1649",
+      "type": "end",
+      "entity_id": "ohm:2861780",
+      "name": "Company of the American Islands",
+      "area_km2": 2404.439690633521
+    },
+    "ratio": 2.6627529065334725
+  },
+  {
+    "date": "1650",
+    "start": {
+      "date": "1650",
+      "type": "start",
+      "entity_id": "ohm:2863642",
+      "name": "Kingdom of Rwanda",
+      "area_km2": 39781.39542325684
+    },
+    "end": {
+      "date": "1650",
+      "type": "end",
+      "entity_id": "ohm:2863643",
+      "name": "Kingdom of Rwanda",
+      "area_km2": 9931.376890866013
+    },
+    "ratio": 4.005627402968081
+  },
+  {
+    "date": "1652-02",
+    "start": {
+      "date": "1652-02",
+      "type": "start",
+      "entity_id": "ohm:2802011",
+      "name": "Commonwealth",
+      "area_km2": 271788.3709452011
+    },
+    "end": {
+      "date": "1652-02",
+      "type": "end",
+      "entity_id": "ohm:2802013",
+      "name": "Commonwealth",
+      "area_km2": 171827.03308002464
+    },
+    "ratio": 1.5817555949919804
+  },
+  {
+    "date": "1653",
+    "start": {
+      "date": "1653",
+      "type": "start",
+      "entity_id": "ohm:2864417",
+      "name": "Portuguese East Indies",
+      "area_km2": 1112.0947880514718
+    },
+    "end": {
+      "date": "1653",
+      "type": "end",
+      "entity_id": "ohm:2864418",
+      "name": "Portuguese East Indies",
+      "area_km2": 17643.80425900472
+    },
+    "ratio": 15.865378067204915
+  },
+  {
+    "date": "1658",
+    "start": {
+      "date": "1658",
+      "type": "start",
+      "entity_id": "ohm:2847814",
+      "name": "Massachusetts Bay Colony",
+      "area_km2": 39600.34575911147
+    },
+    "end": {
+      "date": "1658",
+      "type": "end",
+      "entity_id": "ohm:2847776",
+      "name": "Massachusetts Bay Colony",
+      "area_km2": 17504.591184951372
+    },
+    "ratio": 2.2622833827250837
+  },
+  {
+    "date": "1658-03-08",
+    "start": {
+      "date": "1658-03-08",
+      "type": "start",
+      "entity_id": "ohm:2851865",
+      "name": "Denmark\u2013Norway",
+      "area_km2": 115840.38610391351
+    },
+    "end": {
+      "date": "1658-03-08",
+      "type": "end",
+      "entity_id": "ohm:2851862",
+      "name": "Denmark\u2013Norway",
+      "area_km2": 178383.1319306318
+    },
+    "ratio": 1.539904500755159
+  },
+  {
+    "date": "1659",
+    "start": {
+      "date": "1659",
+      "type": "start",
+      "entity_id": "ohm:2887746",
+      "name": "French St Louis",
+      "area_km2": 127.25542963609358
+    },
+    "end": {
+      "date": "1659",
+      "type": "end",
+      "entity_id": "ohm:2887747",
+      "name": "French St Louis",
+      "area_km2": 2.213586763922192
+    },
+    "ratio": 57.488340511493334
+  },
+  {
+    "date": "1660-05-27",
+    "start": {
+      "date": "1660-05-27",
+      "type": "start",
+      "entity_id": "ohm:2859885",
+      "name": "Denmark\u2013Norway",
+      "area_km2": 607798.7313944624
+    },
+    "end": {
+      "date": "1660-05-27",
+      "type": "end",
+      "entity_id": "ohm:2851865",
+      "name": "Denmark\u2013Norway",
+      "area_km2": 115840.38610391351
+    },
+    "ratio": 5.24686382561987
+  },
+  {
+    "date": "1663",
+    "start": {
+      "date": "1663",
+      "type": "start",
+      "entity_id": "ohm:2847762",
+      "name": "Colony of Virginia",
+      "area_km2": 163082.95582423892
+    },
+    "end": {
+      "date": "1663",
+      "type": "end",
+      "entity_id": "ohm:2919891",
+      "name": "Colony of Virginia",
+      "area_km2": 292123.75039617805
+    },
+    "ratio": 1.7912586200057081
+  },
+  {
+    "date": "1668",
+    "start": {
+      "date": "1668",
+      "type": "start",
+      "entity_id": "ohm:2835824",
+      "name": "Republic of Venice",
+      "area_km2": 2077.472925214807
+    },
+    "end": {
+      "date": "1668",
+      "type": "end",
+      "entity_id": "ohm:2835825",
+      "name": "Republic of Venice",
+      "area_km2": 40776.55521717298
+    },
+    "ratio": 19.627959874835312
+  },
+  {
+    "date": "1672",
+    "start": {
+      "date": "1672",
+      "type": "start",
+      "entity_id": "ohm:2832974",
+      "name": "British Guiana",
+      "area_km2": 1261.920781313908
+    },
+    "end": {
+      "date": "1672",
+      "type": "end",
+      "entity_id": "ohm:2832975",
+      "name": "British Guiana",
+      "area_km2": 2106.176981385342
+    },
+    "ratio": 1.669024722132238
+  },
+  {
+    "date": "1673",
+    "start": {
+      "date": "1673",
+      "type": "start",
+      "entity_id": "ohm:2861316",
+      "name": "New France",
+      "area_km2": 2535017.9165891623
+    },
+    "end": {
+      "date": "1673",
+      "type": "end",
+      "entity_id": "ohm:2861317",
+      "name": "New France",
+      "area_km2": 1419872.8659449907
+    },
+    "ratio": 1.7853837321568866
+  },
+  {
+    "date": "1673",
+    "start": {
+      "date": "1673",
+      "type": "start",
+      "entity_id": "ohm:2861309",
+      "name": "Colony of Canada",
+      "area_km2": 2295856.0857710345
+    },
+    "end": {
+      "date": "1673",
+      "type": "end",
+      "entity_id": "ohm:2861310",
+      "name": "Colony of Canada",
+      "area_km2": 1201927.5103781656
+    },
+    "ratio": 1.9101452175336957
+  },
+  {
+    "date": "1682",
+    "start": {
+      "date": "1682",
+      "type": "start",
+      "entity_id": "ohm:2861315",
+      "name": "New France",
+      "area_km2": 5671468.6231299
+    },
+    "end": {
+      "date": "1682",
+      "type": "end",
+      "entity_id": "ohm:2861316",
+      "name": "New France",
+      "area_km2": 2535017.9165891623
+    },
+    "ratio": 2.237249916860862
+  },
+  {
+    "date": "1682",
+    "start": {
+      "date": "1682",
+      "type": "start",
+      "entity_id": "ohm:2841320",
+      "name": "New Kingdom of Le\u00f3n",
+      "area_km2": 63352.4114533307
+    },
+    "end": {
+      "date": "1682",
+      "type": "end",
+      "entity_id": "ohm:2841321",
+      "name": "New Kingdom of Le\u00f3n",
+      "area_km2": 196894.9510472149
+    },
+    "ratio": 3.1079314351318716
+  },
+  {
+    "date": "1693",
+    "start": {
+      "date": "1693",
+      "type": "start",
+      "entity_id": "ohm:2961642",
+      "name": "French India",
+      "area_km2": 9.658331103767882
+    },
+    "end": {
+      "date": "1693",
+      "type": "end",
+      "entity_id": "ohm:2961648",
+      "name": "French India",
+      "area_km2": 270.17398300422633
+    },
+    "ratio": 27.973153964335182
+  },
+  {
+    "date": "1697-09-20",
+    "start": {
+      "date": "1697-09-20",
+      "type": "start",
+      "entity_id": "ohm:2922309",
+      "name": "French India",
+      "area_km2": 270.17398300422633
+    },
+    "end": {
+      "date": "1697-09-20",
+      "type": "end",
+      "entity_id": "ohm:2961642",
+      "name": "French India",
+      "area_km2": 9.658331103767882
+    },
+    "ratio": 27.973153964335182
+  },
+  {
+    "date": "1699-01-26",
+    "start": {
+      "date": "1699-01-26",
+      "type": "start",
+      "entity_id": "ohm:2923446",
+      "name": "Republic of Venice",
+      "area_km2": 56467.91920382636
+    },
+    "end": {
+      "date": "1699-01-26",
+      "type": "end",
+      "entity_id": "ohm:2835824",
+      "name": "Republic of Venice",
+      "area_km2": 2077.472925214807
+    },
+    "ratio": 27.181061432118383
+  },
+  {
+    "date": "1703",
+    "start": {
+      "date": "1703",
+      "type": "start",
+      "entity_id": "ohm:2860769",
+      "name": "Sultanate of Sulu",
+      "area_km2": 104997.71497241284
+    },
+    "end": {
+      "date": "1703",
+      "type": "end",
+      "entity_id": "ohm:2860770",
+      "name": "Sultanate of Sulu",
+      "area_km2": 29991.807801398478
+    },
+    "ratio": 3.500879829175117
+  },
+  {
+    "date": "1709",
+    "start": {
+      "date": "1709",
+      "type": "start",
+      "entity_id": "ohm:2850570",
+      "name": "Viceroyalty of Peru",
+      "area_km2": 8988788.190145016
+    },
+    "end": {
+      "date": "1709",
+      "type": "end",
+      "entity_id": "ohm:2861450",
+      "name": "Viceroyalty of Peru",
+      "area_km2": 13956276.59591169
+    },
+    "ratio": 1.5526316006881604
+  },
+  {
+    "date": "1709",
+    "start": {
+      "date": "1709",
+      "type": "start",
+      "entity_id": "ohm:2848716",
+      "name": "State of Brazil",
+      "area_km2": 4231158.6250552125
+    },
+    "end": {
+      "date": "1709",
+      "type": "end",
+      "entity_id": "ohm:2848717",
+      "name": "State of Brazil",
+      "area_km2": 847581.8844796384
+    },
+    "ratio": 4.992035226959665
+  },
+  {
+    "date": "1709",
+    "start": {
+      "date": "1709",
+      "type": "start",
+      "entity_id": "ohm:2851354",
+      "name": "Khanate of Bukhara",
+      "area_km2": 243773.39642122216
+    },
+    "end": {
+      "date": "1709",
+      "type": "end",
+      "entity_id": "ohm:2851362",
+      "name": "Khanate of Bukhara",
+      "area_km2": 403213.67426049506
+    },
+    "ratio": 1.654051181055754
+  },
+  {
+    "date": "1709",
+    "start": {
+      "date": "1709",
+      "type": "start",
+      "entity_id": "ohm:2848721",
+      "name": "State of Maranh\u00e3o",
+      "area_km2": 3495515.5995246787
+    },
+    "end": {
+      "date": "1709",
+      "type": "end",
+      "entity_id": "ohm:2848722",
+      "name": "State of Maranh\u00e3o",
+      "area_km2": 1980469.5669431756
+    },
+    "ratio": 1.7649933419173682
+  },
+  {
+    "date": "1713-04-11",
+    "start": {
+      "date": "1713-04-11",
+      "type": "start",
+      "entity_id": "ohm:2830927",
+      "name": "Colony of Acadia",
+      "area_km2": 150187.3434084625
+    },
+    "end": {
+      "date": "1713-04-11",
+      "type": "end",
+      "entity_id": "ohm:2830928",
+      "name": "Colony of Acadia",
+      "area_km2": 239161.83081812746
+    },
+    "ratio": 1.5924233386809583
+  },
+  {
+    "date": "1717",
+    "start": {
+      "date": "1717",
+      "type": "start",
+      "entity_id": "ohm:2861307",
+      "name": "Colony of Canada",
+      "area_km2": 1310146.1949700597
+    },
+    "end": {
+      "date": "1717",
+      "type": "end",
+      "entity_id": "ohm:2861308",
+      "name": "Colony of Canada",
+      "area_km2": 2166891.998428553
+    },
+    "ratio": 1.653931451885087
+  },
+  {
+    "date": "1717",
+    "start": {
+      "date": "1717",
+      "type": "start",
+      "entity_id": "ohm:2890039",
+      "name": "Dzungar Khanate",
+      "area_km2": 3534017.6573792147
+    },
+    "end": {
+      "date": "1717",
+      "type": "end",
+      "entity_id": "ohm:2890040",
+      "name": "Dzungar Khanate",
+      "area_km2": 2214418.001406169
+    },
+    "ratio": 1.5959126303774138
+  },
+  {
+    "date": "1718-07-21",
+    "start": {
+      "date": "1718-07-21",
+      "type": "start",
+      "entity_id": "ohm:2799670",
+      "name": "Republic of Venice",
+      "area_km2": 17957.650753113776
+    },
+    "end": {
+      "date": "1718-07-21",
+      "type": "end",
+      "entity_id": "ohm:2923446",
+      "name": "Republic of Venice",
+      "area_km2": 56467.91920382636
+    },
+    "ratio": 3.144504811913389
+  },
+  {
+    "date": "1720",
+    "start": {
+      "date": "1720",
+      "type": "start",
+      "entity_id": "ohm:2890038",
+      "name": "Dzungar Khanate",
+      "area_km2": 2214418.001406169
+    },
+    "end": {
+      "date": "1720",
+      "type": "end",
+      "entity_id": "ohm:2890039",
+      "name": "Dzungar Khanate",
+      "area_km2": 3534017.6573792147
+    },
+    "ratio": 1.5959126303774138
+  },
+  {
+    "date": "1721",
+    "start": {
+      "date": "1721",
+      "type": "start",
+      "entity_id": "ohm:2870659",
+      "name": "Denmark\u2013Norway",
+      "area_km2": 2972048.6204298204
+    },
+    "end": {
+      "date": "1721",
+      "type": "end",
+      "entity_id": "ohm:2840523",
+      "name": "Denmark\u2013Norway",
+      "area_km2": 608054.5296119646
+    },
+    "ratio": 4.8877994911516565
+  },
+  {
+    "date": "1727",
+    "start": {
+      "date": "1727",
+      "type": "start",
+      "entity_id": "ohm:2861369",
+      "name": "Province of Massachusetts Bay",
+      "area_km2": 129234.41965259411
+    },
+    "end": {
+      "date": "1727",
+      "type": "end",
+      "entity_id": "ohm:2847815",
+      "name": "Province of Massachusetts Bay",
+      "area_km2": 73651.34284169899
+    },
+    "ratio": 1.7546783896440485
+  },
+  {
+    "date": "1727",
+    "start": {
+      "date": "1727",
+      "type": "start",
+      "entity_id": "ohm:2861363",
+      "name": "Colony of Acadia",
+      "area_km2": 94398.21372325224
+    },
+    "end": {
+      "date": "1727",
+      "type": "end",
+      "entity_id": "ohm:2830927",
+      "name": "Colony of Acadia",
+      "area_km2": 150187.3434084625
+    },
+    "ratio": 1.590997726384607
+  },
+  {
+    "date": "1732-06-09",
+    "start": {
+      "date": "1732-06-09",
+      "type": "start",
+      "entity_id": "ohm:2847706",
+      "name": "Colony of South Carolina",
+      "area_km2": 84323.5454320839
+    },
+    "end": {
+      "date": "1732-06-09",
+      "type": "end",
+      "entity_id": "ohm:2847707",
+      "name": "Colony of South Carolina",
+      "area_km2": 148643.62534700433
+    },
+    "ratio": 1.7627772241470239
+  },
+  {
+    "date": "1733-06-28",
+    "start": {
+      "date": "1733-06-28",
+      "type": "start",
+      "entity_id": "ohm:2696415",
+      "name": "Danish West Indies",
+      "area_km2": 1902.2892088699934
+    },
+    "end": {
+      "date": "1733-06-28",
+      "type": "end",
+      "entity_id": "ohm:2861918",
+      "name": "Danish West Indies",
+      "area_km2": 1040.7288990359607
+    },
+    "ratio": 1.8278431689867611
+  },
+  {
+    "date": "1734",
+    "start": {
+      "date": "1734",
+      "type": "start",
+      "entity_id": "ohm:2750075",
+      "name": "Kingdom of Sardinia",
+      "area_km2": 16051.648854669716
+    },
+    "end": {
+      "date": "1734",
+      "type": "end",
+      "entity_id": "ohm:2848875",
+      "name": "Kingdom of Sardinia",
+      "area_km2": 65890.73286643361
+    },
+    "ratio": 4.1049199034319015
+  },
+  {
+    "date": "1739",
+    "start": {
+      "date": "1739",
+      "type": "start",
+      "entity_id": "ohm:2961644",
+      "name": "French India",
+      "area_km2": 578.8214866580231
+    },
+    "end": {
+      "date": "1739",
+      "type": "end",
+      "entity_id": "ohm:2922308",
+      "name": "French India",
+      "area_km2": 322.13444706940317
+    },
+    "ratio": 1.7968320119869616
+  },
+  {
+    "date": "1739",
+    "start": {
+      "date": "1739",
+      "type": "start",
+      "entity_id": "ohm:2848984",
+      "name": "Viceroyalty of New Granada",
+      "area_km2": 3041198.2170265405
+    },
+    "end": {
+      "date": "1739",
+      "type": "end",
+      "entity_id": "ohm:2860802",
+      "name": "Viceroyalty of New Granada",
+      "area_km2": 1958880.537425563
+    },
+    "ratio": 1.5525184710974778
+  },
+  {
+    "date": "1750",
+    "start": {
+      "date": "1750",
+      "type": "start",
+      "entity_id": "ohm:2879283",
+      "name": "Kingdom of Cayor",
+      "area_km2": 22223.413750329986
+    },
+    "end": {
+      "date": "1750",
+      "type": "end",
+      "entity_id": "ohm:2879284",
+      "name": "Kingdom of Cayor",
+      "area_km2": 14079.593074625858
+    },
+    "ratio": 1.578413071495714
+  },
+  {
+    "date": "1756",
+    "start": {
+      "date": "1756",
+      "type": "start",
+      "entity_id": "ohm:2879282",
+      "name": "Kingdom of Cayor",
+      "area_km2": 14079.593074625858
+    },
+    "end": {
+      "date": "1756",
+      "type": "end",
+      "entity_id": "ohm:2879283",
+      "name": "Kingdom of Cayor",
+      "area_km2": 22223.413750329986
+    },
+    "ratio": 1.578413071495714
+  },
+  {
+    "date": "1758",
+    "start": {
+      "date": "1758",
+      "type": "start",
+      "entity_id": "ohm:2848233",
+      "name": "Company Raj",
+      "area_km2": 134893.84819505905
+    },
+    "end": {
+      "date": "1758",
+      "type": "end",
+      "entity_id": "ohm:2848237",
+      "name": "Company Raj",
+      "area_km2": 8641.925750016302
+    },
+    "ratio": 15.609234804499978
+  },
+  {
+    "date": "1762",
+    "start": {
+      "date": "1762",
+      "type": "start",
+      "entity_id": "ohm:2841676",
+      "name": "Captaincy General of Cuba",
+      "area_km2": 184725.1064706349
+    },
+    "end": {
+      "date": "1762",
+      "type": "end",
+      "entity_id": "ohm:2841677",
+      "name": "Captaincy General of Cuba",
+      "area_km2": 111097.1296384407
+    },
+    "ratio": 1.6627351856147163
+  },
+  {
+    "date": "1762-11-23",
+    "start": {
+      "date": "1762-11-23",
+      "type": "start",
+      "entity_id": "ohm:2861204",
+      "name": "French Louisiana",
+      "area_km2": 1473660.5071172377
+    },
+    "end": {
+      "date": "1762-11-23",
+      "type": "end",
+      "entity_id": "ohm:2861206",
+      "name": "French Louisiana",
+      "area_km2": 3966904.312161193
+    },
+    "ratio": 2.6918712233940627
+  },
+  {
+    "date": "1762-11-23",
+    "start": {
+      "date": "1762-11-23",
+      "type": "start",
+      "entity_id": "ohm:2841675",
+      "name": "Captaincy General of Cuba",
+      "area_km2": 2677968.9115145905
+    },
+    "end": {
+      "date": "1762-11-23",
+      "type": "end",
+      "entity_id": "ohm:2841676",
+      "name": "Captaincy General of Cuba",
+      "area_km2": 184725.1064706349
+    },
+    "ratio": 14.497048953875135
+  },
+  {
+    "date": "1762-11-23",
+    "start": {
+      "date": "1762-11-23",
+      "type": "start",
+      "entity_id": "ohm:2861313",
+      "name": "New France",
+      "area_km2": 2919897.3615801586
+    },
+    "end": {
+      "date": "1762-11-23",
+      "type": "end",
+      "entity_id": "ohm:2861364",
+      "name": "New France",
+      "area_km2": 5413141.166624113
+    },
+    "ratio": 1.8538806321927315
+  },
+  {
+    "date": "1763",
+    "start": {
+      "date": "1763",
+      "type": "start",
+      "entity_id": "ohm:2922053",
+      "name": "Portuguese Goa",
+      "area_km2": 4394.075657521239
+    },
+    "end": {
+      "date": "1763",
+      "type": "end",
+      "entity_id": "ohm:2860979",
+      "name": "Portuguese Goa",
+      "area_km2": 1255.6991340435545
+    },
+    "ratio": 3.4993061143329802
+  },
+  {
+    "date": "1763-02-10",
+    "start": {
+      "date": "1763-02-10",
+      "type": "start",
+      "entity_id": "ohm:2861340",
+      "name": "Colony of New York",
+      "area_km2": 161479.3522948813
+    },
+    "end": {
+      "date": "1763-02-10",
+      "type": "end",
+      "entity_id": "ohm:2861380",
+      "name": "Colony of New York",
+      "area_km2": 81053.19555661235
+    },
+    "ratio": 1.9922638606160143
+  },
+  {
+    "date": "1763-02-10",
+    "start": {
+      "date": "1763-02-10",
+      "type": "start",
+      "entity_id": "ohm:2861333",
+      "name": "Colony of Virginia",
+      "area_km2": 1109556.4982037388
+    },
+    "end": {
+      "date": "1763-02-10",
+      "type": "end",
+      "entity_id": "ohm:2847760",
+      "name": "Colony of Virginia",
+      "area_km2": 103364.23138369936
+    },
+    "ratio": 10.73443379155932
+  },
+  {
+    "date": "1763-02-10",
+    "start": {
+      "date": "1763-02-10",
+      "type": "start",
+      "entity_id": "ohm:2861342",
+      "name": "Colony of Pennsylvania",
+      "area_km2": 122931.2942868372
+    },
+    "end": {
+      "date": "1763-02-10",
+      "type": "end",
+      "entity_id": "ohm:2847778",
+      "name": "Colony of Pennsylvania",
+      "area_km2": 81882.48680279213
+    },
+    "ratio": 1.5013136396664168
+  },
+  {
+    "date": "1763-02-10",
+    "start": {
+      "date": "1763-02-10",
+      "type": "start",
+      "entity_id": "ohm:2861303",
+      "name": "Colony of Georgia",
+      "area_km2": 374713.19870418304
+    },
+    "end": {
+      "date": "1763-02-10",
+      "type": "end",
+      "entity_id": "ohm:2847709",
+      "name": "Colony of Georgia",
+      "area_km2": 64320.079914920425
+    },
+    "ratio": 5.825757666965527
+  },
+  {
+    "date": "1763-02-10",
+    "start": {
+      "date": "1763-02-10",
+      "type": "start",
+      "entity_id": "ohm:2861327",
+      "name": "Newfoundland Colony",
+      "area_km2": 141223.8349371716
+    },
+    "end": {
+      "date": "1763-02-10",
+      "type": "end",
+      "entity_id": "ohm:2830963",
+      "name": "Newfoundland Colony",
+      "area_km2": 13470.844840548476
+    },
+    "ratio": 10.4836657692081
+  },
+  {
+    "date": "1763-10-07",
+    "start": {
+      "date": "1763-10-07",
+      "type": "start",
+      "entity_id": "ohm:2830925",
+      "name": "Colony of Nova Scotia",
+      "area_km2": 183372.27414108944
+    },
+    "end": {
+      "date": "1763-10-07",
+      "type": "end",
+      "entity_id": "ohm:2830926",
+      "name": "Colony of Nova Scotia",
+      "area_km2": 72531.87853551112
+    },
+    "ratio": 2.5281611043799397
+  },
+  {
+    "date": "1767",
+    "start": {
+      "date": "1767",
+      "type": "start",
+      "entity_id": "ohm:2918612",
+      "name": "West Florida",
+      "area_km2": 146334.00537011202
+    },
+    "end": {
+      "date": "1767",
+      "type": "end",
+      "entity_id": "ohm:2744899",
+      "name": "West Florida",
+      "area_km2": 54975.46861892783
+    },
+    "ratio": 2.6618055115537445
+  },
+  {
+    "date": "1768",
+    "start": {
+      "date": "1768",
+      "type": "start",
+      "entity_id": "ohm:2848836",
+      "name": "Governorate of Chile",
+      "area_km2": 1000330.5387195137
+    },
+    "end": {
+      "date": "1768",
+      "type": "end",
+      "entity_id": "ohm:2848834",
+      "name": "Governorate of Chile",
+      "area_km2": 6424.68241956236
+    },
+    "ratio": 155.70116519279324
+  },
+  {
+    "date": "1768-11-05",
+    "start": {
+      "date": "1768-11-05",
+      "type": "start",
+      "entity_id": "ohm:2919897",
+      "name": "Colony of Georgia",
+      "area_km2": 283354.66195299884
+    },
+    "end": {
+      "date": "1768-11-05",
+      "type": "end",
+      "entity_id": "ohm:2919898",
+      "name": "Colony of Georgia",
+      "area_km2": 133215.9294062229
+    },
+    "ratio": 2.127032879746306
+  },
+  {
+    "date": "1768-11-05",
+    "start": {
+      "date": "1768-11-05",
+      "type": "start",
+      "entity_id": "ohm:2919894",
+      "name": "Colony of North Carolina",
+      "area_km2": 248539.54959755213
+    },
+    "end": {
+      "date": "1768-11-05",
+      "type": "end",
+      "entity_id": "ohm:2861341",
+      "name": "Colony of North Carolina",
+      "area_km2": 137810.65355148455
+    },
+    "ratio": 1.8034857479628779
+  },
+  {
+    "date": "1768-11-05",
+    "start": {
+      "date": "1768-11-05",
+      "type": "start",
+      "entity_id": "ohm:2919248",
+      "name": "Colony of Virginia",
+      "area_km2": 271098.6603013225
+    },
+    "end": {
+      "date": "1768-11-05",
+      "type": "end",
+      "entity_id": "ohm:2861333",
+      "name": "Colony of Virginia",
+      "area_km2": 1109556.4982037388
+    },
+    "ratio": 4.092814390784822
+  },
+  {
+    "date": "1774-06-22",
+    "start": {
+      "date": "1774-06-22",
+      "type": "start",
+      "entity_id": "ohm:2830937",
+      "name": "Province of Quebec",
+      "area_km2": 2162449.2700729636
+    },
+    "end": {
+      "date": "1774-06-22",
+      "type": "end",
+      "entity_id": "ohm:2830938",
+      "name": "Province of Quebec",
+      "area_km2": 178869.32756002512
+    },
+    "ratio": 12.089547713804016
+  },
+  {
+    "date": "1776-08-01",
+    "start": {
+      "date": "1776-08-01",
+      "type": "start",
+      "entity_id": "ohm:2850566",
+      "name": "Viceroyalty of Peru",
+      "area_km2": 2019505.7492050966
+    },
+    "end": {
+      "date": "1776-08-01",
+      "type": "end",
+      "entity_id": "ohm:2850567",
+      "name": "Viceroyalty of Peru",
+      "area_km2": 7588781.096318108
+    },
+    "ratio": 3.757741763946525
+  },
+  {
+    "date": "1777-11",
+    "start": {
+      "date": "1777-11",
+      "type": "start",
+      "entity_id": "ohm:2748617",
+      "name": "\u0110\u1ea1i Vi\u1ec7t (T\u00e2y S\u01a1n)",
+      "area_km2": 128586.8278162948
+    },
+    "end": {
+      "date": "1777-11",
+      "type": "end",
+      "entity_id": "ohm:2748571",
+      "name": "\u0110\u1ea1i Vi\u1ec7t (T\u00e2y S\u01a1n)",
+      "area_km2": 39395.47142870283
+    },
+    "ratio": 3.264000230305881
+  },
+  {
+    "date": "1778",
+    "start": {
+      "date": "1778",
+      "type": "start",
+      "entity_id": "ohm:2919250",
+      "name": "Transylvania Colony",
+      "area_km2": 7025.8833526799635
+    },
+    "end": {
+      "date": "1778",
+      "type": "end",
+      "entity_id": "ohm:2832024",
+      "name": "Transylvania Colony",
+      "area_km2": 68162.73843329799
+    },
+    "ratio": 9.701660988621152
+  },
+  {
+    "date": "1778-03-11",
+    "start": {
+      "date": "1778-03-11",
+      "type": "start",
+      "entity_id": "ohm:2962074",
+      "name": "Portuguese S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+      "area_km2": 2585.8278850391343
+    },
+    "end": {
+      "date": "1778-03-11",
+      "type": "end",
+      "entity_id": "ohm:2962071",
+      "name": "Portuguese S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+      "area_km2": 5999.901795262091
+    },
+    "ratio": 2.3203020703643187
+  },
+  {
+    "date": "1780",
+    "start": {
+      "date": "1780",
+      "type": "start",
+      "entity_id": "ohm:2860392",
+      "name": "Spanish Possessions on the Gulf of Guinea",
+      "area_km2": 4827.1499786605455
+    },
+    "end": {
+      "date": "1780",
+      "type": "end",
+      "entity_id": "ohm:2860393",
+      "name": "Spanish Possessions on the Gulf of Guinea",
+      "area_km2": 1652.7257511442929
+    },
+    "ratio": 2.920720497831165
+  },
+  {
+    "date": "1782",
+    "start": {
+      "date": "1782",
+      "type": "start",
+      "entity_id": "ohm:2834764",
+      "name": "British Guiana",
+      "area_km2": 815.3824951741663
+    },
+    "end": {
+      "date": "1782",
+      "type": "end",
+      "entity_id": "ohm:2832974",
+      "name": "British Guiana",
+      "area_km2": 1261.920781313908
+    },
+    "ratio": 1.547642718334738
+  },
+  {
+    "date": "1783-06-10",
+    "start": {
+      "date": "1783-06-10",
+      "type": "start",
+      "entity_id": "ohm:2922066",
+      "name": "Portuguese India",
+      "area_km2": 744.8513255373084
+    },
+    "end": {
+      "date": "1783-06-10",
+      "type": "end",
+      "entity_id": "ohm:2922067",
+      "name": "Portuguese India",
+      "area_km2": 243.56645549336184
+    },
+    "ratio": 3.0581030710019452
+  },
+  {
+    "date": "1783-09-03",
+    "start": {
+      "date": "1783-09-03",
+      "type": "start",
+      "entity_id": "ohm:2830936",
+      "name": "Province of Quebec",
+      "area_km2": 1330893.3553229442
+    },
+    "end": {
+      "date": "1783-09-03",
+      "type": "end",
+      "entity_id": "ohm:2830937",
+      "name": "Province of Quebec",
+      "area_km2": 2162449.2700729636
+    },
+    "ratio": 1.6248103286594593
+  },
+  {
+    "date": "1783-09-03",
+    "start": {
+      "date": "1783-09-03",
+      "type": "start",
+      "entity_id": "ohm:2834763",
+      "name": "British Guiana",
+      "area_km2": 1261.920781313908
+    },
+    "end": {
+      "date": "1783-09-03",
+      "type": "end",
+      "entity_id": "ohm:2834764",
+      "name": "British Guiana",
+      "area_km2": 815.3824951741663
+    },
+    "ratio": 1.547642718334738
+  },
+  {
+    "date": "1784-06-18",
+    "start": {
+      "date": "1784-06-18",
+      "type": "start",
+      "entity_id": "ohm:2830922",
+      "name": "Colony of Nova Scotia",
+      "area_km2": 57131.63060393959
+    },
+    "end": {
+      "date": "1784-06-18",
+      "type": "end",
+      "entity_id": "ohm:2830923",
+      "name": "Colony of Nova Scotia",
+      "area_km2": 157306.94126175778
+    },
+    "ratio": 2.7534124196852603
+  },
+  {
+    "date": "1787",
+    "start": {
+      "date": "1787",
+      "type": "start",
+      "entity_id": "ohm:2748643",
+      "name": "\u0110\u1ea1i Vi\u1ec7t (T\u00e2y S\u01a1n)",
+      "area_km2": 320575.68420396704
+    },
+    "end": {
+      "date": "1787",
+      "type": "end",
+      "entity_id": "ohm:2748617",
+      "name": "\u0110\u1ea1i Vi\u1ec7t (T\u00e2y S\u01a1n)",
+      "area_km2": 128586.8278162948
+    },
+    "ratio": 2.493067833215052
+  },
+  {
+    "date": "1793",
+    "start": {
+      "date": "1793",
+      "type": "start",
+      "entity_id": "ohm:2841325",
+      "name": "Inner Provinces",
+      "area_km2": 1690668.717486213
+    },
+    "end": {
+      "date": "1793",
+      "type": "end",
+      "entity_id": "ohm:2867410",
+      "name": "Inner Provinces",
+      "area_km2": 3330046.944334824
+    },
+    "ratio": 1.969662601485959
+  },
+  {
+    "date": "1793",
+    "start": {
+      "date": "1793",
+      "type": "start",
+      "entity_id": "ohm:2923745",
+      "name": "Company Raj",
+      "area_km2": 553238.3004500766
+    },
+    "end": {
+      "date": "1793",
+      "type": "end",
+      "entity_id": "ohm:2848236",
+      "name": "Company Raj",
+      "area_km2": 133260.8077548355
+    },
+    "ratio": 4.151545452642671
+  },
+  {
+    "date": "1794-04-24",
+    "start": {
+      "date": "1794-04-24",
+      "type": "start",
+      "entity_id": "ohm:2861180",
+      "name": "Colony of Guadelupe",
+      "area_km2": 312.4049044404567
+    },
+    "end": {
+      "date": "1794-04-24",
+      "type": "end",
+      "entity_id": "ohm:2861181",
+      "name": "Colony of Guadelupe",
+      "area_km2": 4160.657765031585
+    },
+    "ratio": 13.31815764059041
+  },
+  {
+    "date": "1794-12-10",
+    "start": {
+      "date": "1794-12-10",
+      "type": "start",
+      "entity_id": "ohm:2861179",
+      "name": "Colony of Guadelupe",
+      "area_km2": 4160.657765031585
+    },
+    "end": {
+      "date": "1794-12-10",
+      "type": "end",
+      "entity_id": "ohm:2861180",
+      "name": "Colony of Guadelupe",
+      "area_km2": 312.4049044404567
+    },
+    "ratio": 13.31815764059041
+  },
+  {
+    "date": "1795-07-22",
+    "start": {
+      "date": "1795-07-22",
+      "type": "start",
+      "entity_id": "ohm:2841730",
+      "name": "Saint-Domingue",
+      "area_km2": 91903.7367099838
+    },
+    "end": {
+      "date": "1795-07-22",
+      "type": "end",
+      "entity_id": "ohm:2841731",
+      "name": "Saint-Domingue",
+      "area_km2": 31829.970689446847
+    },
+    "ratio": 2.887333375410687
+  },
+  {
+    "date": "1796-05-15",
+    "start": {
+      "date": "1796-05-15",
+      "type": "start",
+      "entity_id": "ohm:2961021",
+      "name": "Kingdom of Sardinia",
+      "area_km2": 29514.307859686527
+    },
+    "end": {
+      "date": "1796-05-15",
+      "type": "end",
+      "entity_id": "ohm:2957697",
+      "name": "Kingdom of Sardinia",
+      "area_km2": 16065.175455922654
+    },
+    "ratio": 1.8371606298769467
+  },
+  {
+    "date": "1799",
+    "start": {
+      "date": "1799",
+      "type": "start",
+      "entity_id": "ohm:2961064",
+      "name": "Principality of Piombino",
+      "area_km2": 451.1710674944026
+    },
+    "end": {
+      "date": "1799",
+      "type": "end",
+      "entity_id": "ohm:2860167",
+      "name": "Principality of Piombino",
+      "area_km2": 2240.0852514624826
+    },
+    "ratio": 4.9650463268907945
+  },
+  {
+    "date": "1801",
+    "start": {
+      "date": "1801",
+      "type": "start",
+      "entity_id": "ohm:2848333",
+      "name": "Awadh",
+      "area_km2": 85069.82242164396
+    },
+    "end": {
+      "date": "1801",
+      "type": "end",
+      "entity_id": "ohm:2847598",
+      "name": "Awadh",
+      "area_km2": 292211.4683041662
+    },
+    "ratio": 3.4349603653318557
+  },
+  {
+    "date": "1801",
+    "start": {
+      "date": "1801",
+      "type": "start",
+      "entity_id": "ohm:2871332",
+      "name": "Sultanate of Banjar",
+      "area_km2": 365049.7312261949
+    },
+    "end": {
+      "date": "1801",
+      "type": "end",
+      "entity_id": "ohm:2871333",
+      "name": "Sultanate of Banjar",
+      "area_km2": 166531.40831053592
+    },
+    "ratio": 2.1920773680450485
+  },
+  {
+    "date": "1803-11-03",
+    "start": {
+      "date": "1803-11-03",
+      "type": "start",
+      "entity_id": "ohm:2841671",
+      "name": "Captaincy General of Cuba",
+      "area_km2": 340937.22487918497
+    },
+    "end": {
+      "date": "1803-11-03",
+      "type": "end",
+      "entity_id": "ohm:2841672",
+      "name": "Captaincy General of Cuba",
+      "area_km2": 2543516.2354361964
+    },
+    "ratio": 7.46036528084465
+  },
+  {
+    "date": "1805",
+    "start": {
+      "date": "1805",
+      "type": "start",
+      "entity_id": "ohm:2848232",
+      "name": "Company Raj",
+      "area_km2": 1297767.666860552
+    },
+    "end": {
+      "date": "1805",
+      "type": "end",
+      "entity_id": "ohm:2848336",
+      "name": "Company Raj",
+      "area_km2": 862051.1159747825
+    },
+    "ratio": 1.5054416644343345
+  },
+  {
+    "date": "1805-12-26",
+    "start": {
+      "date": "1805-12-26",
+      "type": "start",
+      "entity_id": "ohm:2832296",
+      "name": "Kingdom of Italy",
+      "area_km2": 94269.73351591242
+    },
+    "end": {
+      "date": "1805-12-26",
+      "type": "end",
+      "entity_id": "ohm:2832297",
+      "name": "Kingdom of Italy",
+      "area_km2": 47269.09448993932
+    },
+    "ratio": 1.9943206979769126
+  },
+  {
+    "date": "1807-07-09",
+    "start": {
+      "date": "1807-07-09",
+      "type": "start",
+      "entity_id": "ohm:2960342",
+      "name": "Grand Duchy of Berg",
+      "area_km2": 16115.863680421733
+    },
+    "end": {
+      "date": "1807-07-09",
+      "type": "end",
+      "entity_id": "ohm:2835443",
+      "name": "Grand Duchy of Berg",
+      "area_km2": 5149.010041390918
+    },
+    "ratio": 3.129895562617374
+  },
+  {
+    "date": "1809-05-17",
+    "start": {
+      "date": "1809-05-17",
+      "type": "start",
+      "entity_id": "ohm:2832341",
+      "name": "Kingdom of Italy",
+      "area_km2": 52967.58656957561
+    },
+    "end": {
+      "date": "1809-05-17",
+      "type": "end",
+      "entity_id": "ohm:2832294",
+      "name": "Kingdom of Italy",
+      "area_km2": 97912.92932640051
+    },
+    "ratio": 1.8485442827905123
+  },
+  {
+    "date": "1809-07-09",
+    "start": {
+      "date": "1809-07-09",
+      "type": "start",
+      "entity_id": "ohm:2841723",
+      "name": "State of Haiti",
+      "area_km2": 15315.660554477205
+    },
+    "end": {
+      "date": "1809-07-09",
+      "type": "end",
+      "entity_id": "ohm:2841727",
+      "name": "State of Haiti",
+      "area_km2": 42308.918226874164
+    },
+    "ratio": 2.7624612125858365
+  },
+  {
+    "date": "1809-07-09",
+    "start": {
+      "date": "1809-07-09",
+      "type": "start",
+      "entity_id": "ohm:2841724",
+      "name": "Republic of Haiti",
+      "area_km2": 16514.31013496964
+    },
+    "end": {
+      "date": "1809-07-09",
+      "type": "end",
+      "entity_id": "ohm:2841728",
+      "name": "Republic of Haiti",
+      "area_km2": 46154.64547550449
+    },
+    "ratio": 2.794827340548146
+  },
+  {
+    "date": "1809-09-17",
+    "start": {
+      "date": "1809-09-17",
+      "type": "start",
+      "entity_id": "ohm:2696822",
+      "name": "Sweden",
+      "area_km2": 483865.46196914907
+    },
+    "end": {
+      "date": "1809-09-17",
+      "type": "end",
+      "entity_id": "ohm:2696823",
+      "name": "Sweden",
+      "area_km2": 833106.9105623547
+    },
+    "ratio": 1.721773873200053
+  },
+  {
+    "date": "1809-10-14",
+    "start": {
+      "date": "1809-10-14",
+      "type": "start",
+      "entity_id": "ohm:2692577",
+      "name": "Duchy of Warsaw",
+      "area_km2": 163156.46351687983
+    },
+    "end": {
+      "date": "1809-10-14",
+      "type": "end",
+      "entity_id": "ohm:2696464",
+      "name": "Duchy of Warsaw",
+      "area_km2": 106375.39119508618
+    },
+    "ratio": 1.5337801505017312
+  },
+  {
+    "date": "1809-10-14",
+    "start": {
+      "date": "1809-10-14",
+      "type": "start",
+      "entity_id": "ohm:2832596",
+      "name": "Kingdom of Italy",
+      "area_km2": 87621.99743890835
+    },
+    "end": {
+      "date": "1809-10-14",
+      "type": "end",
+      "entity_id": "ohm:2832341",
+      "name": "Kingdom of Italy",
+      "area_km2": 52967.58656957561
+    },
+    "ratio": 1.654256935490395
+  },
+  {
+    "date": "1811-07-05",
+    "start": {
+      "date": "1811-07-05",
+      "type": "start",
+      "entity_id": "ohm:2842585",
+      "name": "Captaincy General of Venezuela",
+      "area_km2": 473370.5838729395
+    },
+    "end": {
+      "date": "1811-07-05",
+      "type": "end",
+      "entity_id": "ohm:2842587",
+      "name": "Captaincy General of Venezuela",
+      "area_km2": 1091371.8241401936
+    },
+    "ratio": 2.3055336797884673
+  },
+  {
+    "date": "1812-07-25",
+    "start": {
+      "date": "1812-07-25",
+      "type": "start",
+      "entity_id": "ohm:2842584",
+      "name": "Captaincy General of Venezuela",
+      "area_km2": 1089937.508633908
+    },
+    "end": {
+      "date": "1812-07-25",
+      "type": "end",
+      "entity_id": "ohm:2842585",
+      "name": "Captaincy General of Venezuela",
+      "area_km2": 473370.5838729395
+    },
+    "ratio": 2.3025036742174607
+  },
+  {
+    "date": "1813-04-12",
+    "start": {
+      "date": "1813-04-12",
+      "type": "start",
+      "entity_id": "ohm:2841670",
+      "name": "Captaincy General of Cuba",
+      "area_km2": 18526.92150263739
+    },
+    "end": {
+      "date": "1813-04-12",
+      "type": "end",
+      "entity_id": "ohm:2841671",
+      "name": "Captaincy General of Cuba",
+      "area_km2": 340937.22487918497
+    },
+    "ratio": 18.402259912994776
+  },
+  {
+    "date": "1815-06-09",
+    "start": {
+      "date": "1815-06-09",
+      "type": "start",
+      "entity_id": "ohm:2693578",
+      "name": "Kingdom of Saxony",
+      "area_km2": 15004.530656161047
+    },
+    "end": {
+      "date": "1815-06-09",
+      "type": "end",
+      "entity_id": "ohm:2808059",
+      "name": "Kingdom of Saxony",
+      "area_km2": 38284.71573141672
+    },
+    "ratio": 2.5515437042808493
+  },
+  {
+    "date": "1815-06-09",
+    "start": {
+      "date": "1815-06-09",
+      "type": "start",
+      "entity_id": "ohm:2661272",
+      "name": "Grand Duchy of Hesse",
+      "area_km2": 8160.498071286782
+    },
+    "end": {
+      "date": "1815-06-09",
+      "type": "end",
+      "entity_id": "ohm:2830562",
+      "name": "Grand Duchy of Hesse",
+      "area_km2": 5134.545081977872
+    },
+    "ratio": 1.589332246770981
+  },
+  {
+    "date": "1817-01-20",
+    "start": {
+      "date": "1817-01-20",
+      "type": "start",
+      "entity_id": "ohm:2860699",
+      "name": "Federal League",
+      "area_km2": 286669.28869441844
+    },
+    "end": {
+      "date": "1817-01-20",
+      "type": "end",
+      "entity_id": "ohm:2860700",
+      "name": "Federal League",
+      "area_km2": 576408.584976277
+    },
+    "ratio": 2.0107092308402543
+  },
+  {
+    "date": "1819-01-29",
+    "start": {
+      "date": "1819-01-29",
+      "type": "start",
+      "entity_id": "ohm:2828530",
+      "name": "Red River Colony",
+      "area_km2": 97968.48287603323
+    },
+    "end": {
+      "date": "1819-01-29",
+      "type": "end",
+      "entity_id": "ohm:2828531",
+      "name": "Red River Colony",
+      "area_km2": 244367.88084229227
+    },
+    "ratio": 2.4943519963610035
+  },
+  {
+    "date": "1820-10-08",
+    "start": {
+      "date": "1820-10-08",
+      "type": "start",
+      "entity_id": "ohm:2841725",
+      "name": "Republic of Haiti",
+      "area_km2": 91903.7367099838
+    },
+    "end": {
+      "date": "1820-10-08",
+      "type": "end",
+      "entity_id": "ohm:2841724",
+      "name": "Republic of Haiti",
+      "area_km2": 16514.31013496964
+    },
+    "ratio": 5.565096934650292
+  },
+  {
+    "date": "1821-07-17",
+    "start": {
+      "date": "1821-07-17",
+      "type": "start",
+      "entity_id": "ohm:2841669",
+      "name": "Captaincy General of Cuba",
+      "area_km2": 151413.67733684857
+    },
+    "end": {
+      "date": "1821-07-17",
+      "type": "end",
+      "entity_id": "ohm:2841670",
+      "name": "Captaincy General of Cuba",
+      "area_km2": 18526.92150263739
+    },
+    "ratio": 8.172630154194488
+  },
+  {
+    "date": "1829-11-14",
+    "start": {
+      "date": "1829-11-14",
+      "type": "start",
+      "entity_id": "ohm:2800111",
+      "name": "Duchy of Modena and Reggio",
+      "area_km2": 5433.4997975623
+    },
+    "end": {
+      "date": "1829-11-14",
+      "type": "end",
+      "entity_id": "ohm:2747005",
+      "name": "Duchy of Modena and Reggio",
+      "area_km2": 271.44212789023976
+    },
+    "ratio": 20.017157394814515
+  },
+  {
+    "date": "1830",
+    "start": {
+      "date": "1830",
+      "type": "start",
+      "entity_id": "ohm:2865812",
+      "name": "Sultanate of Ndzuwani",
+      "area_km2": 1262.2200936870597
+    },
+    "end": {
+      "date": "1830",
+      "type": "end",
+      "entity_id": "ohm:2865813",
+      "name": "Sultanate of Ndzuwani",
+      "area_km2": 2194.197273282709
+    },
+    "ratio": 1.7383634472758702
+  },
+  {
+    "date": "1830-09-24",
+    "start": {
+      "date": "1830-09-24",
+      "type": "start",
+      "entity_id": "ohm:2848979",
+      "name": "Colombia",
+      "area_km2": 1186191.9393179342
+    },
+    "end": {
+      "date": "1830-09-24",
+      "type": "end",
+      "entity_id": "ohm:2848980",
+      "name": "Colombia",
+      "area_km2": 2267006.44833112
+    },
+    "ratio": 1.9111632554463815
+  },
+  {
+    "date": "1833",
+    "start": {
+      "date": "1833",
+      "type": "start",
+      "entity_id": "ohm:2865809",
+      "name": "Sultanate of Mwali",
+      "area_km2": 2565.832907185652
+    },
+    "end": {
+      "date": "1833",
+      "type": "end",
+      "entity_id": "ohm:2865814",
+      "name": "Sultanate of Mwali",
+      "area_km2": 931.9771795956498
+    },
+    "ratio": 2.75310701094513
+  },
+  {
+    "date": "1835-11-19",
+    "start": {
+      "date": "1835-11-19",
+      "type": "start",
+      "entity_id": "ohm:2865808",
+      "name": "Sultanate of Mwali",
+      "area_km2": 931.9771795956498
+    },
+    "end": {
+      "date": "1835-11-19",
+      "type": "end",
+      "entity_id": "ohm:2865809",
+      "name": "Sultanate of Mwali",
+      "area_km2": 2565.832907185652
+    },
+    "ratio": 2.75310701094513
+  },
+  {
+    "date": "1835-11-19",
+    "start": {
+      "date": "1835-11-19",
+      "type": "start",
+      "entity_id": "ohm:2865807",
+      "name": "Sultanate of Ndzuwani",
+      "area_km2": 2896.0758212770616
+    },
+    "end": {
+      "date": "1835-11-19",
+      "type": "end",
+      "entity_id": "ohm:2865812",
+      "name": "Sultanate of Ndzuwani",
+      "area_km2": 1262.2200936870597
+    },
+    "ratio": 2.2944301360449435
+  },
+  {
+    "date": "1836",
+    "start": {
+      "date": "1836",
+      "type": "start",
+      "entity_id": "ohm:2865806",
+      "name": "Sultanate of Ndzuwani",
+      "area_km2": 1262.2200936870597
+    },
+    "end": {
+      "date": "1836",
+      "type": "end",
+      "entity_id": "ohm:2865807",
+      "name": "Sultanate of Ndzuwani",
+      "area_km2": 2896.0758212770616
+    },
+    "ratio": 2.2944301360449435
+  },
+  {
+    "date": "1839-04-17",
+    "start": {
+      "date": "1839-04-17",
+      "type": "start",
+      "entity_id": "ohm:2808148",
+      "name": "Federal Republic of Central America",
+      "area_km2": 17869.724622840622
+    },
+    "end": {
+      "date": "1839-04-17",
+      "type": "end",
+      "entity_id": "ohm:2808132",
+      "name": "Federal Republic of Central America",
+      "area_km2": 147572.42927391312
+    },
+    "ratio": 8.258237459646683
+  },
+  {
+    "date": "1839-06-08",
+    "start": {
+      "date": "1839-06-08",
+      "type": "start",
+      "entity_id": "ohm:2877301",
+      "name": "Kingdom of the Netherlands",
+      "area_km2": 43296.987049930176
+    },
+    "end": {
+      "date": "1839-06-08",
+      "type": "end",
+      "entity_id": "ohm:2748546",
+      "name": "Kingdom of the Netherlands",
+      "area_km2": 75530.8615200811
+    },
+    "ratio": 1.7444830845383943
+  },
+  {
+    "date": "1844-02-27",
+    "start": {
+      "date": "1844-02-27",
+      "type": "start",
+      "entity_id": "ohm:2841721",
+      "name": "Republic of Haiti",
+      "area_km2": 32388.24328328928
+    },
+    "end": {
+      "date": "1844-02-27",
+      "type": "end",
+      "entity_id": "ohm:2841722",
+      "name": "Republic of Haiti",
+      "area_km2": 91903.7367099838
+    },
+    "ratio": 2.837564726994673
+  },
+  {
+    "date": "1846-06-15",
+    "start": {
+      "date": "1846-06-15",
+      "type": "start",
+      "entity_id": "ohm:2831216",
+      "name": "Columbia District",
+      "area_km2": 491252.33103461674
+    },
+    "end": {
+      "date": "1846-06-15",
+      "type": "end",
+      "entity_id": "ohm:2841921",
+      "name": "Columbia District",
+      "area_km2": 1271989.5419555053
+    },
+    "ratio": 2.5892794020469956
+  },
+  {
+    "date": "1848-02-02",
+    "start": {
+      "date": "1848-02-02",
+      "type": "start",
+      "entity_id": "ohm:2841221",
+      "name": "Mexico",
+      "area_km2": 1941419.2705188072
+    },
+    "end": {
+      "date": "1848-02-02",
+      "type": "end",
+      "entity_id": "ohm:2841222",
+      "name": "Mexico",
+      "area_km2": 3326238.5874746665
+    },
+    "ratio": 1.7133025503480208
+  },
+  {
+    "date": "1848-03-07",
+    "start": {
+      "date": "1848-03-07",
+      "type": "start",
+      "entity_id": "ohm:2808119",
+      "name": "Miskito Kingdom",
+      "area_km2": 85698.42468320625
+    },
+    "end": {
+      "date": "1848-03-07",
+      "type": "end",
+      "entity_id": "ohm:2808117",
+      "name": "Miskito Kingdom",
+      "area_km2": 29210.65122656733
+    },
+    "ratio": 2.933807398489727
+  },
+  {
+    "date": "1848-10-14",
+    "start": {
+      "date": "1848-10-14",
+      "type": "start",
+      "entity_id": "ohm:2883430",
+      "name": "Kingdom of the Netherlands",
+      "area_km2": 107060.05892032689
+    },
+    "end": {
+      "date": "1848-10-14",
+      "type": "end",
+      "entity_id": "ohm:2883432",
+      "name": "Kingdom of the Netherlands",
+      "area_km2": 42906.39201155182
+    },
+    "ratio": 2.495200689247019
+  },
+  {
+    "date": "1851",
+    "start": {
+      "date": "1851",
+      "type": "start",
+      "entity_id": "ohm:2802055",
+      "name": "Uruguay",
+      "area_km2": 181547.71205106468
+    },
+    "end": {
+      "date": "1851",
+      "type": "end",
+      "entity_id": "ohm:2848988",
+      "name": "Uruguay",
+      "area_km2": 289793.9703151162
+    },
+    "ratio": 1.5962413794209902
+  },
+  {
+    "date": "1852",
+    "start": {
+      "date": "1852",
+      "type": "start",
+      "entity_id": "ohm:2961079",
+      "name": "Raj of Sarawak",
+      "area_km2": 21087.386512107052
+    },
+    "end": {
+      "date": "1852",
+      "type": "end",
+      "entity_id": "ohm:2961080",
+      "name": "Raj of Sarawak",
+      "area_km2": 5591.069576061579
+    },
+    "ratio": 3.7716194057741053
+  },
+  {
+    "date": "1853-05-22",
+    "start": {
+      "date": "1853-05-22",
+      "type": "start",
+      "entity_id": "ohm:2856569",
+      "name": "Duchy of Anhalt-Dessau",
+      "area_km2": 1422.2578623671202
+    },
+    "end": {
+      "date": "1853-05-22",
+      "type": "end",
+      "entity_id": "ohm:2809697",
+      "name": "Duchy of Anhalt-Dessau",
+      "area_km2": 804.191106147746
+    },
+    "ratio": 1.7685570649743332
+  },
+  {
+    "date": "1859-04-30",
+    "start": {
+      "date": "1859-04-30",
+      "type": "start",
+      "entity_id": "ohm:2807638",
+      "name": "Settlement of British Honduras",
+      "area_km2": 31669.91214914023
+    },
+    "end": {
+      "date": "1859-04-30",
+      "type": "end",
+      "entity_id": "ohm:2807600",
+      "name": "Settlement of British Honduras",
+      "area_km2": 10887.984701027486
+    },
+    "ratio": 2.9087028516995965
+  },
+  {
+    "date": "1859-06-06",
+    "start": {
+      "date": "1859-06-06",
+      "type": "start",
+      "entity_id": "ohm:2828324",
+      "name": "Colony of New South Wales",
+      "area_km2": 557030.3500173014
+    },
+    "end": {
+      "date": "1859-06-06",
+      "type": "end",
+      "entity_id": "ohm:2828325",
+      "name": "Colony of New South Wales",
+      "area_km2": 4009030.3337126016
+    },
+    "ratio": 7.197148833251331
+  },
+  {
+    "date": "1860-03-24",
+    "start": {
+      "date": "1860-03-24",
+      "type": "start",
+      "entity_id": "ohm:2747010",
+      "name": "Second French Empire",
+      "area_km2": 954543.5274123647
+    },
+    "end": {
+      "date": "1860-03-24",
+      "type": "end",
+      "entity_id": "ohm:2696296",
+      "name": "Second French Empire",
+      "area_km2": 120275.03749925616
+    },
+    "ratio": 7.9363394704264225
+  },
+  {
+    "date": "1860-03-24",
+    "start": {
+      "date": "1860-03-24",
+      "type": "start",
+      "entity_id": "ohm:2850443",
+      "name": "Kingdom of Sardinia",
+      "area_km2": 134640.803642387
+    },
+    "end": {
+      "date": "1860-03-24",
+      "type": "end",
+      "entity_id": "ohm:2850444",
+      "name": "Kingdom of Sardinia",
+      "area_km2": 29514.307859686527
+    },
+    "ratio": 4.561882470105028
+  },
+  {
+    "date": "1860-07-27",
+    "start": {
+      "date": "1860-07-27",
+      "type": "start",
+      "entity_id": "ohm:2850631",
+      "name": "Dictatorship of Garibaldi",
+      "area_km2": 32143.12521895952
+    },
+    "end": {
+      "date": "1860-07-27",
+      "type": "end",
+      "entity_id": "ohm:2850632",
+      "name": "Dictatorship of Garibaldi",
+      "area_km2": 66.76686214687695
+    },
+    "ratio": 481.4233316558974
+  },
+  {
+    "date": "1860-08-18",
+    "start": {
+      "date": "1860-08-18",
+      "type": "start",
+      "entity_id": "ohm:2864415",
+      "name": "Portuguese Timor",
+      "area_km2": 16297.917853310493
+    },
+    "end": {
+      "date": "1860-08-18",
+      "type": "end",
+      "entity_id": "ohm:2864416",
+      "name": "Portuguese Timor",
+      "area_km2": 1112.0947880514718
+    },
+    "ratio": 14.655151726649551
+  },
+  {
+    "date": "1860-09-06",
+    "start": {
+      "date": "1860-09-06",
+      "type": "start",
+      "entity_id": "ohm:2850630",
+      "name": "Dictatorship of Garibaldi",
+      "area_km2": 118170.13081416267
+    },
+    "end": {
+      "date": "1860-09-06",
+      "type": "end",
+      "entity_id": "ohm:2850631",
+      "name": "Dictatorship of Garibaldi",
+      "area_km2": 32143.12521895952
+    },
+    "ratio": 3.6763734082851527
+  },
+  {
+    "date": "1860-09-06",
+    "start": {
+      "date": "1860-09-06",
+      "type": "start",
+      "entity_id": "ohm:2850627",
+      "name": "Kingdom of the Two Sicilies",
+      "area_km2": 68.40612480499297
+    },
+    "end": {
+      "date": "1860-09-06",
+      "type": "end",
+      "entity_id": "ohm:2850628",
+      "name": "Kingdom of the Two Sicilies",
+      "area_km2": 118328.54192264112
+    },
+    "ratio": 1729.7945507067273
+  },
+  {
+    "date": "1860-11-04",
+    "start": {
+      "date": "1860-11-04",
+      "type": "start",
+      "entity_id": "ohm:2697845",
+      "name": "Papal States",
+      "area_km2": 13096.212388804026
+    },
+    "end": {
+      "date": "1860-11-04",
+      "type": "end",
+      "entity_id": "ohm:2800241",
+      "name": "Papal States",
+      "area_km2": 33189.284371515714
+    },
+    "ratio": 2.534265892013884
+  },
+  {
+    "date": "1860-12-17",
+    "start": {
+      "date": "1860-12-17",
+      "type": "start",
+      "entity_id": "ohm:2850629",
+      "name": "Kingdom of Sardinia",
+      "area_km2": 273804.1406760493
+    },
+    "end": {
+      "date": "1860-12-17",
+      "type": "end",
+      "entity_id": "ohm:2850542",
+      "name": "Kingdom of Sardinia",
+      "area_km2": 155168.69709248943
+    },
+    "ratio": 1.7645578380596076
+  },
+  {
+    "date": "1861",
+    "start": {
+      "date": "1861",
+      "type": "start",
+      "entity_id": "ohm:2961070",
+      "name": "Sultanate of Brunei",
+      "area_km2": 43759.113070000494
+    },
+    "end": {
+      "date": "1861",
+      "type": "end",
+      "entity_id": "ohm:2961071",
+      "name": "Sultanate of Brunei",
+      "area_km2": 115098.84191047358
+    },
+    "ratio": 2.630282787641342
+  },
+  {
+    "date": "1861",
+    "start": {
+      "date": "1861",
+      "type": "start",
+      "entity_id": "ohm:2941255",
+      "name": "Chile",
+      "area_km2": 644.9640607540865
+    },
+    "end": {
+      "date": "1861",
+      "type": "end",
+      "entity_id": "ohm:2941239",
+      "name": "Chile",
+      "area_km2": 45502.13173969105
+    },
+    "ratio": 70.54987170368895
+  },
+  {
+    "date": "1861",
+    "start": {
+      "date": "1861",
+      "type": "start",
+      "entity_id": "ohm:2961078",
+      "name": "Raj of Sarawak",
+      "area_km2": 92427.11535258013
+    },
+    "end": {
+      "date": "1861",
+      "type": "end",
+      "entity_id": "ohm:2961079",
+      "name": "Raj of Sarawak",
+      "area_km2": 21087.386512107052
+    },
+    "ratio": 4.3830521766893344
+  },
+  {
+    "date": "1861-02-02",
+    "start": {
+      "date": "1861-02-02",
+      "type": "start",
+      "entity_id": "ohm:2961019",
+      "name": "Second French Empire",
+      "area_km2": 134028.18449102476
+    },
+    "end": {
+      "date": "1861-02-02",
+      "type": "end",
+      "entity_id": "ohm:2747010",
+      "name": "Second French Empire",
+      "area_km2": 954543.5274123647
+    },
+    "ratio": 7.121961183293399
+  },
+  {
+    "date": "1863-07",
+    "start": {
+      "date": "1863-07",
+      "type": "start",
+      "entity_id": "ohm:2831211",
+      "name": "Colony of British Columbia",
+      "area_km2": 976881.1872957086
+    },
+    "end": {
+      "date": "1863-07",
+      "type": "end",
+      "entity_id": "ohm:2831212",
+      "name": "Colony of British Columbia",
+      "area_km2": 479090.38269777416
+    },
+    "ratio": 2.039033181578093
+  },
+  {
+    "date": "1863-07-06",
+    "start": {
+      "date": "1863-07-06",
+      "type": "start",
+      "entity_id": "ohm:2828319",
+      "name": "Colony of South Australia",
+      "area_km2": 2356056.5082993675
+    },
+    "end": {
+      "date": "1863-07-06",
+      "type": "end",
+      "entity_id": "ohm:2828320",
+      "name": "Colony of South Australia",
+      "area_km2": 988811.5186224403
+    },
+    "ratio": 2.3827154760309632
+  },
+  {
+    "date": "1867",
+    "start": {
+      "date": "1867",
+      "type": "start",
+      "entity_id": "ohm:2920533",
+      "name": "Colony of Cochinchina",
+      "area_km2": 66509.5728166354
+    },
+    "end": {
+      "date": "1867",
+      "type": "end",
+      "entity_id": "ohm:2918506",
+      "name": "Colony of Cochinchina",
+      "area_km2": 28449.5698898462
+    },
+    "ratio": 2.3378059167204848
+  },
+  {
+    "date": "1870-07-15",
+    "start": {
+      "date": "1870-07-15",
+      "type": "start",
+      "entity_id": "ohm:2831027",
+      "name": "Dominion of Canada",
+      "area_km2": 8297538.441714465
+    },
+    "end": {
+      "date": "1870-07-15",
+      "type": "end",
+      "entity_id": "ohm:2831017",
+      "name": "Dominion of Canada",
+      "area_km2": 1176430.1710060644
+    },
+    "ratio": 7.053149983920033
+  },
+  {
+    "date": "1871",
+    "start": {
+      "date": "1871",
+      "type": "start",
+      "entity_id": "ohm:2832972",
+      "name": "British Guiana",
+      "area_km2": 2837.9502722069096
+    },
+    "end": {
+      "date": "1871",
+      "type": "end",
+      "entity_id": "ohm:2832973",
+      "name": "British Guiana",
+      "area_km2": 1261.920781313908
+    },
+    "ratio": 2.2489131760331618
+  },
+  {
+    "date": "1877",
+    "start": {
+      "date": "1877",
+      "type": "start",
+      "entity_id": "ohm:2949553",
+      "name": "Chile",
+      "area_km2": 7350.840444955627
+    },
+    "end": {
+      "date": "1877",
+      "type": "end",
+      "entity_id": "ohm:2860758",
+      "name": "Chile",
+      "area_km2": 644.9640607540865
+    },
+    "ratio": 11.397286906748086
+  },
+  {
+    "date": "1878-01-22",
+    "start": {
+      "date": "1878-01-22",
+      "type": "start",
+      "entity_id": "ohm:2860768",
+      "name": "Sultanate of Sulu",
+      "area_km2": 18811.942970738513
+    },
+    "end": {
+      "date": "1878-01-22",
+      "type": "end",
+      "entity_id": "ohm:2860769",
+      "name": "Sultanate of Sulu",
+      "area_km2": 104997.71497241284
+    },
+    "ratio": 5.581439149360278
+  },
+  {
+    "date": "1878-07-13",
+    "start": {
+      "date": "1878-07-13",
+      "type": "start",
+      "entity_id": "ohm:2692715",
+      "name": "Principality of Montenegro",
+      "area_km2": 9016.471925649452
+    },
+    "end": {
+      "date": "1878-07-13",
+      "type": "end",
+      "entity_id": "ohm:2857708",
+      "name": "Principality of Montenegro",
+      "area_km2": 4321.979146811326
+    },
+    "ratio": 2.086190520447474
+  },
+  {
+    "date": "1879",
+    "start": {
+      "date": "1879",
+      "type": "start",
+      "entity_id": "ohm:2962009",
+      "name": "Portuguese Cape Verde",
+      "area_km2": 10167.773868358277
+    },
+    "end": {
+      "date": "1879",
+      "type": "end",
+      "entity_id": "ohm:2962010",
+      "name": "Portuguese Cape Verde",
+      "area_km2": 30397.66814066252
+    },
+    "ratio": 2.9896089875935283
+  },
+  {
+    "date": "1881-01-01",
+    "start": {
+      "date": "1881-01-01",
+      "type": "start",
+      "entity_id": "ohm:2941253",
+      "name": "Chile",
+      "area_km2": 644.9640607540865
+    },
+    "end": {
+      "date": "1881-01-01",
+      "type": "end",
+      "entity_id": "ohm:2949553",
+      "name": "Chile",
+      "area_km2": 7350.840444955627
+    },
+    "ratio": 11.397286906748086
+  },
+  {
+    "date": "1881-07-02",
+    "start": {
+      "date": "1881-07-02",
+      "type": "start",
+      "entity_id": "ohm:2803191",
+      "name": "Ottoman Empire",
+      "area_km2": 2117060.5490097697
+    },
+    "end": {
+      "date": "1881-07-02",
+      "type": "end",
+      "entity_id": "ohm:2698118",
+      "name": "Ottoman Empire",
+      "area_km2": 4055369.0521956473
+    },
+    "ratio": 1.9155659265827323
+  },
+  {
+    "date": "1881-07-23",
+    "start": {
+      "date": "1881-07-23",
+      "type": "start",
+      "entity_id": "ohm:2848842",
+      "name": "Chile",
+      "area_km2": 5920.93769406927
+    },
+    "end": {
+      "date": "1881-07-23",
+      "type": "end",
+      "entity_id": "ohm:2941253",
+      "name": "Chile",
+      "area_km2": 644.9640607540865
+    },
+    "ratio": 9.180259884785766
+  },
+  {
+    "date": "1881-07-23",
+    "start": {
+      "date": "1881-07-23",
+      "type": "start",
+      "entity_id": "ohm:2848696",
+      "name": "Argentina",
+      "area_km2": 46884.62441475635
+    },
+    "end": {
+      "date": "1881-07-23",
+      "type": "end",
+      "entity_id": "ohm:2863121",
+      "name": "Argentina",
+      "area_km2": 25946.43210309519
+    },
+    "ratio": 1.806977708089715
+  },
+  {
+    "date": "1882",
+    "start": {
+      "date": "1882",
+      "type": "start",
+      "entity_id": "ohm:2961069",
+      "name": "Sultanate of Brunei",
+      "area_km2": 14764.420711810299
+    },
+    "end": {
+      "date": "1882",
+      "type": "end",
+      "entity_id": "ohm:2961070",
+      "name": "Sultanate of Brunei",
+      "area_km2": 43759.113070000494
+    },
+    "ratio": 2.963821874501102
+  },
+  {
+    "date": "1885-02-26",
+    "start": {
+      "date": "1885-02-26",
+      "type": "start",
+      "entity_id": "ohm:2962064",
+      "name": "Portuguese Angola",
+      "area_km2": 1021328.2334077236
+    },
+    "end": {
+      "date": "1885-02-26",
+      "type": "end",
+      "entity_id": "ohm:2962057",
+      "name": "Portuguese Angola",
+      "area_km2": 348198.93092772766
+    },
+    "ratio": 2.933174523788848
+  },
+  {
+    "date": "1885-04",
+    "start": {
+      "date": "1885-04",
+      "type": "start",
+      "entity_id": "ohm:2961780",
+      "name": "German New Guinea",
+      "area_km2": 311658.22248548904
+    },
+    "end": {
+      "date": "1885-04",
+      "type": "end",
+      "entity_id": "ohm:2801210",
+      "name": "German New Guinea",
+      "area_km2": 187769.37910906298
+    },
+    "ratio": 1.6597925815394379
+  },
+  {
+    "date": "1886-10",
+    "start": {
+      "date": "1886-10",
+      "type": "start",
+      "entity_id": "ohm:2806844",
+      "name": "British Guiana",
+      "area_km2": 214131.78050524436
+    },
+    "end": {
+      "date": "1886-10",
+      "type": "end",
+      "entity_id": "ohm:2848104",
+      "name": "British Guiana",
+      "area_km2": 72788.3429033502
+    },
+    "ratio": 2.9418416735983777
+  },
+  {
+    "date": "1889",
+    "start": {
+      "date": "1889",
+      "type": "start",
+      "entity_id": "ohm:2834877",
+      "name": "Siam",
+      "area_km2": 3495.9245896973516
+    },
+    "end": {
+      "date": "1889",
+      "type": "end",
+      "entity_id": "ohm:2874875",
+      "name": "Siam",
+      "area_km2": 767390.3992735588
+    },
+    "ratio": 219.50999788012965
+  },
+  {
+    "date": "1889-11-15",
+    "start": {
+      "date": "1889-11-15",
+      "type": "start",
+      "entity_id": "ohm:2860729",
+      "name": "Argentina",
+      "area_km2": 20938.19231166115
+    },
+    "end": {
+      "date": "1889-11-15",
+      "type": "end",
+      "entity_id": "ohm:2848696",
+      "name": "Argentina",
+      "area_km2": 46884.62441475635
+    },
+    "ratio": 2.239191603405266
+  },
+  {
+    "date": "1890",
+    "start": {
+      "date": "1890",
+      "type": "start",
+      "entity_id": "ohm:2866012",
+      "name": "French Republic",
+      "area_km2": 2868860.930829286
+    },
+    "end": {
+      "date": "1890",
+      "type": "end",
+      "entity_id": "ohm:2696298",
+      "name": "French Republic",
+      "area_km2": 1015839.5451472125
+    },
+    "ratio": 2.8241280274371867
+  },
+  {
+    "date": "1890",
+    "start": {
+      "date": "1890",
+      "type": "start",
+      "entity_id": "ohm:2961067",
+      "name": "British Protectorate of Brunei",
+      "area_km2": 5397.664583037515
+    },
+    "end": {
+      "date": "1890",
+      "type": "end",
+      "entity_id": "ohm:2848297",
+      "name": "British Protectorate of Brunei",
+      "area_km2": 10826.804478570697
+    },
+    "ratio": 2.005831283513722
+  },
+  {
+    "date": "1890-06-30",
+    "start": {
+      "date": "1890-06-30",
+      "type": "start",
+      "entity_id": "ohm:2691745",
+      "name": "Bechuanaland Protectorate",
+      "area_km2": 578171.4171668377
+    },
+    "end": {
+      "date": "1890-06-30",
+      "type": "end",
+      "entity_id": "ohm:2828469",
+      "name": "Bechuanaland Protectorate",
+      "area_km2": 316988.67747808143
+    },
+    "ratio": 1.823949744093986
+  },
+  {
+    "date": "1891-12-09",
+    "start": {
+      "date": "1891-12-09",
+      "type": "start",
+      "entity_id": "ohm:2839980",
+      "name": "French Congo",
+      "area_km2": 984835.5619410559
+    },
+    "end": {
+      "date": "1891-12-09",
+      "type": "end",
+      "entity_id": "ohm:2839981",
+      "name": "French Congo",
+      "area_km2": 612170.3117644148
+    },
+    "ratio": 1.60876073702845
+  },
+  {
+    "date": "1893",
+    "start": {
+      "date": "1893",
+      "type": "start",
+      "entity_id": "ohm:2923098",
+      "name": "Italian Somaliland",
+      "area_km2": 6805.3677338555
+    },
+    "end": {
+      "date": "1893",
+      "type": "end",
+      "entity_id": "ohm:2923099",
+      "name": "Italian Somaliland",
+      "area_km2": 656.092162346134
+    },
+    "ratio": 10.372578921717398
+  },
+  {
+    "date": "1893",
+    "start": {
+      "date": "1893",
+      "type": "start",
+      "entity_id": "ohm:2846241",
+      "name": "British Western Pacific Territories",
+      "area_km2": 121938.77047838512
+    },
+    "end": {
+      "date": "1893",
+      "type": "end",
+      "entity_id": "ohm:2846242",
+      "name": "British Western Pacific Territories",
+      "area_km2": 57209.89123303646
+    },
+    "ratio": 2.1314281123465983
+  },
+  {
+    "date": "1893",
+    "start": {
+      "date": "1893",
+      "type": "start",
+      "entity_id": "ohm:2943069",
+      "name": "Argentina",
+      "area_km2": 46884.62441475635
+    },
+    "end": {
+      "date": "1893",
+      "type": "end",
+      "entity_id": "ohm:2860729",
+      "name": "Argentina",
+      "area_km2": 20938.19231166115
+    },
+    "ratio": 2.239191603405266
+  },
+  {
+    "date": "1893-10-02",
+    "start": {
+      "date": "1893-10-02",
+      "type": "start",
+      "entity_id": "ohm:2874874",
+      "name": "Siam",
+      "area_km2": 608079.8619478748
+    },
+    "end": {
+      "date": "1893-10-02",
+      "type": "end",
+      "entity_id": "ohm:2834877",
+      "name": "Siam",
+      "area_km2": 3495.9245896973516
+    },
+    "ratio": 173.9396392416226
+  },
+  {
+    "date": "1897",
+    "start": {
+      "date": "1897",
+      "type": "start",
+      "entity_id": "ohm:2828441",
+      "name": "Colony of Natal",
+      "area_km2": 90096.53387015052
+    },
+    "end": {
+      "date": "1897",
+      "type": "end",
+      "entity_id": "ohm:2691742",
+      "name": "Colony of Natal",
+      "area_km2": 46853.284008836396
+    },
+    "ratio": 1.9229502430002254
+  },
+  {
+    "date": "1897-03-31",
+    "start": {
+      "date": "1897-03-31",
+      "type": "start",
+      "entity_id": "ohm:2901233",
+      "name": "British concession in Tianjin",
+      "area_km2": 1.474885354241833
+    },
+    "end": {
+      "date": "1897-03-31",
+      "type": "end",
+      "entity_id": "ohm:2901234",
+      "name": "British concession in Tianjin",
+      "area_km2": 0.4195429924020022
+    },
+    "ratio": 3.5154570114440418
+  },
+  {
+    "date": "1899-03-24",
+    "start": {
+      "date": "1899-03-24",
+      "type": "start",
+      "entity_id": "ohm:2860948",
+      "name": "Argentina",
+      "area_km2": 21614.10135740448
+    },
+    "end": {
+      "date": "1899-03-24",
+      "type": "end",
+      "entity_id": "ohm:2936893",
+      "name": "Argentina",
+      "area_km2": 47560.533460499675
+    },
+    "ratio": 2.2004400124739196
+  },
+  {
+    "date": "1900-06-27",
+    "start": {
+      "date": "1900-06-27",
+      "type": "start",
+      "entity_id": "ohm:2860390",
+      "name": "Spanish Posessions on the Gulf of Guinea",
+      "area_km2": 22644.81457633289
+    },
+    "end": {
+      "date": "1900-06-27",
+      "type": "end",
+      "entity_id": "ohm:2860391",
+      "name": "Spanish Posessions on the Gulf of Guinea",
+      "area_km2": 1652.7257511442929
+    },
+    "ratio": 13.701495581256822
+  },
+  {
+    "date": "1903",
+    "start": {
+      "date": "1903",
+      "type": "start",
+      "entity_id": "ohm:2831874",
+      "name": "British Mauritius",
+      "area_km2": 5727.537673942903
+    },
+    "end": {
+      "date": "1903",
+      "type": "end",
+      "entity_id": "ohm:2831875",
+      "name": "British Mauritius",
+      "area_km2": 16186.502793177762
+    },
+    "ratio": 2.826084037267412
+  },
+  {
+    "date": "1903",
+    "start": {
+      "date": "1903",
+      "type": "start",
+      "entity_id": "ohm:2901231",
+      "name": "British concession in Tianjin",
+      "area_km2": 3.956056481440164
+    },
+    "end": {
+      "date": "1903",
+      "type": "end",
+      "entity_id": "ohm:2901232",
+      "name": "British concession in Tianjin",
+      "area_km2": 1.5949268075728267
+    },
+    "ratio": 2.4804000175158665
+  },
+  {
+    "date": "1903-03-03",
+    "start": {
+      "date": "1903-03-03",
+      "type": "start",
+      "entity_id": "ohm:2871309",
+      "name": "United States",
+      "area_km2": 9427092.00887147
+    },
+    "end": {
+      "date": "1903-03-03",
+      "type": "end",
+      "entity_id": "ohm:2861548",
+      "name": "United States",
+      "area_km2": 6122604.590035419
+    },
+    "ratio": 1.5397192273716527
+  },
+  {
+    "date": "1904-05-02",
+    "start": {
+      "date": "1904-05-02",
+      "type": "start",
+      "entity_id": "ohm:2860947",
+      "name": "Argentina",
+      "area_km2": 47560.533460499675
+    },
+    "end": {
+      "date": "1904-05-02",
+      "type": "end",
+      "entity_id": "ohm:2801045",
+      "name": "Argentina",
+      "area_km2": 21614.10135740448
+    },
+    "ratio": 2.2004400124739196
+  },
+  {
+    "date": "1904-05-04",
+    "start": {
+      "date": "1904-05-04",
+      "type": "start",
+      "entity_id": "ohm:2808535",
+      "name": "Panama",
+      "area_km2": 22755.388642331804
+    },
+    "end": {
+      "date": "1904-05-04",
+      "type": "end",
+      "entity_id": "ohm:2808537",
+      "name": "Panama",
+      "area_km2": 87474.1682054756
+    },
+    "ratio": 3.844107854205029
+  },
+  {
+    "date": "1906",
+    "start": {
+      "date": "1906",
+      "type": "start",
+      "entity_id": "ohm:2745674",
+      "name": "Indochinese Union",
+      "area_km2": 767577.1719607895
+    },
+    "end": {
+      "date": "1906",
+      "type": "end",
+      "entity_id": "ohm:2920530",
+      "name": "Indochinese Union",
+      "area_km2": 274150.80438835564
+    },
+    "ratio": 2.799835563763138
+  },
+  {
+    "date": "1906",
+    "start": {
+      "date": "1906",
+      "type": "start",
+      "entity_id": "ohm:2923095",
+      "name": "Italian Somaliland",
+      "area_km2": 12968.291475794109
+    },
+    "end": {
+      "date": "1906",
+      "type": "end",
+      "entity_id": "ohm:2923096",
+      "name": "Italian Somaliland",
+      "area_km2": 7662.079185977987
+    },
+    "ratio": 1.6925290330497722
+  },
+  {
+    "date": "1906",
+    "start": {
+      "date": "1906",
+      "type": "start",
+      "entity_id": "ohm:2839996",
+      "name": "Colony of Middle Congo",
+      "area_km2": 342729.6463418463
+    },
+    "end": {
+      "date": "1906",
+      "type": "end",
+      "entity_id": "ohm:2839976",
+      "name": "Colony of Middle Congo",
+      "area_km2": 611760.0787439884
+    },
+    "ratio": 1.7849639950137404
+  },
+  {
+    "date": "1907-01-01",
+    "start": {
+      "date": "1907-01-01",
+      "type": "start",
+      "entity_id": "ohm:2848278",
+      "name": "Colony of the Straits Settlement",
+      "area_km2": 1962.9043475377446
+    },
+    "end": {
+      "date": "1907-01-01",
+      "type": "end",
+      "entity_id": "ohm:2848279",
+      "name": "Colony of the Straits Settlement",
+      "area_km2": 5272.251444341258
+    },
+    "ratio": 2.6859441474846895
+  },
+  {
+    "date": "1907-08-07",
+    "start": {
+      "date": "1907-08-07",
+      "type": "start",
+      "entity_id": "ohm:2866014",
+      "name": "Alawi Sultanate",
+      "area_km2": 253664.93350878567
+    },
+    "end": {
+      "date": "1907-08-07",
+      "type": "end",
+      "entity_id": "ohm:2861416",
+      "name": "Alawi Sultanate",
+      "area_km2": 392164.18480425444
+    },
+    "ratio": 1.545992894562511
+  },
+  {
+    "date": "1910-08-27",
+    "start": {
+      "date": "1910-08-27",
+      "type": "start",
+      "entity_id": "ohm:2694484",
+      "name": "Empire of Japan",
+      "area_km2": 173895.03791317978
+    },
+    "end": {
+      "date": "1910-08-27",
+      "type": "end",
+      "entity_id": "ohm:2694483",
+      "name": "Empire of Japan",
+      "area_km2": 443051.2238929621
+    },
+    "ratio": 2.5478083170732186
+  },
+  {
+    "date": "1911-11-04",
+    "start": {
+      "date": "1911-11-04",
+      "type": "start",
+      "entity_id": "ohm:2828752",
+      "name": "German Cameroon",
+      "area_km2": 837564.966545862
+    },
+    "end": {
+      "date": "1911-11-04",
+      "type": "end",
+      "entity_id": "ohm:2690857",
+      "name": "German Cameroon",
+      "area_km2": 524570.8959773058
+    },
+    "ratio": 1.596666862322642
+  },
+  {
+    "date": "1912-03-30",
+    "start": {
+      "date": "1912-03-30",
+      "type": "start",
+      "entity_id": "ohm:2866016",
+      "name": "French protectorate in Morocco",
+      "area_km2": 233685.92106066417
+    },
+    "end": {
+      "date": "1912-03-30",
+      "type": "end",
+      "entity_id": "ohm:2866017",
+      "name": "French protectorate in Morocco",
+      "area_km2": 138499.25129546877
+    },
+    "ratio": 1.687272089017492
+  },
+  {
+    "date": "1913-05-30",
+    "start": {
+      "date": "1913-05-30",
+      "type": "start",
+      "entity_id": "ohm:2739656",
+      "name": "Kingdom of Montenegro",
+      "area_km2": 15747.85515533128
+    },
+    "end": {
+      "date": "1913-05-30",
+      "type": "end",
+      "entity_id": "ohm:2958264",
+      "name": "Kingdom of Montenegro",
+      "area_km2": 9016.471925649452
+    },
+    "ratio": 1.746565096102927
+  },
+  {
+    "date": "1913-08-10",
+    "start": {
+      "date": "1913-08-10",
+      "type": "start",
+      "entity_id": "ohm:2746681",
+      "name": "Kingdom of Serbia",
+      "area_km2": 86041.32152700658
+    },
+    "end": {
+      "date": "1913-08-10",
+      "type": "end",
+      "entity_id": "ohm:2692716",
+      "name": "Kingdom of Serbia",
+      "area_km2": 48192.098874535906
+    },
+    "ratio": 1.7853823248289717
+  },
+  {
+    "date": "1913-08-10",
+    "start": {
+      "date": "1913-08-10",
+      "type": "start",
+      "entity_id": "ohm:2692585",
+      "name": "Kingdom of Greece",
+      "area_km2": 167647.16072204974
+    },
+    "end": {
+      "date": "1913-08-10",
+      "type": "end",
+      "entity_id": "ohm:2692556",
+      "name": "Kingdom of Greece",
+      "area_km2": 90977.4055272558
+    },
+    "ratio": 1.8427340255578573
+  },
+  {
+    "date": "1914-09",
+    "start": {
+      "date": "1914-09",
+      "type": "start",
+      "entity_id": "ohm:2961777",
+      "name": "German New Guinea",
+      "area_km2": 14623.529821829217
+    },
+    "end": {
+      "date": "1914-09",
+      "type": "end",
+      "entity_id": "ohm:2889769",
+      "name": "German New Guinea",
+      "area_km2": 248159.90856641272
+    },
+    "ratio": 16.96990477606665
+  },
+  {
+    "date": "1914-10-21",
+    "start": {
+      "date": "1914-10-21",
+      "type": "start",
+      "entity_id": "ohm:2961776",
+      "name": "German New Guinea",
+      "area_km2": 220.04396602570128
+    },
+    "end": {
+      "date": "1914-10-21",
+      "type": "end",
+      "entity_id": "ohm:2961777",
+      "name": "German New Guinea",
+      "area_km2": 14623.529821829217
+    },
+    "ratio": 66.45730890035485
+  },
+  {
+    "date": "1916-04-12",
+    "start": {
+      "date": "1916-04-12",
+      "type": "start",
+      "entity_id": "ohm:2839998",
+      "name": "French Equatorial Africa",
+      "area_km2": 488511.1921862091
+    },
+    "end": {
+      "date": "1916-04-12",
+      "type": "end",
+      "entity_id": "ohm:2840000",
+      "name": "French Equatorial Africa",
+      "area_km2": 2174698.883512326
+    },
+    "ratio": 4.451686917918928
+  },
+  {
+    "date": "1919-07-09",
+    "start": {
+      "date": "1919-07-09",
+      "type": "start",
+      "entity_id": "ohm:2831848",
+      "name": "Union of South Africa",
+      "area_km2": 2069471.7378708108
+    },
+    "end": {
+      "date": "1919-07-09",
+      "type": "end",
+      "entity_id": "ohm:2691747",
+      "name": "Union of South Africa",
+      "area_km2": 1299512.123504502
+    },
+    "ratio": 1.592498985149823
+  },
+  {
+    "date": "1920",
+    "start": {
+      "date": "1920",
+      "type": "start",
+      "entity_id": "ohm:2839928",
+      "name": "Ubangi-Shari-Chad",
+      "area_km2": 618036.981161566
+    },
+    "end": {
+      "date": "1920",
+      "type": "end",
+      "entity_id": "ohm:2839929",
+      "name": "Ubangi-Shari-Chad",
+      "area_km2": 1754709.3067674804
+    },
+    "ratio": 2.8391655519862296
+  },
+  {
+    "date": "1920",
+    "start": {
+      "date": "1920",
+      "type": "start",
+      "entity_id": "ohm:2923094",
+      "name": "Italian Somaliland",
+      "area_km2": 176548.4884441968
+    },
+    "end": {
+      "date": "1920",
+      "type": "end",
+      "entity_id": "ohm:2923095",
+      "name": "Italian Somaliland",
+      "area_km2": 12968.291475794109
+    },
+    "ratio": 13.613858754927923
+  },
+  {
+    "date": "1920-08-10",
+    "start": {
+      "date": "1920-08-10",
+      "type": "start",
+      "entity_id": "ohm:2863796",
+      "name": "Armenia",
+      "area_km2": 149579.9784072435
+    },
+    "end": {
+      "date": "1920-08-10",
+      "type": "end",
+      "entity_id": "ohm:2698116",
+      "name": "Armenia",
+      "area_km2": 46523.2019230918
+    },
+    "ratio": 3.2151694686560135
+  },
+  {
+    "date": "1920-08-10",
+    "start": {
+      "date": "1920-08-10",
+      "type": "start",
+      "entity_id": "ohm:2863740",
+      "name": "Ottoman Empire",
+      "area_km2": 618374.7895838363
+    },
+    "end": {
+      "date": "1920-08-10",
+      "type": "end",
+      "entity_id": "ohm:2920989",
+      "name": "Ottoman Empire",
+      "area_km2": 1768903.5110628817
+    },
+    "ratio": 2.8605686080012194
+  },
+  {
+    "date": "1921-06",
+    "start": {
+      "date": "1921-06",
+      "type": "start",
+      "entity_id": "ohm:2860423",
+      "name": "Spanish protectorate in Morocco",
+      "area_km2": 29954.461935285057
+    },
+    "end": {
+      "date": "1921-06",
+      "type": "end",
+      "entity_id": "ohm:2860424",
+      "name": "Spanish protectorate in Morocco",
+      "area_km2": 5939.058459227077
+    },
+    "ratio": 5.043638169404953
+  },
+  {
+    "date": "1922-09-12",
+    "start": {
+      "date": "1922-09-12",
+      "type": "start",
+      "entity_id": "ohm:2848194",
+      "name": "Saint Helena Crown Colony",
+      "area_km2": 953.4151933501494
+    },
+    "end": {
+      "date": "1922-09-12",
+      "type": "end",
+      "entity_id": "ohm:2848195",
+      "name": "Saint Helena Crown Colony",
+      "area_km2": 513.2610957287706
+    },
+    "ratio": 1.857563725916946
+  },
+  {
+    "date": "1924-07-15",
+    "start": {
+      "date": "1924-07-15",
+      "type": "start",
+      "entity_id": "ohm:2848511",
+      "name": "Italian Somaliland",
+      "area_km2": 266112.01550128986
+    },
+    "end": {
+      "date": "1924-07-15",
+      "type": "end",
+      "entity_id": "ohm:2923094",
+      "name": "Italian Somaliland",
+      "area_km2": 176548.4884441968
+    },
+    "ratio": 1.50730271239565
+  },
+  {
+    "date": "1924-11-21",
+    "start": {
+      "date": "1924-11-21",
+      "type": "start",
+      "entity_id": "ohm:2865840",
+      "name": "Colony of Madagascar and Dependencies",
+      "area_km2": 1593677.123602214
+    },
+    "end": {
+      "date": "1924-11-21",
+      "type": "end",
+      "entity_id": "ohm:2865841",
+      "name": "Colony of Madagascar and Dependencies",
+      "area_km2": 632544.6508543965
+    },
+    "ratio": 2.5194697662047854
+  },
+  {
+    "date": "1926-05-27",
+    "start": {
+      "date": "1926-05-27",
+      "type": "start",
+      "entity_id": "ohm:2860422",
+      "name": "Spanish protectorate in Morocco",
+      "area_km2": 5939.058459227077
+    },
+    "end": {
+      "date": "1926-05-27",
+      "type": "end",
+      "entity_id": "ohm:2860423",
+      "name": "Spanish protectorate in Morocco",
+      "area_km2": 29954.461935285057
+    },
+    "ratio": 5.043638169404953
+  },
+  {
+    "date": "1927",
+    "start": {
+      "date": "1927",
+      "type": "start",
+      "entity_id": "ohm:2923093",
+      "name": "Italian Somaliland",
+      "area_km2": 500242.1316326122
+    },
+    "end": {
+      "date": "1927",
+      "type": "end",
+      "entity_id": "ohm:2848511",
+      "name": "Italian Somaliland",
+      "area_km2": 266112.01550128986
+    },
+    "ratio": 1.8798179055924196
+  },
+  {
+    "date": "1934-06-30",
+    "start": {
+      "date": "1934-06-30",
+      "type": "start",
+      "entity_id": "ohm:2839997",
+      "name": "French Equatorial Africa",
+      "area_km2": 2502055.923489037
+    },
+    "end": {
+      "date": "1934-06-30",
+      "type": "end",
+      "entity_id": "ohm:2839999",
+      "name": "French Equatorial Africa",
+      "area_km2": 611760.0787439884
+    },
+    "ratio": 4.089930040263557
+  },
+  {
+    "date": "1935",
+    "start": {
+      "date": "1935",
+      "type": "start",
+      "entity_id": "ohm:2848277",
+      "name": "Colony of the Straits Settlement",
+      "area_km2": 3449.2569673986386
+    },
+    "end": {
+      "date": "1935",
+      "type": "end",
+      "entity_id": "ohm:2848278",
+      "name": "Colony of the Straits Settlement",
+      "area_km2": 1962.9043475377446
+    },
+    "ratio": 1.757221115601158
+  },
+  {
+    "date": "1938-01-12",
+    "start": {
+      "date": "1938-01-12",
+      "type": "start",
+      "entity_id": "ohm:2848193",
+      "name": "Saint Helena Crown Colony",
+      "area_km2": 1877.8510997717287
+    },
+    "end": {
+      "date": "1938-01-12",
+      "type": "end",
+      "entity_id": "ohm:2848194",
+      "name": "Saint Helena Crown Colony",
+      "area_km2": 953.4151933501494
+    },
+    "ratio": 1.9696047565313688
+  },
+  {
+    "date": "1940",
+    "start": {
+      "date": "1940",
+      "type": "start",
+      "entity_id": "ohm:2832971",
+      "name": "British Guiana",
+      "area_km2": 1261.920781313908
+    },
+    "end": {
+      "date": "1940",
+      "type": "end",
+      "entity_id": "ohm:2832972",
+      "name": "British Guiana",
+      "area_km2": 2837.9502722069096
+    },
+    "ratio": 2.2489131760331618
+  },
+  {
+    "date": "1941-05-01",
+    "start": {
+      "date": "1941-05-01",
+      "type": "start",
+      "entity_id": "ohm:2859753",
+      "name": "Panama",
+      "area_km2": 93703.63005435538
+    },
+    "end": {
+      "date": "1941-05-01",
+      "type": "end",
+      "entity_id": "ohm:2873306",
+      "name": "Panama",
+      "area_km2": 16527.272686498294
+    },
+    "ratio": 5.669636595934255
+  },
+  {
+    "date": "1941-12-16",
+    "start": {
+      "date": "1941-12-16",
+      "type": "start",
+      "entity_id": "ohm:2848276",
+      "name": "Colony of the Straits Settlement",
+      "area_km2": 1562.429644854456
+    },
+    "end": {
+      "date": "1941-12-16",
+      "type": "end",
+      "entity_id": "ohm:2848277",
+      "name": "Colony of the Straits Settlement",
+      "area_km2": 3449.2569673986386
+    },
+    "ratio": 2.207623862461945
+  },
+  {
+    "date": "1942-01-02",
+    "start": {
+      "date": "1942-01-02",
+      "type": "start",
+      "entity_id": "ohm:2848294",
+      "name": "Japanese occupation of Borneo",
+      "area_km2": 222372.00042425498
+    },
+    "end": {
+      "date": "1942-01-02",
+      "type": "end",
+      "entity_id": "ohm:2848295",
+      "name": "Japanese occupation of Borneo",
+      "area_km2": 136186.22842258064
+    },
+    "ratio": 1.6328523302241926
+  },
+  {
+    "date": "1942-01-15",
+    "start": {
+      "date": "1942-01-15",
+      "type": "start",
+      "entity_id": "ohm:2848274",
+      "name": "Colony of the Straits Settlement",
+      "area_km2": 103.0010194579227
+    },
+    "end": {
+      "date": "1942-01-15",
+      "type": "end",
+      "entity_id": "ohm:2848275",
+      "name": "Colony of the Straits Settlement",
+      "area_km2": 2206.415477513701
+    },
+    "ratio": 21.421297469925054
+  },
+  {
+    "date": "1942-01-29",
+    "start": {
+      "date": "1942-01-29",
+      "type": "start",
+      "entity_id": "ohm:2806974",
+      "name": "Ecuador",
+      "area_km2": 271552.1222259738
+    },
+    "end": {
+      "date": "1942-01-29",
+      "type": "end",
+      "entity_id": "ohm:2848857",
+      "name": "Ecuador",
+      "area_km2": 444559.20627166686
+    },
+    "ratio": 1.637104518379437
+  },
+  {
+    "date": "1942-04-01",
+    "start": {
+      "date": "1942-04-01",
+      "type": "start",
+      "entity_id": "ohm:2848292",
+      "name": "Japanese occupation of Borneo",
+      "area_km2": 793915.6128160344
+    },
+    "end": {
+      "date": "1942-04-01",
+      "type": "end",
+      "entity_id": "ohm:2848293",
+      "name": "Japanese occupation of Borneo",
+      "area_km2": 223015.9862569142
+    },
+    "ratio": 3.559904498960197
+  },
+  {
+    "date": "1943-09-08",
+    "start": {
+      "date": "1943-09-08",
+      "type": "start",
+      "entity_id": "ohm:2794960",
+      "name": "Italy",
+      "area_km2": 146426.07815026722
+    },
+    "end": {
+      "date": "1943-09-08",
+      "type": "end",
+      "entity_id": "ohm:2747832",
+      "name": "Italy",
+      "area_km2": 372015.18923491274
+    },
+    "ratio": 2.5406347963041025
+  },
+  {
+    "date": "1944-06-17",
+    "start": {
+      "date": "1944-06-17",
+      "type": "start",
+      "entity_id": "ohm:2851793",
+      "name": "Denmark",
+      "area_km2": 64475.844317855575
+    },
+    "end": {
+      "date": "1944-06-17",
+      "type": "end",
+      "entity_id": "ohm:2869937",
+      "name": "Denmark",
+      "area_km2": 2495316.536334784
+    },
+    "ratio": 38.701572080751255
+  },
+  {
+    "date": "1944-08-25",
+    "start": {
+      "date": "1944-08-25",
+      "type": "start",
+      "entity_id": "ohm:2794957",
+      "name": "Italian Social Republic",
+      "area_km2": 101642.50997547233
+    },
+    "end": {
+      "date": "1944-08-25",
+      "type": "end",
+      "entity_id": "ohm:2794958",
+      "name": "Italian Social Republic",
+      "area_km2": 168394.1545673762
+    },
+    "ratio": 1.656729596780047
+  },
+  {
+    "date": "1944-08-25",
+    "start": {
+      "date": "1944-08-25",
+      "type": "start",
+      "entity_id": "ohm:2794959",
+      "name": "Italy",
+      "area_km2": 202862.7962232282
+    },
+    "end": {
+      "date": "1944-08-25",
+      "type": "end",
+      "entity_id": "ohm:2956734",
+      "name": "Italy",
+      "area_km2": 134906.13937234023
+    },
+    "ratio": 1.5037328706244268
+  },
+  {
+    "date": "1945-04-29",
+    "start": {
+      "date": "1945-04-29",
+      "type": "start",
+      "entity_id": "ohm:2795081",
+      "name": "Italy",
+      "area_km2": 328897.87967813166
+    },
+    "end": {
+      "date": "1945-04-29",
+      "type": "end",
+      "entity_id": "ohm:2794959",
+      "name": "Italy",
+      "area_km2": 202862.7962232282
+    },
+    "ratio": 1.6212823928356768
+  },
+  {
+    "date": "1945-09-02",
+    "start": {
+      "date": "1945-09-02",
+      "type": "start",
+      "entity_id": "ohm:2889870",
+      "name": "Empire of Japan",
+      "area_km2": 16501.252760128296
+    },
+    "end": {
+      "date": "1945-09-02",
+      "type": "end",
+      "entity_id": "ohm:2948948",
+      "name": "Empire of Japan",
+      "area_km2": 140864.55297920114
+    },
+    "ratio": 8.536597495165326
+  },
+  {
+    "date": "1945-10-25",
+    "start": {
+      "date": "1945-10-25",
+      "type": "start",
+      "entity_id": "ohm:2889895",
+      "name": "Empire of Japan",
+      "area_km2": 47385.23905139856
+    },
+    "end": {
+      "date": "1945-10-25",
+      "type": "end",
+      "entity_id": "ohm:2889870",
+      "name": "Empire of Japan",
+      "area_km2": 16501.252760128296
+    },
+    "ratio": 2.871614642852737
+  },
+  {
+    "date": "1949-03-01",
+    "start": {
+      "date": "1949-03-01",
+      "type": "start",
+      "entity_id": "ohm:2831554",
+      "name": "British Military Administration of Libya",
+      "area_km2": 269872.1578194682
+    },
+    "end": {
+      "date": "1949-03-01",
+      "type": "end",
+      "entity_id": "ohm:2831555",
+      "name": "British Military Administration of Libya",
+      "area_km2": 1027035.9359852936
+    },
+    "ratio": 3.8056387301439685
+  },
+  {
+    "date": "1949-12-27",
+    "start": {
+      "date": "1949-12-27",
+      "type": "start",
+      "entity_id": "ohm:2883429",
+      "name": "Kingdom of the Netherlands",
+      "area_km2": 362656.0823029432
+    },
+    "end": {
+      "date": "1949-12-27",
+      "type": "end",
+      "entity_id": "ohm:2888164",
+      "name": "Kingdom of the Netherlands",
+      "area_km2": 106991.04539731679
+    },
+    "ratio": 3.3895928482257656
+  },
+  {
+    "date": "1950-07-09",
+    "start": {
+      "date": "1950-07-09",
+      "type": "start",
+      "entity_id": "ohm:2874779",
+      "name": "El Salvador",
+      "area_km2": 107207.69768244406
+    },
+    "end": {
+      "date": "1950-07-09",
+      "type": "end",
+      "entity_id": "ohm:2808152",
+      "name": "El Salvador",
+      "area_km2": 22834.879312578643
+    },
+    "ratio": 4.6949097569080855
+  },
+  {
+    "date": "1951-06-11",
+    "start": {
+      "date": "1951-06-11",
+      "type": "start",
+      "entity_id": "ohm:2905980",
+      "name": "Portugal",
+      "area_km2": 1398220.7363920654
+    },
+    "end": {
+      "date": "1951-06-11",
+      "type": "end",
+      "entity_id": "ohm:2807009",
+      "name": "Portugal",
+      "area_km2": 96134.16562476334
+    },
+    "ratio": 14.544472584800754
+  },
+  {
+    "date": "1952",
+    "start": {
+      "date": "1952",
+      "type": "start",
+      "entity_id": "ohm:2846234",
+      "name": "British Western Pacific Territories",
+      "area_km2": 50282.663209990016
+    },
+    "end": {
+      "date": "1952",
+      "type": "end",
+      "entity_id": "ohm:2846235",
+      "name": "British Western Pacific Territories",
+      "area_km2": 103008.63500659092
+    },
+    "ratio": 2.048591471307062
+  },
+  {
+    "date": "1952-08-18",
+    "start": {
+      "date": "1952-08-18",
+      "type": "start",
+      "entity_id": "ohm:2945320",
+      "name": "Chile",
+      "area_km2": 1188707.4125445741
+    },
+    "end": {
+      "date": "1952-08-18",
+      "type": "end",
+      "entity_id": "ohm:2801347",
+      "name": "Chile",
+      "area_km2": 5215.540446088674
+    },
+    "ratio": 227.9164402676677
+  },
+  {
+    "date": "1955-11-23",
+    "start": {
+      "date": "1955-11-23",
+      "type": "start",
+      "entity_id": "ohm:2848269",
+      "name": "Colony of Singapore",
+      "area_km2": 720.6616411916687
+    },
+    "end": {
+      "date": "1955-11-23",
+      "type": "end",
+      "entity_id": "ohm:2848270",
+      "name": "Colony of Singapore",
+      "area_km2": 103.0010194579227
+    },
+    "ratio": 6.996645712677326
+  },
+  {
+    "date": "1958-01-10",
+    "start": {
+      "date": "1958-01-10",
+      "type": "start",
+      "entity_id": "ohm:2860420",
+      "name": "Morocco",
+      "area_km2": 695138.7856978154
+    },
+    "end": {
+      "date": "1958-01-10",
+      "type": "end",
+      "entity_id": "ohm:2803495",
+      "name": "Morocco",
+      "area_km2": 392164.18480425444
+    },
+    "ratio": 1.7725708074152366
+  },
+  {
+    "date": "1958-10-01",
+    "start": {
+      "date": "1958-10-01",
+      "type": "start",
+      "entity_id": "ohm:2848268",
+      "name": "Colony of Singapore",
+      "area_km2": 1332.6806320721344
+    },
+    "end": {
+      "date": "1958-10-01",
+      "type": "end",
+      "entity_id": "ohm:2848269",
+      "name": "Colony of Singapore",
+      "area_km2": 720.6616411916687
+    },
+    "ratio": 1.849245964955823
+  },
+  {
+    "date": "1959-12-07",
+    "start": {
+      "date": "1959-12-07",
+      "type": "start",
+      "entity_id": "ohm:2697346",
+      "name": "U.S. Naval Base Subic Bay",
+      "area_km2": 123.36175620834327
+    },
+    "end": {
+      "date": "1959-12-07",
+      "type": "end",
+      "entity_id": "ohm:2697345",
+      "name": "U.S. Naval Base Subic Bay",
+      "area_km2": 199.04778890707232
+    },
+    "ratio": 1.6135291440801507
+  },
+  {
+    "date": "1960-02-18",
+    "start": {
+      "date": "1960-02-18",
+      "type": "start",
+      "entity_id": "ohm:2888175",
+      "name": "Indonesia",
+      "area_km2": 4533082.013584424
+    },
+    "end": {
+      "date": "1960-02-18",
+      "type": "end",
+      "entity_id": "ohm:2864432",
+      "name": "Indonesia",
+      "area_km2": 1802128.812537124
+    },
+    "ratio": 2.515403994458383
+  },
+  {
+    "date": "1961-06-17",
+    "start": {
+      "date": "1961-06-17",
+      "type": "start",
+      "entity_id": "ohm:2889788",
+      "name": "Philippines",
+      "area_km2": 996460.0288296668
+    },
+    "end": {
+      "date": "1961-06-17",
+      "type": "end",
+      "entity_id": "ohm:2694793",
+      "name": "Philippines",
+      "area_km2": 429745.49203728413
+    },
+    "ratio": 2.318721306664027
+  },
+  {
+    "date": "1962-07-05",
+    "start": {
+      "date": "1962-07-05",
+      "type": "start",
+      "entity_id": "ohm:2866011",
+      "name": "France",
+      "area_km2": 517556.815999847
+    },
+    "end": {
+      "date": "1962-07-05",
+      "type": "end",
+      "entity_id": "ohm:2876361",
+      "name": "France",
+      "area_km2": 2832116.999829886
+    },
+    "ratio": 5.472089077522115
+  },
+  {
+    "date": "1962-08-06",
+    "start": {
+      "date": "1962-08-06",
+      "type": "start",
+      "entity_id": "ohm:2832969",
+      "name": "West Indies Federation",
+      "area_km2": 16757.571906684494
+    },
+    "end": {
+      "date": "1962-08-06",
+      "type": "end",
+      "entity_id": "ohm:2832970",
+      "name": "West Indies Federation",
+      "area_km2": 31473.658094531354
+    },
+    "ratio": 1.8781753269384274
+  },
+  {
+    "date": "1962-10-01",
+    "start": {
+      "date": "1962-10-01",
+      "type": "start",
+      "entity_id": "ohm:2888163",
+      "name": "Kingdom of the Netherlands",
+      "area_km2": 106991.04539731679
+    },
+    "end": {
+      "date": "1962-10-01",
+      "type": "end",
+      "entity_id": "ohm:2883429",
+      "name": "Kingdom of the Netherlands",
+      "area_km2": 362656.0823029432
+    },
+    "ratio": 3.3895928482257656
+  },
+  {
+    "date": "1964-08-06",
+    "start": {
+      "date": "1964-08-06",
+      "type": "start",
+      "entity_id": "ohm:2943760",
+      "name": "Cyprus",
+      "area_km2": 22900.179972666185
+    },
+    "end": {
+      "date": "1964-08-06",
+      "type": "end",
+      "entity_id": "ohm:2800989",
+      "name": "Cyprus",
+      "area_km2": 11859.659836507895
+    },
+    "ratio": 1.9309305906204808
+  },
+  {
+    "date": "1967-01-19",
+    "start": {
+      "date": "1967-01-19",
+      "type": "start",
+      "entity_id": "ohm:2945181",
+      "name": "Argentina",
+      "area_km2": 25946.43210309519
+    },
+    "end": {
+      "date": "1967-01-19",
+      "type": "end",
+      "entity_id": "ohm:2860947",
+      "name": "Argentina",
+      "area_km2": 47560.533460499675
+    },
+    "ratio": 1.8330278811176548
+  },
+  {
+    "date": "1967-06-10",
+    "start": {
+      "date": "1967-06-10",
+      "type": "start",
+      "entity_id": "ohm:2742218",
+      "name": "Israel",
+      "area_km2": 95651.40692393246
+    },
+    "end": {
+      "date": "1967-06-10",
+      "type": "end",
+      "entity_id": "ohm:2864015",
+      "name": "Israel",
+      "area_km2": 21905.825739667198
+    },
+    "ratio": 4.366482599682437
+  },
+  {
+    "date": "1967-07-11",
+    "start": {
+      "date": "1967-07-11",
+      "type": "start",
+      "entity_id": "ohm:2834777",
+      "name": "St Christopher-Nevis-Anguilla",
+      "area_km2": 1022.5449640110085
+    },
+    "end": {
+      "date": "1967-07-11",
+      "type": "end",
+      "entity_id": "ohm:2834778",
+      "name": "St Christopher-Nevis-Anguilla",
+      "area_km2": 149.2405764129163
+    },
+    "ratio": 6.851655150284654
+  },
+  {
+    "date": "1967-09-13",
+    "start": {
+      "date": "1967-09-13",
+      "type": "start",
+      "entity_id": "ohm:2874755",
+      "name": "Dominican Republic",
+      "area_km2": 110051.19596379843
+    },
+    "end": {
+      "date": "1967-09-13",
+      "type": "end",
+      "entity_id": "ohm:2841709",
+      "name": "Dominican Republic",
+      "area_km2": 56204.16976070415
+    },
+    "ratio": 1.9580610554760316
+  },
+  {
+    "date": "1969-12-03",
+    "start": {
+      "date": "1969-12-03",
+      "type": "start",
+      "entity_id": "ohm:2945183",
+      "name": "Uruguay",
+      "area_km2": 303766.2083626046
+    },
+    "end": {
+      "date": "1969-12-03",
+      "type": "end",
+      "entity_id": "ohm:2802055",
+      "name": "Uruguay",
+      "area_km2": 181547.71205106468
+    },
+    "ratio": 1.6732031757974621
+  },
+  {
+    "date": "1969-12-06",
+    "start": {
+      "date": "1969-12-06",
+      "type": "start",
+      "entity_id": "ohm:2874777",
+      "name": "Trinidad and Tobago",
+      "area_km2": 21682.591136388088
+    },
+    "end": {
+      "date": "1969-12-06",
+      "type": "end",
+      "entity_id": "ohm:2834827",
+      "name": "Trinidad and Tobago",
+      "area_km2": 8709.598287124812
+    },
+    "ratio": 2.48950530456048
+  },
+  {
+    "date": "1970-04-16",
+    "start": {
+      "date": "1970-04-16",
+      "type": "start",
+      "entity_id": "ohm:2924004",
+      "name": "Mauritius",
+      "area_km2": 20948.357193323576
+    },
+    "end": {
+      "date": "1970-04-16",
+      "type": "end",
+      "entity_id": "ohm:2831871",
+      "name": "Mauritius",
+      "area_km2": 5727.537673942903
+    },
+    "ratio": 3.657480471691509
+  },
+  {
+    "date": "1971-04-19",
+    "start": {
+      "date": "1971-04-19",
+      "type": "start",
+      "entity_id": "ohm:2926372",
+      "name": "Sierra Leone",
+      "area_km2": 251229.19037744057
+    },
+    "end": {
+      "date": "1971-04-19",
+      "type": "end",
+      "entity_id": "ohm:2828773",
+      "name": "Sierra Leone",
+      "area_km2": 76260.76483410232
+    },
+    "ratio": 3.294343964736842
+  },
+  {
+    "date": "1971-07-19",
+    "start": {
+      "date": "1971-07-19",
+      "type": "start",
+      "entity_id": "ohm:2874740",
+      "name": "Jamaica",
+      "area_km2": 50966.46382906628
+    },
+    "end": {
+      "date": "1971-07-19",
+      "type": "end",
+      "entity_id": "ohm:2831979",
+      "name": "Jamaica",
+      "area_km2": 14716.086187846859
+    },
+    "ratio": 3.4633164809238783
+  },
+  {
+    "date": "1972-06-15",
+    "start": {
+      "date": "1972-06-15",
+      "type": "start",
+      "entity_id": "ohm:2945353",
+      "name": "Kingdom of Tonga",
+      "area_km2": 41962.15941934011
+    },
+    "end": {
+      "date": "1972-06-15",
+      "type": "end",
+      "entity_id": "ohm:2808483",
+      "name": "Kingdom of Tonga",
+      "area_km2": 8483.162397510301
+    },
+    "ratio": 4.946523177683768
+  },
+  {
+    "date": "1972-09-10",
+    "start": {
+      "date": "1972-09-10",
+      "type": "start",
+      "entity_id": "ohm:2926734",
+      "name": "Somali Democratic Republic",
+      "area_km2": 1496203.228925487
+    },
+    "end": {
+      "date": "1972-09-10",
+      "type": "end",
+      "entity_id": "ohm:2859422",
+      "name": "Somali Democratic Republic",
+      "area_km2": 704630.8026590933
+    },
+    "ratio": 2.1233860672556544
+  },
+  {
+    "date": "1973-11-19",
+    "start": {
+      "date": "1973-11-19",
+      "type": "start",
+      "entity_id": "ohm:2905925",
+      "name": "Argentina",
+      "area_km2": 2.0852519455142935
+    },
+    "end": {
+      "date": "1973-11-19",
+      "type": "end",
+      "entity_id": "ohm:2945181",
+      "name": "Argentina",
+      "area_km2": 25946.43210309519
+    },
+    "ratio": 12442.828387672802
+  },
+  {
+    "date": "1975-11-11",
+    "start": {
+      "date": "1975-11-11",
+      "type": "start",
+      "entity_id": "ohm:2962065",
+      "name": "Portugal",
+      "area_km2": 112860.7973572733
+    },
+    "end": {
+      "date": "1975-11-11",
+      "type": "end",
+      "entity_id": "ohm:2905979",
+      "name": "Portugal",
+      "area_km2": 1370408.8961364422
+    },
+    "ratio": 12.142470443463745
+  },
+  {
+    "date": "1975-11-25",
+    "start": {
+      "date": "1975-11-25",
+      "type": "start",
+      "entity_id": "ohm:2884615",
+      "name": "Kingdom of the Netherlands",
+      "area_km2": 40547.25997606638
+    },
+    "end": {
+      "date": "1975-11-25",
+      "type": "end",
+      "entity_id": "ohm:2883431",
+      "name": "Kingdom of the Netherlands",
+      "area_km2": 107055.24578243858
+    },
+    "ratio": 2.6402584501549433
+  },
+  {
+    "date": "1976-02-27",
+    "start": {
+      "date": "1976-02-27",
+      "type": "start",
+      "entity_id": "ohm:2860480",
+      "name": "Spain",
+      "area_km2": 512691.7821290684
+    },
+    "end": {
+      "date": "1976-02-27",
+      "type": "end",
+      "entity_id": "ohm:2862760",
+      "name": "Spain",
+      "area_km2": 786387.3300509984
+    },
+    "ratio": 1.5338403256345312
+  },
+  {
+    "date": "1976-06-29",
+    "start": {
+      "date": "1976-06-29",
+      "type": "start",
+      "entity_id": "ohm:2831864",
+      "name": "British Indian Ocean Territory",
+      "area_km2": 2820.755504095353
+    },
+    "end": {
+      "date": "1976-06-29",
+      "type": "end",
+      "entity_id": "ohm:2831865",
+      "name": "British Indian Ocean Territory",
+      "area_km2": 5600.206407566013
+    },
+    "ratio": 1.9853569015234662
+  },
+  {
+    "date": "1977-02-16",
+    "start": {
+      "date": "1977-02-16",
+      "type": "start",
+      "entity_id": "ohm:2923995",
+      "name": "Liberia",
+      "area_km2": 326888.0391698152
+    },
+    "end": {
+      "date": "1977-02-16",
+      "type": "end",
+      "entity_id": "ohm:2828769",
+      "name": "Liberia",
+      "area_km2": 99335.66752045878
+    },
+    "ratio": 3.2907418586832433
+  },
+  {
+    "date": "1977-04-08",
+    "start": {
+      "date": "1977-04-08",
+      "type": "start",
+      "entity_id": "ohm:2874739",
+      "name": "Haiti",
+      "area_km2": 55048.19969890131
+    },
+    "end": {
+      "date": "1977-04-08",
+      "type": "end",
+      "entity_id": "ohm:2841717",
+      "name": "Haiti",
+      "area_km2": 32388.24328328928
+    },
+    "ratio": 1.699635241634221
+  },
+  {
+    "date": "1977-05-12",
+    "start": {
+      "date": "1977-05-12",
+      "type": "start",
+      "entity_id": "ohm:2918371",
+      "name": "Vietnam",
+      "area_km2": 510565.9916889922
+    },
+    "end": {
+      "date": "1977-05-12",
+      "type": "end",
+      "entity_id": "ohm:2745051",
+      "name": "Vietnam",
+      "area_km2": 329102.4792843196
+    },
+    "ratio": 1.5513890773454242
+  },
+  {
+    "date": "1977-06-23",
+    "start": {
+      "date": "1977-06-23",
+      "type": "start",
+      "entity_id": "ohm:2874769",
+      "name": "Barbados",
+      "area_km2": 3971.023832330499
+    },
+    "end": {
+      "date": "1977-06-23",
+      "type": "end",
+      "entity_id": "ohm:2696083",
+      "name": "Barbados",
+      "area_km2": 1023.8040956674192
+    },
+    "ratio": 3.8786950053582108
+  },
+  {
+    "date": "1977-11-14",
+    "start": {
+      "date": "1977-11-14",
+      "type": "start",
+      "entity_id": "ohm:2943771",
+      "name": "Cook Islands",
+      "area_km2": 33612.04811816054
+    },
+    "end": {
+      "date": "1977-11-14",
+      "type": "end",
+      "entity_id": "ohm:2846263",
+      "name": "Cook Islands",
+      "area_km2": 4495.193867258604
+    },
+    "ratio": 7.477330035302541
+  },
+  {
+    "date": "1977-12-15",
+    "start": {
+      "date": "1977-12-15",
+      "type": "start",
+      "entity_id": "ohm:2943788",
+      "name": "Dominion of Fiji",
+      "area_km2": 208012.5081337234
+    },
+    "end": {
+      "date": "1977-12-15",
+      "type": "end",
+      "entity_id": "ohm:2846212",
+      "name": "Dominion of Fiji",
+      "area_km2": 43535.02210885622
+    },
+    "ratio": 4.77804990229712
+  },
+  {
+    "date": "1977-12-31",
+    "start": {
+      "date": "1977-12-31",
+      "type": "start",
+      "entity_id": "ohm:2885947",
+      "name": "Cape Verde",
+      "area_km2": 63611.65294559834
+    },
+    "end": {
+      "date": "1977-12-31",
+      "type": "end",
+      "entity_id": "ohm:2803496",
+      "name": "Cape Verde",
+      "area_km2": 10167.773868358277
+    },
+    "ratio": 6.256202564019974
+  },
+  {
+    "date": "1978-01-01",
+    "start": {
+      "date": "1978-01-01",
+      "type": "start",
+      "entity_id": "ohm:2871299",
+      "name": "Cuba",
+      "area_km2": 232822.33061516177
+    },
+    "end": {
+      "date": "1978-01-01",
+      "type": "end",
+      "entity_id": "ohm:2861549",
+      "name": "Cuba",
+      "area_km2": 151413.67733684857
+    },
+    "ratio": 1.5376571965635848
+  },
+  {
+    "date": "1978-03-01",
+    "start": {
+      "date": "1978-03-01",
+      "type": "start",
+      "entity_id": "ohm:2945158",
+      "name": "Papua New Guinea",
+      "area_km2": 1183582.92831458
+    },
+    "end": {
+      "date": "1978-03-01",
+      "type": "end",
+      "entity_id": "ohm:2801150",
+      "name": "Papua New Guinea",
+      "area_km2": 557734.8378276824
+    },
+    "ratio": 2.1221247948657984
+  },
+  {
+    "date": "1978-11-01",
+    "start": {
+      "date": "1978-11-01",
+      "type": "start",
+      "entity_id": "ohm:2874767",
+      "name": "Grenada",
+      "area_km2": 4997.098940198396
+    },
+    "end": {
+      "date": "1978-11-01",
+      "type": "end",
+      "entity_id": "ohm:2834752",
+      "name": "Grenada",
+      "area_km2": 1501.4495240529648
+    },
+    "ratio": 3.328183105822557
+  },
+  {
+    "date": "1979-12-19",
+    "start": {
+      "date": "1979-12-19",
+      "type": "start",
+      "entity_id": "ohm:2945352",
+      "name": "Nicaragua",
+      "area_km2": 285164.3087292664
+    },
+    "end": {
+      "date": "1979-12-19",
+      "type": "end",
+      "entity_id": "ohm:2871201",
+      "name": "Nicaragua",
+      "area_km2": 134270.26100931744
+    },
+    "ratio": 2.123808403928536
+  },
+  {
+    "date": "1981-08-25",
+    "start": {
+      "date": "1981-08-25",
+      "type": "start",
+      "entity_id": "ohm:2874768",
+      "name": "Dominica",
+      "area_km2": 4589.312431304167
+    },
+    "end": {
+      "date": "1981-08-25",
+      "type": "end",
+      "entity_id": "ohm:2828301",
+      "name": "Dominica",
+      "area_km2": 1576.0294908930023
+    },
+    "ratio": 2.9119457838976053
+  },
+  {
+    "date": "1982-04-25",
+    "start": {
+      "date": "1982-04-25",
+      "type": "start",
+      "entity_id": "ohm:2734968",
+      "name": "Israel",
+      "area_km2": 28921.37587637763
+    },
+    "end": {
+      "date": "1982-04-25",
+      "type": "end",
+      "entity_id": "ohm:2864017",
+      "name": "Israel",
+      "area_km2": 95536.5791362061
+    },
+    "ratio": 3.3033206837935523
+  },
+  {
+    "date": "1982-05-06",
+    "start": {
+      "date": "1982-05-06",
+      "type": "start",
+      "entity_id": "ohm:2885944",
+      "name": "Comoros",
+      "area_km2": 25402.7357515582
+    },
+    "end": {
+      "date": "1982-05-06",
+      "type": "end",
+      "entity_id": "ohm:2865792",
+      "name": "Comoros",
+      "area_km2": 4273.361686832223
+    },
+    "ratio": 5.944438503727227
+  },
+  {
+    "date": "1982-08-17",
+    "start": {
+      "date": "1982-08-17",
+      "type": "start",
+      "entity_id": "ohm:2874772",
+      "name": "Antigua and Barbuda",
+      "area_km2": 10237.170081423305
+    },
+    "end": {
+      "date": "1982-08-17",
+      "type": "end",
+      "entity_id": "ohm:2832960",
+      "name": "Antigua and Barbuda",
+      "area_km2": 1632.6701124347962
+    },
+    "ratio": 6.270201189728795
+  },
+  {
+    "date": "1982-10-06",
+    "start": {
+      "date": "1982-10-06",
+      "type": "start",
+      "entity_id": "ohm:2945172",
+      "name": "Vanuatu",
+      "area_km2": 126676.29126755963
+    },
+    "end": {
+      "date": "1982-10-06",
+      "type": "end",
+      "entity_id": "ohm:2808481",
+      "name": "Vanuatu",
+      "area_km2": 28527.20468803514
+    },
+    "ratio": 4.440543426979724
+  },
+  {
+    "date": "1983-05-16",
+    "start": {
+      "date": "1983-05-16",
+      "type": "start",
+      "entity_id": "ohm:2943791",
+      "name": "Kiribati",
+      "area_km2": 41205.45555852198
+    },
+    "end": {
+      "date": "1983-05-16",
+      "type": "end",
+      "entity_id": "ohm:2831164",
+      "name": "Kiribati",
+      "area_km2": 13342.355838148904
+    },
+    "ratio": 3.088319338681253
+  },
+  {
+    "date": "1983-06-08",
+    "start": {
+      "date": "1983-06-08",
+      "type": "start",
+      "entity_id": "ohm:2874765",
+      "name": "St Vincent and the Grenadines",
+      "area_km2": 7332.095506742603
+    },
+    "end": {
+      "date": "1983-06-08",
+      "type": "end",
+      "entity_id": "ohm:2834816",
+      "name": "St Vincent and the Grenadines",
+      "area_km2": 2044.7427011153995
+    },
+    "ratio": 3.5858279394972152
+  },
+  {
+    "date": "1984-01-01",
+    "start": {
+      "date": "1984-01-01",
+      "type": "start",
+      "entity_id": "ohm:2945170",
+      "name": "Tuvalu",
+      "area_km2": 25653.74145481268
+    },
+    "end": {
+      "date": "1984-01-01",
+      "type": "end",
+      "entity_id": "ohm:2831169",
+      "name": "Tuvalu",
+      "area_km2": 2461.6981825399907
+    },
+    "ratio": 10.421156272026426
+  },
+  {
+    "date": "1984-07-18",
+    "start": {
+      "date": "1984-07-18",
+      "type": "start",
+      "entity_id": "ohm:2874766",
+      "name": "Saint Lucia",
+      "area_km2": 4426.533035699369
+    },
+    "end": {
+      "date": "1984-07-18",
+      "type": "end",
+      "entity_id": "ohm:2834800",
+      "name": "Saint Lucia",
+      "area_km2": 1371.8003173385544
+    },
+    "ratio": 3.226805665337166
+  },
+  {
+    "date": "1984-08-30",
+    "start": {
+      "date": "1984-08-30",
+      "type": "start",
+      "entity_id": "ohm:2874764",
+      "name": "Saint Kitts and Nevis",
+      "area_km2": 3424.49704743792
+    },
+    "end": {
+      "date": "1984-08-30",
+      "type": "end",
+      "entity_id": "ohm:2834775",
+      "name": "Saint Kitts and Nevis",
+      "area_km2": 1022.5449640110085
+    },
+    "ratio": 3.3489940960689655
+  },
+  {
+    "date": "1984-09-13",
+    "start": {
+      "date": "1984-09-13",
+      "type": "start",
+      "entity_id": "ohm:2889776",
+      "name": "Marshall Islands",
+      "area_km2": 226866.35511241746
+    },
+    "end": {
+      "date": "1984-09-13",
+      "type": "end",
+      "entity_id": "ohm:2889777",
+      "name": "Marshall Islands",
+      "area_km2": 26722.92184566592
+    },
+    "ratio": 8.489578962309917
+  },
+  {
+    "date": "1986-10-26",
+    "start": {
+      "date": "1986-10-26",
+      "type": "start",
+      "entity_id": "ohm:2945319",
+      "name": "Chile",
+      "area_km2": 552.7036179269786
+    },
+    "end": {
+      "date": "1986-10-26",
+      "type": "end",
+      "entity_id": "ohm:2945320",
+      "name": "Chile",
+      "area_km2": 1188707.4125445741
+    },
+    "ratio": 2150.7140065466738
+  },
+  {
+    "date": "1987-05-14",
+    "start": {
+      "date": "1987-05-14",
+      "type": "start",
+      "entity_id": "ohm:2869901",
+      "name": "Guernsey",
+      "area_km2": 3817.4406759192043
+    },
+    "end": {
+      "date": "1987-05-14",
+      "type": "end",
+      "entity_id": "ohm:2828270",
+      "name": "Guernsey",
+      "area_km2": 931.4392656203413
+    },
+    "ratio": 4.098432197161859
+  },
+  {
+    "date": "1987-05-14",
+    "start": {
+      "date": "1987-05-14",
+      "type": "start",
+      "entity_id": "ohm:2869902",
+      "name": "Jersey",
+      "area_km2": 2404.5455289154543
+    },
+    "end": {
+      "date": "1987-05-14",
+      "type": "end",
+      "entity_id": "ohm:2828299",
+      "name": "Jersey",
+      "area_km2": 1001.2736332349941
+    },
+    "ratio": 2.4014869153666396
+  },
+  {
+    "date": "1987-05-15",
+    "start": {
+      "date": "1987-05-15",
+      "type": "start",
+      "entity_id": "ohm:2873757",
+      "name": "Isle of Man",
+      "area_km2": 4542.95232183316
+    },
+    "end": {
+      "date": "1987-05-15",
+      "type": "end",
+      "entity_id": "ohm:2693293",
+      "name": "Isle of Man",
+      "area_km2": 1368.5560042853406
+    },
+    "ratio": 3.3195224072729763
+  },
+  {
+    "date": "1988-11-28",
+    "start": {
+      "date": "1988-11-28",
+      "type": "start",
+      "entity_id": "ohm:2874697",
+      "name": "Bermuda",
+      "area_km2": 2997.236250763858
+    },
+    "end": {
+      "date": "1988-11-28",
+      "type": "end",
+      "entity_id": "ohm:2874696",
+      "name": "Bermuda",
+      "area_km2": 563.3248058054025
+    },
+    "ratio": 5.320618264765775
+  },
+  {
+    "date": "1988-12-16",
+    "start": {
+      "date": "1988-12-16",
+      "type": "start",
+      "entity_id": "ohm:2945134",
+      "name": "Micronesia",
+      "area_km2": 106448.9256243934
+    },
+    "end": {
+      "date": "1988-12-16",
+      "type": "end",
+      "entity_id": "ohm:2918543",
+      "name": "Micronesia",
+      "area_km2": 17820.613270998103
+    },
+    "ratio": 5.973359278136188
+  },
+  {
+    "date": "1989-01-26",
+    "start": {
+      "date": "1989-01-26",
+      "type": "start",
+      "entity_id": "ohm:2926733",
+      "name": "Somali Democratic Republic",
+      "area_km2": 704630.8026590933
+    },
+    "end": {
+      "date": "1989-01-26",
+      "type": "end",
+      "entity_id": "ohm:2926734",
+      "name": "Somali Democratic Republic",
+      "area_km2": 1496203.228925487
+    },
+    "ratio": 2.1233860672556544
+  },
+  {
+    "date": "1990-01-01",
+    "start": {
+      "date": "1990-01-01",
+      "type": "start",
+      "entity_id": "ohm:2874701",
+      "name": "Cayman Islands",
+      "area_km2": 7375.467026404909
+    },
+    "end": {
+      "date": "1990-01-01",
+      "type": "end",
+      "entity_id": "ohm:2831970",
+      "name": "Cayman Islands",
+      "area_km2": 1542.9965010199899
+    },
+    "ratio": 4.779963545950619
+  },
+  {
+    "date": "1990-01-01",
+    "start": {
+      "date": "1990-01-01",
+      "type": "start",
+      "entity_id": "ohm:2874700",
+      "name": "Colony of the Turks and Caicos Islands",
+      "area_km2": 17258.00312060586
+    },
+    "end": {
+      "date": "1990-01-01",
+      "type": "end",
+      "entity_id": "ohm:2834854",
+      "name": "Colony of the Turks and Caicos Islands",
+      "area_km2": 4278.837079267652
+    },
+    "ratio": 4.03333962029694
+  },
+  {
+    "date": "1990-01-01",
+    "start": {
+      "date": "1990-01-01",
+      "type": "start",
+      "entity_id": "ohm:2926348",
+      "name": "Saint Helena and Dependencies",
+      "area_km2": 12510.076724125896
+    },
+    "end": {
+      "date": "1990-01-01",
+      "type": "end",
+      "entity_id": "ohm:2848192",
+      "name": "Saint Helena and Dependencies",
+      "area_km2": 1877.8510997717287
+    },
+    "ratio": 6.661910907444482
+  },
+  {
+    "date": "1990-03-21",
+    "start": {
+      "date": "1990-03-21",
+      "type": "start",
+      "entity_id": "ohm:2831878",
+      "name": "South Africa",
+      "area_km2": 1296831.198326696
+    },
+    "end": {
+      "date": "1990-03-21",
+      "type": "end",
+      "entity_id": "ohm:2691758",
+      "name": "South Africa",
+      "area_km2": 2070545.744353507
+    },
+    "ratio": 1.596619318709433
+  },
+  {
+    "date": "1993-04-20",
+    "start": {
+      "date": "1993-04-20",
+      "type": "start",
+      "entity_id": "ohm:2920912",
+      "name": "Bahrain",
+      "area_km2": 5811.456969816229
+    },
+    "end": {
+      "date": "1993-04-20",
+      "type": "end",
+      "entity_id": "ohm:2825870",
+      "name": "Bahrain",
+      "area_km2": 2188.7267884699963
+    },
+    "ratio": 2.6551769734031807
+  },
+  {
+    "date": "1996-01-04",
+    "start": {
+      "date": "1996-01-04",
+      "type": "start",
+      "entity_id": "ohm:2874699",
+      "name": "The Bahamas",
+      "area_km2": 301542.77008020785
+    },
+    "end": {
+      "date": "1996-01-04",
+      "type": "end",
+      "entity_id": "ohm:2832949",
+      "name": "The Bahamas",
+      "area_km2": 44821.555308898474
+    },
+    "ratio": 6.72762843685485
+  },
+  {
+    "date": "1996-06-06",
+    "start": {
+      "date": "1996-06-06",
+      "type": "start",
+      "entity_id": "ohm:2926371",
+      "name": "Sierra Leone",
+      "area_km2": 83543.44008394268
+    },
+    "end": {
+      "date": "1996-06-06",
+      "type": "end",
+      "entity_id": "ohm:2926372",
+      "name": "Sierra Leone",
+      "area_km2": 251229.19037744057
+    },
+    "ratio": 3.007168368037165
+  },
+  {
+    "date": "1996-07-01",
+    "start": {
+      "date": "1996-07-01",
+      "type": "start",
+      "entity_id": "ohm:2859752",
+      "name": "Panama",
+      "area_km2": 166310.75760582992
+    },
+    "end": {
+      "date": "1996-07-01",
+      "type": "end",
+      "entity_id": "ohm:2808536",
+      "name": "Panama",
+      "area_km2": 95398.33048734427
+    },
+    "ratio": 1.7433298544767828
+  },
+  {
+    "date": "1997-01-15",
+    "start": {
+      "date": "1997-01-15",
+      "type": "start",
+      "entity_id": "ohm:2943761",
+      "name": "Portugal",
+      "area_km2": 145738.75475931077
+    },
+    "end": {
+      "date": "1997-01-15",
+      "type": "end",
+      "entity_id": "ohm:2962107",
+      "name": "Portugal",
+      "area_km2": 96134.16562476334
+    },
+    "ratio": 1.515993339227253
+  },
+  {
+    "date": "1997-04-07",
+    "start": {
+      "date": "1997-04-07",
+      "type": "start",
+      "entity_id": "ohm:2945129",
+      "name": "Niue",
+      "area_km2": 3199.35400544753
+    },
+    "end": {
+      "date": "1997-04-07",
+      "type": "end",
+      "entity_id": "ohm:2945130",
+      "name": "Niue",
+      "area_km2": 738.632814527694
+    },
+    "ratio": 4.3314539274745085
+  },
+  {
+    "date": "1998-01-21",
+    "start": {
+      "date": "1998-01-21",
+      "type": "start",
+      "entity_id": "ohm:2889544",
+      "name": "Republic of China",
+      "area_km2": 83382.16311365795
+    },
+    "end": {
+      "date": "1998-01-21",
+      "type": "end",
+      "entity_id": "ohm:2694467",
+      "name": "Republic of China",
+      "area_km2": 48478.939688804436
+    },
+    "ratio": 1.7199667247036334
+  },
+  {
+    "date": "1998-03-23",
+    "start": {
+      "date": "1998-03-23",
+      "type": "start",
+      "entity_id": "ohm:2885985",
+      "name": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+      "area_km2": 16487.943824884536
+    },
+    "end": {
+      "date": "1998-03-23",
+      "type": "end",
+      "entity_id": "ohm:2885984",
+      "name": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+      "area_km2": 2585.8278850391343
+    },
+    "ratio": 6.376272728853724
+  },
+  {
+    "date": "1998-11-20",
+    "start": {
+      "date": "1998-11-20",
+      "type": "start",
+      "entity_id": "ohm:2945182",
+      "name": "Uruguay",
+      "area_km2": 201131.10273380717
+    },
+    "end": {
+      "date": "1998-11-20",
+      "type": "end",
+      "entity_id": "ohm:2905924",
+      "name": "Uruguay",
+      "area_km2": 303809.11451574584
+    },
+    "ratio": 1.5105029027650232
+  },
+  {
+    "date": "2000-05-03",
+    "start": {
+      "date": "2000-05-03",
+      "type": "start",
+      "entity_id": "ohm:2943769",
+      "name": "Nicaragua",
+      "area_km2": 168023.01339769046
+    },
+    "end": {
+      "date": "2000-05-03",
+      "type": "end",
+      "entity_id": "ohm:2945352",
+      "name": "Nicaragua",
+      "area_km2": 285164.3087292664
+    },
+    "ratio": 1.697174113014605
+  },
+  {
+    "date": "2004-12",
+    "start": {
+      "date": "2004-12",
+      "type": "start",
+      "entity_id": "ohm:2874778",
+      "name": "El Salvador",
+      "area_km2": 27407.431914660243
+    },
+    "end": {
+      "date": "2004-12",
+      "type": "end",
+      "entity_id": "ohm:2874779",
+      "name": "El Salvador",
+      "area_km2": 107207.69768244406
+    },
+    "ratio": 3.9116287150237756
+  },
+  {
+    "date": "2007",
+    "start": {
+      "date": "2007",
+      "type": "start",
+      "entity_id": "ohm:2826451",
+      "name": "France",
+      "area_km2": 748327.722797521
+    },
+    "end": {
+      "date": "2007",
+      "type": "end",
+      "entity_id": "ohm:2873756",
+      "name": "France",
+      "area_km2": 457246.41359419306
+    },
+    "ratio": 1.6365961559223143
+  },
+  {
+    "date": "2012-09",
+    "start": {
+      "date": "2012-09",
+      "type": "start",
+      "entity_id": "ohm:2945316",
+      "name": "Ecuador",
+      "area_km2": 207789.8425317672
+    },
+    "end": {
+      "date": "2012-09",
+      "type": "end",
+      "entity_id": "ohm:2945317",
+      "name": "Ecuador",
+      "area_km2": 369828.55925575417
+    },
+    "ratio": 1.7798202007839448
+  },
+  {
+    "date": "2013-01-10",
+    "start": {
+      "date": "2013-01-10",
+      "type": "start",
+      "entity_id": "ohm:2923994",
+      "name": "Liberia",
+      "area_km2": 108499.09370724991
+    },
+    "end": {
+      "date": "2013-01-10",
+      "type": "end",
+      "entity_id": "ohm:2923995",
+      "name": "Liberia",
+      "area_km2": 326888.0391698152
+    },
+    "ratio": 3.0128181535950707
+  },
+  {
+    "date": "2014-11-04",
+    "start": {
+      "date": "2014-11-04",
+      "type": "start",
+      "entity_id": "ohm:2961587",
+      "name": "Kiribati",
+      "area_km2": 8453.023616474022
+    },
+    "end": {
+      "date": "2014-11-04",
+      "type": "end",
+      "entity_id": "ohm:2943791",
+      "name": "Kiribati",
+      "area_km2": 41205.45555852198
+    },
+    "ratio": 4.874641007534516
+  }
+]
