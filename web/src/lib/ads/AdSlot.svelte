@@ -6,7 +6,7 @@
   // Loads after mount (never blocks first paint), and only once consent
   // has been given.
   import { onMount } from 'svelte';
-  import { CONSENT_EVENT, getConsent } from './consent';
+  import { adsAreOn, CONSENT_EVENT, getConsent } from './consent';
 
   let { slot = 'default', variant = 'banner' }: { slot?: string; variant?: 'banner' | 'side' } = $props();
 
@@ -42,7 +42,7 @@
   });
 </script>
 
-{#if ready}
+{#if ready && adsAreOn()}
   <div class="ad-slot {variant}" data-slot={slot}>
     {#if adsenseClient}
       <!-- real network script would mount here -->

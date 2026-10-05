@@ -1,3 +1,10 @@
+/** Whether the ad machinery (consent banner, ad slots, "Ad choices" link) is shown at all. It switches on when an
+ * ad network is configured (VITE_ADSENSE_CLIENT); until then a launch-day visitor shouldn't be asked to consent to
+ * ads that don't exist or see empty "Ad space" boxes. The dev server shows it regardless, so the slots stay testable. */
+export function adsAreOn(env: { VITE_ADSENSE_CLIENT?: string; DEV?: boolean } = import.meta.env): boolean {
+  return Boolean(env.VITE_ADSENSE_CLIENT) || Boolean(env.DEV);
+}
+
 export type ConsentChoice = 'accepted' | 'declined';
 
 const CONSENT_KEY = 'yearth:ad-consent';

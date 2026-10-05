@@ -2,7 +2,7 @@
   import Game from './routes/Game.svelte';
   import StatsModal from './lib/stats/StatsModal.svelte';
   import ConsentBanner from './lib/ads/ConsentBanner.svelte';
-  import { reopenConsent } from './lib/ads/consent';
+  import { adsAreOn, reopenConsent } from './lib/ads/consent';
   import { onMount } from 'svelte';
   import FeedbackModal from './lib/feedback/FeedbackModal.svelte';
   import type { ReportContext } from './lib/feedback/report';
@@ -82,7 +82,7 @@
 
 <main>
   <header>
-    <h1>Yearth <span class="demo">demo</span></h1>
+    <h1>Yearth</h1>
     <nav>
       <button class:active={mode === 'daily'} onclick={startDaily}>Daily #{dailyNumber}</button>
       <button class:active={mode === 'practice'} onclick={startPractice}>Practice</button>
@@ -119,7 +119,7 @@
   <footer>
     <a href="./about.html" target="_blank" rel="noopener">About &amp; credits</a>
     <a href="./privacy.html" target="_blank" rel="noopener">Privacy</a>
-    <button class="linklike" onclick={reopenConsent}>Ad choices</button>
+    {#if adsAreOn()}<button class="linklike" onclick={reopenConsent}>Ad choices</button>{/if}
   </footer>
 
   {#if showStats}
@@ -162,16 +162,6 @@
     margin: 0;
     font-size: 1.2rem;
     letter-spacing: 0.08em;
-  }
-  .demo {
-    font-size: 0.6rem;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    border: 1px solid #5b5143;
-    border-radius: 3px;
-    padding: 0.1rem 0.35rem;
-    vertical-align: middle;
-    opacity: 0.8;
   }
   nav {
     display: flex;

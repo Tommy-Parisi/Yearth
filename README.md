@@ -6,19 +6,21 @@ secret date, and guess the year from its borders and names in six tries.
 Full design — gameplay, data model, build pipeline, milestones — is in
 [SPEC.md](SPEC.md).
 
-## Status: playable demo
+## Status: live at [yearth.fun](https://yearth.fun)
 
-Daily and Practice modes, six guesses, bands, share text, local stats, and
-ad slots + consent banner, running on 5 hand-exported puzzles
-(`web/public/puzzles/`). The daily puzzle cycles through them until
-`schedule.py` exists. Not yet in the demo: the miss-5 "pulsing tell" hint,
-the reveal time scrubber, and real ads/global stats (both need config).
+A daily game: Daily and Practice modes, six guesses with hot/warm/cold bands, local stats, share text, Blank
+mode, win celebration. 203 daily puzzles (launched 5 Oct 2026) and 15 practice puzzles, 1926-2018, with the
+Practice pool growing as dailies finish. Not built yet: the reveal-screen time scrubber, sovereign-tint
+coverage for every colony, puzzles before 1920, and real ads (the consent banner and ad slots switch on
+automatically once `VITE_ADSENSE_CLIENT` is set).
 
 ```
 cd web
 npm install
 npm run dev      # or: npm run build && npm run preview
 ```
+
+Drag to spin (it coasts), scroll/pinch to zoom, arrow keys and +/- work too.
 
 ## Configuration
 

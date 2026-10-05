@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { CONSENT_EVENT, getConsent, setConsent, type ConsentChoice } from './consent';
+  import { adsAreOn, CONSENT_EVENT, getConsent, setConsent, type ConsentChoice } from './consent';
 
   let choice = $state<ConsentChoice | null>(getConsent());
 
@@ -15,7 +15,7 @@
   });
 </script>
 
-{#if choice === null}
+{#if adsAreOn() && choice === null}
   <div class="banner" role="dialog" aria-label="Cookie and ad consent">
     <p>
       Yearth shows ads to stay free. We'd like your consent to use cookies for ad personalization.
