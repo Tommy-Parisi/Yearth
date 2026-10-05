@@ -14,6 +14,8 @@ export interface LocalStats {
 
 export interface TodayProgress {
   puzzleNumber: number;
+  /** Puzzle.key of the puzzle these guesses were made on (guards against the number now meaning a different puzzle) */
+  puzzleKey?: string;
   guesses: Guess[];
   blankMode: boolean;
 }
@@ -67,12 +69,16 @@ export function recordResult(puzzleNumber: number, won: boolean, guessCount: num
   return stats;
 }
 
-export function loadTodayProgress(puzzleNumber: number): TodayProgress | null {
+/** Saved guesses for this puzzle number. With `puzzleKey`, they are only returned if they were made on that exact
+ * puzzle: if the schedule is ever regenerated, an old "solved" for #12 must not show against a new #12. */
+export function loadTodayProgress(puzzleNumber: number, puzzleKey?: string): TodayProgress | null {
   try {
     const raw = localStorage.getItem(PROGRESS_KEY);
     if (!raw) return null;
     const progress: TodayProgress = JSON.parse(raw);
-    return progress.puzzleNumber === puzzleNumber ? progress : null;
+    if (progress.puzzleNumber !== puzzleNumber) return null;
+    if (puzzleKey !== undefined && progress.puzzleKey !== puzzleKey) return null;
+    return progress;
   } catch {
     return null;
   }

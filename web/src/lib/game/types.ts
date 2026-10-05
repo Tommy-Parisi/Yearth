@@ -14,6 +14,8 @@ export interface Window {
 
 export interface Puzzle {
   n: number;
+  /** identifies this exact puzzle (its globe's opaque filename); saved progress is only restored against the same key */
+  key: string;
   render_date: string;
   window: Window;
   tells: Tell[];

@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { loadPracticeSeen, loadStats, markPracticeSeen, recordResult } from './local';
+import { loadPracticeSeen, loadStats, loadTodayProgress, markPracticeSeen, recordResult, saveTodayProgress } from './local';
 
 function stubStorage() {
   const data = new Map<string, string>();
@@ -56,5 +56,31 @@ describe('practice seen list', () => {
   it('survives corrupt storage', () => {
     localStorage.setItem('yearth:practice-seen', '{not json');
     expect(loadPracticeSeen()).toEqual([]);
+  });
+});
+
+describe('saved progress is tied to the exact puzzle', () => {
+  beforeEach(stubStorage);
+  const guesses = [{ year: 1947, band: 'hit' as const, direction: null }];
+
+  it('restores guesses made on the same puzzle', () => {
+    saveTodayProgress({ puzzleNumber: 7, puzzleKey: '/globes/aaa.topo.json', guesses, blankMode: false });
+    expect(loadTodayProgress(7, '/globes/aaa.topo.json')?.guesses).toEqual(guesses);
+  });
+
+  it('ignores them if puzzle #7 is now a different puzzle (the schedule was regenerated)', () => {
+    saveTodayProgress({ puzzleNumber: 7, puzzleKey: '/globes/aaa.topo.json', guesses, blankMode: false });
+    expect(loadTodayProgress(7, '/globes/bbb.topo.json')).toBeNull();
+  });
+
+  it('ignores progress saved without a key when a key is required', () => {
+    saveTodayProgress({ puzzleNumber: 7, guesses, blankMode: false });
+    expect(loadTodayProgress(7, '/globes/aaa.topo.json')).toBeNull();
+  });
+
+  it('still matches by number alone when no key is asked for', () => {
+    saveTodayProgress({ puzzleNumber: 7, guesses, blankMode: false });
+    expect(loadTodayProgress(7)).not.toBeNull();
+    expect(loadTodayProgress(8)).toBeNull();
   });
 });

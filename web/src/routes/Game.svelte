@@ -60,7 +60,7 @@
       .then((p) => {
         puzzle = p;
         if (!practice) {
-          const saved = loadTodayProgress(n);
+          const saved = loadTodayProgress(n, p.key);
           if (saved) {
             guesses = saved.guesses;
             blankMode = saved.blankMode;
@@ -113,7 +113,7 @@
       globe?.spin();
     }
     if (!practice) {
-      saveTodayProgress({ puzzleNumber, guesses, blankMode });
+      saveTodayProgress({ puzzleNumber, puzzleKey: puzzle.key, guesses, blankMode });
     }
   }
 

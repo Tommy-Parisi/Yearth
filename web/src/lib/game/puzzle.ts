@@ -95,6 +95,7 @@ export async function loadPuzzle(n: number): Promise<Puzzle> {
   const answer = unseal<{ render_date: string; window: Window; tells: Tell[] }>(raw.sealed, raw.n);
   return {
     n,
+    key: raw.globe,
     ...answer,
     globe: assetUrl(raw.globe),
     undefined_borders: raw.undefined_borders && assetUrl(raw.undefined_borders),

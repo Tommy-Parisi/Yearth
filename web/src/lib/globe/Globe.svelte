@@ -235,8 +235,10 @@
       const move: Record<string, [number, number]> = {
         ArrowLeft: [-step, 0],
         ArrowRight: [step, 0],
-        ArrowUp: [0, step],
-        ArrowDown: [0, -step],
+        // Up moves the view north (the centre latitude rises), like panning a map. rotation[1] is minus
+        // the centre latitude, so north means a NEGATIVE change to it.
+        ArrowUp: [0, -step],
+        ArrowDown: [0, step],
       };
       if (move[e.key]) {
         e.preventDefault();
