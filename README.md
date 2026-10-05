@@ -70,6 +70,13 @@ Hand fixes to the data live in `data/overrides.yaml` and `data/undefined_borders
 sealed (`pipeline/seal.py` / `web/src/lib/game/seal.ts`) and globe filenames are opaque hashes, so
 neither spells out the date.
 
+## Brand artwork
+
+Colours live in `web/src/app.css` (forest green `#2c3930`, panel green `#3f4f44`, copper `#a27b5c`, cream `#dcd7c9`) and,
+for the globe canvas, `web/src/lib/globe/theme.ts`. The icons are drawn from real geography:
+`cd web && node scripts/make-icons.mjs <dir>` writes the globe SVGs, `rsvg-convert` makes the PNGs, and
+`python scripts/make-og-image.py <dir>/globe.svg` builds the share image (needs `pip install fonttools brotli`).
+
 ## Repo layout
 
 - `data/` — the Yearth Atlas: dated border polygons, names, printed

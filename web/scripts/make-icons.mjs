@@ -22,13 +22,13 @@ function globe({ cx, cy, r, detail, graticule, id, digits = 1 }) {
   return `
   <defs>
     <radialGradient id="ocean${id}" cx="36%" cy="30%" r="85%">
-      <stop offset="0" stop-color="#2a5a8c"/><stop offset=".55" stop-color="#143258"/><stop offset="1" stop-color="#08162b"/>
+      <stop offset="0" stop-color="#4d6a58"/><stop offset=".55" stop-color="#2f4338"/><stop offset="1" stop-color="#18231d"/>
     </radialGradient>
     <radialGradient id="shade${id}" cx="38%" cy="32%" r="75%">
       <stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".45"/>
     </radialGradient>
     <radialGradient id="glow${id}" cx="50%" cy="50%" r="50%">
-      <stop offset=".9" stop-color="#7fb4ff" stop-opacity=".0"/><stop offset="1" stop-color="#7fb4ff" stop-opacity=".35"/>
+      <stop offset=".9" stop-color="#c49a78" stop-opacity=".0"/><stop offset="1" stop-color="#c49a78" stop-opacity=".38"/>
     </radialGradient>
     <clipPath id="clip${id}"><circle cx="${cx}" cy="${cy}" r="${r}"/></clipPath>
   </defs>
@@ -36,11 +36,11 @@ function globe({ cx, cy, r, detail, graticule, id, digits = 1 }) {
   <circle cx="${cx}" cy="${cy}" r="${r}" fill="url(#ocean${id})"/>
   <g clip-path="url(#clip${id})">
     ${graticule ? `<path d="${grat}" fill="none" stroke="#fff" stroke-opacity=".13" stroke-width="${(r / 150).toFixed(2)}"/>` : ''}
-    <path d="${landPath}" fill="#cdbf8f" stroke="#7a6a45" stroke-width="${(r / 200).toFixed(2)}" stroke-linejoin="round"/>
+    <path d="${landPath}" fill="#dcd7c9" stroke="#8a6a4f" stroke-width="${(r / 200).toFixed(2)}" stroke-linejoin="round"/>
     <circle cx="${cx}" cy="${cy}" r="${r}" fill="url(#shade${id})"/>
     <ellipse cx="${cx - r * 0.34}" cy="${cy - r * 0.42}" rx="${r * 0.3}" ry="${r * 0.16}" fill="#fff" fill-opacity=".10" transform="rotate(-28 ${cx - r * 0.34} ${cy - r * 0.42})"/>
   </g>
-  <circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#e8dcc0" stroke-opacity=".75" stroke-width="${(r / 60).toFixed(2)}"/>`;
+  <circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#a27b5c" stroke-opacity=".95" stroke-width="${(r / 60).toFixed(2)}"/>`;
 }
 
 // favicon: just the globe, transparent corners, coarse land (keeps the file tiny)
@@ -52,5 +52,11 @@ writeFileSync(
 // app icon / share image source: rounded-square tile, fine land and a graticule
 writeFileSync(
   `${OUT}/icon.svg`,
-  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="104" fill="#05070d"/>${globe({ cx: 256, cy: 256, r: 196, detail: 'fine', graticule: true, id: 'i' })}\n</svg>\n`,
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="104" fill="#2c3930"/>${globe({ cx: 256, cy: 256, r: 196, detail: 'fine', graticule: true, id: 'i' })}\n</svg>\n`,
+);
+
+// the globe alone, no tile and fine land: for the share image, where it sits straight on the page colour
+writeFileSync(
+  `${OUT}/globe.svg`,
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">${globe({ cx: 256, cy: 256, r: 214, detail: 'fine', graticule: true, id: 'g' })}\n</svg>\n`,
 );

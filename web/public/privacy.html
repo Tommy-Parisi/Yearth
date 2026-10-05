@@ -5,16 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy - Yearth</title>
 <meta name="description" content="What Yearth stores in your browser, how ads and consent work, and what feedback reports contain.">
-<meta name="theme-color" content="#05070d">
+<meta name="theme-color" content="#2c3930">
 <link rel="icon" type="image/svg+xml" href="./favicon.svg">
 <style>
-  :root{color-scheme:dark}
-  body{margin:0;background:#05070d;color:#e8dcc0;font:16px/1.6 system-ui,sans-serif}
+  @font-face{font-family:'Cinzel';src:url('./fonts/cinzel-latin.woff2') format('woff2');font-weight:400 900;font-display:swap}
+  :root{color-scheme:dark;--bg:#2c3930;--panel:#3f4f44;--accent:#a27b5c;--accent-bright:#c49a78;--text:#dcd7c9}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,'Segoe UI',sans-serif}
   main{max-width:42rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
-  h1{font-size:1.6rem;letter-spacing:.04em;margin:.5rem 0 1rem}
-  h2{font-size:1.1rem;margin:2rem 0 .4rem;color:#fff}
-  a{color:#e8b86a}
-  p,li{opacity:.9}
+  .mark{font-family:'Cinzel','Palatino Linotype',Georgia,serif;font-weight:700;font-size:1.5rem;letter-spacing:.34em;padding-left:.34em;text-align:center;margin:.4rem 0 0;color:var(--text);text-decoration:none;display:block}
+  .mark b{color:var(--accent-bright);font-weight:inherit}
+  .rule{width:8rem;height:1px;margin:.6rem auto 1.6rem;background:linear-gradient(90deg,transparent,var(--accent),transparent)}
+  h1{font-family:'Cinzel','Palatino Linotype',Georgia,serif;font-size:1.5rem;letter-spacing:.06em;margin:.5rem 0 1rem}
+  h2{font-size:1.05rem;margin:2rem 0 .4rem;color:var(--accent-bright);letter-spacing:.02em}
+  a{color:var(--accent-bright)}
+  p,li{opacity:.92}
   .back{font-size:.9rem}
   .note{font-size:.85rem;opacity:.65}
   ul{padding-left:1.2rem}
@@ -22,6 +26,8 @@
 </head>
 <body>
 <main>
+<a class="mark" href="./" aria-label="Yearth, back to the game"><b>Y</b>EARTH</a>
+<div class="rule"></div>
 <p class="back"><a href="./">&larr; Back to the game</a></p>
 <h1>Privacy</h1>
 <p class="note">Last updated 5 October 2026 (launch).</p>

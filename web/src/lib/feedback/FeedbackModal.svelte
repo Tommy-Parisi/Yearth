@@ -58,19 +58,19 @@
   .overlay {
     position: fixed;
     inset: 0;
-    background: rgba(5, 7, 13, 0.75);
+    background: var(--veil);
     display: flex;
     align-items: center;
     justify-content: center;
     z-index: 200;
   }
   .modal {
-    background: #1a1410;
-    border: 1px solid #5b5143;
+    background: var(--panel);
+    border: 1px solid var(--border);
     border-radius: 8px;
     padding: 1.25rem;
     width: min(26rem, 92vw);
-    color: #e8dcc0;
+    color: var(--text);
     display: flex;
     flex-direction: column;
     gap: 0.6rem;
@@ -87,14 +87,14 @@
   }
   .notice {
     opacity: 1;
-    color: #e8b86a;
+    color: var(--accent-bright);
   }
   textarea {
     font: inherit;
     font-size: 0.9rem;
     background: transparent;
     color: inherit;
-    border: 1px solid #5b5143;
+    border: 1px solid var(--border);
     border-radius: 4px;
     padding: 0.5rem;
     resize: vertical;
@@ -108,14 +108,14 @@
     font: inherit;
     padding: 0.4rem 0.9rem;
     border-radius: 4px;
-    border: 1px solid #5b5143;
+    border: 1px solid var(--border);
     background: transparent;
     color: inherit;
     cursor: pointer;
   }
   .actions .primary {
-    background: #e8dcc0;
-    border-color: #e8dcc0;
-    color: #1a1410;
+    background: var(--text);
+    border-color: var(--text);
+    color: var(--bg);
   }
 </style>

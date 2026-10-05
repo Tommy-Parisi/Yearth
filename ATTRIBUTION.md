@@ -30,6 +30,11 @@ used are linked from the `sources:` lists in `data/undefined_borders.yaml` and f
 [TopoJSON](https://github.com/topojson/topojson), [mapshaper](https://github.com/mbloch/mapshaper)
 (simplification), and the Python geo stack (shapely, geopandas, pyproj) in `pipeline/`.
 
+## Typeface
+
+The wordmark and headings use **[Cinzel](https://github.com/NDISCOVER/Cinzel)** by the Cinzel Project Authors,
+under the SIL Open Font License 1.1 (self-hosted; the licence is at `web/public/fonts/OFL-Cinzel.txt`).
+
 ## QA only, never redistributed
 
 CShapes 2.0 (CC BY-NC) and historical-basemaps (GPL-3.0) are used for local comparison only and

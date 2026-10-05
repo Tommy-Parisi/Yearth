@@ -5,6 +5,7 @@
   import { adsAreOn, reopenConsent } from './lib/ads/consent';
   import { onMount } from 'svelte';
   import FeedbackModal from './lib/feedback/FeedbackModal.svelte';
+  import Logo from './lib/Logo.svelte';
   import type { ReportContext } from './lib/feedback/report';
   import { practicePool, randomPracticePuzzleNumber, todaysPuzzleNumber } from './lib/game/puzzle';
   import { gameStatusAfter } from './lib/game/logic';
@@ -82,7 +83,7 @@
 
 <main>
   <header>
-    <h1>Yearth</h1>
+    <Logo />
     <nav>
       <button class:active={mode === 'daily'} onclick={startDaily}>Daily #{dailyNumber}</button>
       <button class:active={mode === 'practice'} onclick={startPractice}>Practice</button>
@@ -137,9 +138,9 @@
   :global(html, body) {
     margin: 0;
     height: 100%;
-    background: #05070d;
-    color: #e8dcc0;
-    font-family: system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
   }
   :global(#app) {
     height: 100%;
@@ -149,39 +150,47 @@
     flex-direction: column;
     height: 100%;
   }
+  /* A centred masthead: the wordmark on top, the navigation as a row of pills beneath it. */
   header {
     display: flex;
+    flex-direction: column;
     align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    padding: 0.6rem 1rem;
-    border-bottom: 1px solid #2a241c;
-  }
-  h1 {
-    margin: 0;
-    font-size: 1.2rem;
-    letter-spacing: 0.08em;
+    gap: 0.7rem;
+    padding: 0.95rem 1rem 0.7rem;
+    background: linear-gradient(to bottom, var(--bg-deep), var(--bg));
+    border-bottom: 1px solid var(--line);
   }
   nav {
     display: flex;
-    gap: 0.4rem;
+    justify-content: center;
+    gap: 0.45rem;
     flex-wrap: wrap;
   }
   nav button {
     font: inherit;
-    font-size: 0.85rem;
-    padding: 0.3rem 0.7rem;
-    border-radius: 4px;
-    border: 1px solid #5b5143;
+    font-size: 0.74rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.38rem 0.95rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
     background: transparent;
-    color: inherit;
+    color: var(--text-dim);
     cursor: pointer;
+    transition: color 0.15s, border-color 0.15s, background 0.15s;
+  }
+  nav button:hover {
+    color: var(--text);
+    border-color: var(--accent);
   }
   nav button.active {
-    background: #e8dcc0;
-    color: #1a1410;
-    border-color: #e8dcc0;
+    background: var(--text);
+    color: var(--bg);
+    border-color: var(--text);
+  }
+  nav button:focus-visible {
+    outline: 2px solid var(--accent-bright);
+    outline-offset: 2px;
   }
   .game-host {
     flex: 1;
@@ -192,7 +201,7 @@
     justify-content: center;
     gap: 1.25rem;
     padding: 0.35rem 1rem;
-    border-top: 1px solid #2a241c;
+    border-top: 1px solid var(--line);
     font-size: 0.72rem;
   }
   footer a,
@@ -216,8 +225,8 @@
     align-items: center;
     gap: 0.75rem;
     padding: 0.5rem 1rem;
-    background: #17120d;
-    border-bottom: 1px solid #2a241c;
+    background: var(--bg-deep);
+    border-bottom: 1px solid var(--line);
     font-size: 0.8rem;
   }
   .help p {
@@ -229,9 +238,9 @@
     font: inherit;
     padding: 0.3rem 0.8rem;
     border-radius: 4px;
-    border: 1px solid #e8dcc0;
-    background: #e8dcc0;
-    color: #1a1410;
+    border: 1px solid var(--text);
+    background: var(--text);
+    color: var(--bg);
     cursor: pointer;
   }
 </style>

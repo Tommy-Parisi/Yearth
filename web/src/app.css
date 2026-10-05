@@ -10,7 +10,32 @@ body {
   padding: 0;
 }
 
-/* native scrollbars, number-input spinners and form controls follow the dark theme */
+/* Cinzel (SIL Open Font License, see public/fonts/OFL-Cinzel.txt): the wordmark's Roman capitals.
+   Self-hosted so the security policy can stay same-origin; a variable font, so 400-900 is one file. */
+@font-face {
+  font-family: 'Cinzel';
+  src: url('/fonts/cinzel-latin.woff2') format('woff2');
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* The palette: deep forest green, a lighter green for panels, copper for accents, warm cream for text.
+   Every colour in the app comes from here (the globe canvas reads them from src/lib/globe/theme.ts). */
 :root {
+  /* native scrollbars, number-input spinners and form controls follow the dark theme */
   color-scheme: dark;
+
+  --bg: #2c3930;
+  --bg-deep: #232e28;
+  --panel: #3f4f44;
+  --accent: #a27b5c;
+  --accent-bright: #c49a78; /* copper lightened enough to read as text on the green */
+  --text: #dcd7c9;
+  --text-dim: rgba(220, 215, 201, 0.72);
+  --border: #6f7d72;
+  --line: #3f4f44;
+  --veil: rgba(20, 28, 23, 0.78);
+
+  --font-display: 'Cinzel', 'Trajan Pro', 'Palatino Linotype', Georgia, serif;
 }

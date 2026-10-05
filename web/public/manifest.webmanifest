@@ -4,8 +4,8 @@
   "description": "A daily game: name the year from a globe drawn as it was printed on a secret date.",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#05070d",
-  "theme_color": "#05070d",
+  "background_color": "#2c3930",
+  "theme_color": "#2c3930",
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },

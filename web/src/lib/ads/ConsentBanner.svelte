@@ -40,9 +40,9 @@
     justify-content: space-between;
     gap: 1rem;
     padding: 0.75rem 1.25rem;
-    background: #1a1410;
-    border-top: 1px solid #5b5143;
-    color: #e8dcc0;
+    background: var(--panel);
+    border-top: 1px solid var(--border);
+    color: var(--text);
   }
   p {
     margin: 0;
@@ -58,14 +58,14 @@
     font: inherit;
     padding: 0.4rem 1rem;
     border-radius: 4px;
-    border: 1px solid #5b5143;
+    border: 1px solid var(--border);
     background: transparent;
-    color: #e8dcc0;
+    color: var(--text);
     cursor: pointer;
   }
   button.primary {
-    background: #e8dcc0;
-    color: #1a1410;
-    border-color: #e8dcc0;
+    background: var(--text);
+    color: var(--bg);
+    border-color: var(--text);
   }
 </style>

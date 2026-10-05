@@ -40,19 +40,19 @@
   .overlay {
     position: fixed;
     inset: 0;
-    background: rgba(5, 7, 13, 0.75);
+    background: var(--veil);
     display: flex;
     align-items: center;
     justify-content: center;
     z-index: 200;
   }
   .modal {
-    background: #1a1410;
-    border: 1px solid #5b5143;
+    background: var(--panel);
+    border: 1px solid var(--border);
     border-radius: 8px;
     padding: 1.5rem;
     width: min(22rem, 90vw);
-    color: #e8dcc0;
+    color: var(--text);
   }
   h2 {
     margin: 0 0 1rem;
@@ -99,12 +99,12 @@
     flex: 1;
   }
   .bar {
-    background: #8a7f68;
+    background: var(--text-dim);
     min-width: 1.5rem;
     text-align: right;
     padding: 0.1rem 0.4rem;
     border-radius: 2px;
-    color: #1a1410;
+    color: var(--bg);
     font-weight: 600;
   }
   .bar-count {
@@ -116,9 +116,9 @@
     font: inherit;
     padding: 0.5rem;
     border-radius: 4px;
-    border: 1px solid #5b5143;
+    border: 1px solid var(--border);
     background: transparent;
-    color: #e8dcc0;
+    color: var(--text);
     cursor: pointer;
   }
 </style>

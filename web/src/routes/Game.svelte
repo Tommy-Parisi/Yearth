@@ -323,9 +323,9 @@
     font: inherit;
     padding: 0.6rem 1.2rem;
     border-radius: 6px;
-    border: 1px solid #5b5143;
+    border: 1px solid var(--border);
     background: transparent;
-    color: #e8dcc0;
+    color: var(--text);
     cursor: pointer;
   }
   .mode-buttons button span {
@@ -345,7 +345,7 @@
   }
   .slot {
     height: 3.4rem;
-    border: 1px dashed #3a3328;
+    border: 1px dashed var(--line);
     border-radius: 6px;
     display: flex;
     flex-direction: column;
@@ -354,8 +354,8 @@
     gap: 0.1rem;
   }
   .slot.filled {
-    border: 1px solid #5b5143;
-    background: rgba(232, 220, 192, 0.05);
+    border: 1px solid var(--border);
+    background: rgba(220, 215, 201, 0.06);
   }
   .slot-n {
     opacity: 0.3;
@@ -407,7 +407,7 @@
     width: 7ch; /* four digits plus the browser's spinner arrows, which otherwise clip the last digit */
     font: inherit;
     background: transparent;
-    border: 1px solid #5b5143;
+    border: 1px solid var(--border);
     color: inherit;
     border-radius: 4px;
     padding: 0.2rem 0.4rem;
@@ -421,9 +421,9 @@
     font: inherit;
     padding: 0.5rem 1rem;
     border-radius: 4px;
-    border: 1px solid #e8dcc0;
-    background: #e8dcc0;
-    color: #1a1410;
+    border: 1px solid var(--text);
+    background: var(--text);
+    color: var(--bg);
     cursor: pointer;
     white-space: nowrap;
   }
@@ -440,7 +440,7 @@
   }
   .share.secondary {
     background: transparent;
-    color: #e8dcc0;
+    color: var(--text);
   }
   .result {
     font-size: 1.1rem;

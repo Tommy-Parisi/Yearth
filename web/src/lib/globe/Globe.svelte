@@ -15,6 +15,7 @@
   import { select, pointer } from 'd3-selection';
   import { feature, mesh, neighbors } from 'topojson-client';
   import { countryColor } from './powers';
+  import { GLOBE_THEME } from './theme';
   import type { Topology, GeometryCollection } from 'topojson-specification';
 
   let {
@@ -126,12 +127,12 @@
 
       context.beginPath();
       path({ type: 'Sphere' });
-      context.fillStyle = '#0b1930';
+      context.fillStyle = GLOBE_THEME.ocean;
       context.fill();
 
       context.beginPath();
       path(graticule);
-      context.strokeStyle = 'rgba(255,255,255,0.08)';
+      context.strokeStyle = GLOBE_THEME.graticule;
       context.lineWidth = 0.5;
       context.stroke();
 
@@ -148,7 +149,7 @@
       if (hovered) {
         context.beginPath();
         path(hovered.geometry);
-        context.fillStyle = 'rgba(255, 255, 255, 0.35)';
+        context.fillStyle = GLOBE_THEME.hover;
         context.fill();
       }
 
@@ -161,7 +162,7 @@
         scratchContext.globalCompositeOperation = 'source-over';
         scratchContext.beginPath();
         scratchPath(borders);
-        scratchContext.strokeStyle = '#5b5143';
+        scratchContext.strokeStyle = GLOBE_THEME.border;
         scratchContext.lineWidth = 0.6;
         scratchContext.stroke();
         scratchContext.globalCompositeOperation = 'destination-out';
@@ -176,7 +177,7 @@
       } else if (borders) {
         context.beginPath();
         path(borders);
-        context.strokeStyle = '#5b5143';
+        context.strokeStyle = GLOBE_THEME.border;
         context.lineWidth = 0.6;
         context.stroke();
       }
@@ -184,7 +185,7 @@
       if (dashed) {
         context.beginPath();
         path(dashed);
-        context.strokeStyle = '#5b5143';
+        context.strokeStyle = GLOBE_THEME.border;
         context.lineWidth = 0.9;
         context.setLineDash([4, 3]);
         context.stroke();
@@ -193,7 +194,7 @@
 
       context.beginPath();
       path({ type: 'Sphere' });
-      context.strokeStyle = 'rgba(255,255,255,0.25)';
+      context.strokeStyle = GLOBE_THEME.rim;
       context.lineWidth = 1;
       context.stroke();
     }
@@ -517,16 +518,16 @@
     display: block;
   }
   .globe-container:focus-visible {
-    outline: 2px solid #e8dcc0;
+    outline: 2px solid var(--text);
     outline-offset: -2px;
   }
   .tooltip {
     position: fixed;
     z-index: 10;
     pointer-events: none;
-    background: #e8dcc0;
-    color: #3c3528;
-    border: 1px solid #5b5143;
+    background: var(--text);
+    color: var(--bg);
+    border: 1px solid var(--border);
     border-radius: 3px;
     padding: 4px 10px;
     font: 14px Georgia, 'Times New Roman', Times, serif;

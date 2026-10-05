@@ -58,9 +58,9 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    border: 1px dashed #5b5143;
+    border: 1px dashed var(--border);
     border-radius: 4px;
-    color: #8a7f68;
+    color: var(--text-dim);
     font-size: 0.75rem;
   }
   .ad-slot.side {
