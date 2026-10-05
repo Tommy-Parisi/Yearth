@@ -182,8 +182,8 @@
       <div class="mode-choice">
         <p>How do you want to play?</p>
         <div class="mode-buttons">
-          <button onclick={() => chooseMode(false)}>Standard<span>borders + names</span></button>
-          <button onclick={() => chooseMode(true)}>Blank ★<span>borders only</span></button>
+          <button onclick={() => chooseMode(false)}>Standard ★<span>borders + names</span></button>
+          <button onclick={() => chooseMode(true)}>Blank<span>borders only</span></button>
         </div>
       </div>
     {:else}
