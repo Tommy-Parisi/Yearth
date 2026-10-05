@@ -38,6 +38,8 @@
   let hoveredName: string | null = $state(null);
   let tooltipX = $state(0);
   let tooltipY = $state(0);
+  // a tap (not a hover) put the label there: it sits above the finger instead of under the cursor
+  let tooltipFromTouch = $state(false);
 
   const MIN_SCALE_FACTOR = 0.4;
   const MAX_SCALE_FACTOR = 12;
@@ -302,7 +304,19 @@
       inertiaRaf = requestAnimationFrame(step);
     }
 
+    // Two fingers pinch to zoom. d3-drag claims the first finger and stops the touch from ever reaching d3-zoom,
+    // so pinch is tracked here with pointer events and applied through d3-zoom's transform, which keeps the wheel,
+    // keyboard and spin zoom in step with it.
+    const touches = new Map<number, [number, number]>();
+    let pinchStart: { dist: number; k: number } | null = null;
+    const touchDistance = () => {
+      const [a, b] = [...touches.values()];
+      return Math.hypot(a[0] - b[0], a[1] - b[1]) || 1;
+    };
+
     const dragBehavior = drag<HTMLCanvasElement, unknown>()
+      // a second finger is a pinch, not another drag
+      .filter((event) => !event.ctrlKey && !event.button && !(event.touches && event.touches.length > 1))
       .on('start', () => {
         cancelSpin();
         cancelInertia();
@@ -311,6 +325,10 @@
         isDragging = true;
       })
       .on('drag', (event) => {
+        if (pinchStart) {
+          spinVelocity = [0, 0]; // no flick when the fingers lift after a pinch
+          return;
+        }
         const sensitivity = 75 / (baseScale * currentZoom);
         const dLon = event.dx * sensitivity;
         const dLat = -event.dy * sensitivity;
@@ -331,7 +349,8 @@
 
     const zoomBehavior = zoom<HTMLCanvasElement, unknown>()
       .scaleExtent([MIN_SCALE_FACTOR, MAX_SCALE_FACTOR])
-      .filter((event) => event.type !== 'mousedown' || event.button === 1 || event.ctrlKey)
+      // touch is handled by the pinch code above; this keeps the wheel, middle-click and ctrl-drag
+      .filter((event) => !event.type.startsWith('touch') && (event.type !== 'mousedown' || event.button === 1 || event.ctrlKey))
       .on('zoom', (event) => {
         currentZoom = event.transform.k;
         projection.scale(baseScale * currentZoom);
@@ -340,6 +359,30 @@
       });
 
     const selection = select(canvas).call(dragBehavior).call(zoomBehavior);
+
+    selection
+      .on('pointerdown.pinch', (event: PointerEvent) => {
+        if (event.pointerType === 'mouse') return;
+        touches.set(event.pointerId, [event.clientX, event.clientY]);
+        if (touches.size === 2) {
+          cancelSpin();
+          cancelInertia();
+          pinchStart = { dist: touchDistance(), k: currentZoom };
+        }
+      })
+      .on('pointermove.pinch', (event: PointerEvent) => {
+        if (!touches.has(event.pointerId)) return;
+        touches.set(event.pointerId, [event.clientX, event.clientY]);
+        if (pinchStart && touches.size === 2) {
+          const k = Math.max(MIN_SCALE_FACTOR, Math.min(MAX_SCALE_FACTOR, (pinchStart.k * touchDistance()) / pinchStart.dist));
+          selection.call(zoomBehavior.transform, zoomIdentity.scale(k));
+        }
+      });
+    const endTouch = (event: PointerEvent) => {
+      touches.delete(event.pointerId);
+      if (touches.size < 2) pinchStart = null;
+    };
+    selection.on('pointerup.pinch', endTouch).on('pointercancel.pinch', endTouch);
 
     // Hit-testing is decoupled from the raw mousemove rate: a mousemove just
     // records the latest pointer position, and the actual point-in-polygon
@@ -406,16 +449,44 @@
     }
 
     selection.on('pointermove.hover', (event: PointerEvent) => {
+      if (event.pointerType !== 'mouse') return; // a finger has no hover; taps are handled below
+      tooltipFromTouch = false;
       lastPointer = pointer(event, canvas);
       tooltipX = event.clientX;
       tooltipY = event.clientY;
       scheduleHoverCheck();
     });
 
-    selection.on('pointerleave.hover', () => {
+    selection.on('pointerleave.hover', (event: PointerEvent) => {
+      if (event.pointerType !== 'mouse') return; // the name stays up after the finger lifts, until the next tap or drag
       lastPointer = null;
       scheduleHoverCheck();
     });
+
+    // Touch has no hover, so tapping a country shows its name (and highlights it) until the next tap or drag.
+    let tapStart: { x: number; y: number; id: number } | null = null;
+    selection
+      .on('pointerdown.tap', (event: PointerEvent) => {
+        if (event.pointerType === 'mouse') return;
+        tapStart = touches.size === 1 ? { x: event.clientX, y: event.clientY, id: event.pointerId } : null;
+        if (hovered) {
+          hovered = null;
+          hoveredName = null;
+          scheduleDraw();
+        }
+      })
+      .on('pointerup.tap', (event: PointerEvent) => {
+        const start = tapStart;
+        tapStart = null;
+        if (!start || start.id !== event.pointerId || event.pointerType === 'mouse') return;
+        if (Math.hypot(event.clientX - start.x, event.clientY - start.y) > 8) return; // it was a drag
+        lastPointer = pointer(event, canvas);
+        tooltipFromTouch = true;
+        tooltipX = event.clientX;
+        tooltipY = event.clientY;
+        // d3-drag ends its gesture on touchend, just after this: look once that has cleared `isDragging`
+        setTimeout(() => updateHover(lastPointer), 0);
+      });
 
     const resizeObserver = new ResizeObserver(resize);
     resizeObserver.observe(container);
@@ -505,7 +576,11 @@
 </div>
 
 {#if hoveredName}
-  <div class="tooltip" style="left: {tooltipX + 14}px; top: {tooltipY + 14}px;">
+  <div
+    class="tooltip"
+    class:touch={tooltipFromTouch}
+    style="left: {tooltipFromTouch ? tooltipX : tooltipX + 14}px; top: {tooltipFromTouch ? tooltipY : tooltipY + 14}px;"
+  >
     {hoveredName}
   </div>
 {/if}
@@ -526,6 +601,10 @@
   .globe-container:focus-visible {
     outline: 2px solid var(--text);
     outline-offset: -2px;
+  }
+  /* under a finger the label would be hidden, so it sits centred above the touch point */
+  .tooltip.touch {
+    transform: translate(-50%, calc(-100% - 28px));
   }
   .tooltip {
     position: fixed;
