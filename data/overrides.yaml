@@ -1,0 +1,203 @@
+# Hand fixes to the atlas (spec: "hide/merge entities, label positions").
+# Applied by pipeline/snapshot.py's iter_atlas_features, so the snapshot,
+# breakpoints and windows all see the same corrected data.
+#
+# Sections:
+#   extend_validity           change an entity's dates to cover a hole/overlap in OHM
+#   hide                      drop an entity entirely
+#   fill_holes                fill an entity's interior holes smaller than `max_hole_area` sq deg
+#   fill_from_natural_earth   synthetic entity where OHM has no usable polygon. Geometry
+#                             comes from either `ne_names` (today's Natural Earth outline)
+#                             or `from_entity` (an OHM entity's polygon), minus any
+#                             `subtract_entities`; parts smaller than `min_part_area`
+#                             sq deg are dropped as edge noise.
+
+extend_validity:
+  # Greenland: OHM has no Greenland between 1944-06-17 (Denmark's relation stops
+  # including it) and 1953-06-05 (Greenland's own relation starts), nor between
+  # 1974-03-13 and 1979-05-01 (Home Rule). It was Danish throughout: a colony until
+  # 1953, then an integral county until Home Rule.
+  - entity_id: "ohm:2870649"
+    valid_from: "1944-06-17"
+    valid_to: "1979-05-01"
+
+  # Occupied Germany. Zones took their final form in July 1945: US forces "withdrew
+  # in the first days of July 1945" from the Soviet zone
+  # (https://en.wikipedia.org/wiki/Allied-occupied_Germany). OHM's American zone
+  # starts 1945-08-01, so pull it back to 07-01; OHM's British zone runs to
+  # 1949-10-07 but West Germany (which absorbed it) begins 1949-05-23, so end it there.
+  - entity_id: "ohm:2855433"          # American occupation zone, 1945-08-01 -> 09-17
+    valid_from: "1945-07-01"
+  - entity_id: "ohm:2856524"          # British occupation zone, 1945-11-13 -> 1949-10-07
+    valid_to: "1949-05-23"
+
+  # --- Holes where one entity ends and its successor starts later (found by
+  # pipeline/gaps.py). Each leaves a whole country blank for months or a year.
+
+  # French West Africa dissolved 1958-10-05 into autonomous republics. OHM starts
+  # Upper Volta only on 1958-12-11, leaving ~22 sq deg blank for two months.
+  - entity_id: "ohm:2855495"          # Upper Volta Protectorate
+    valid_from: "1958-10-05"
+
+  # French Sudan ends 1959-04-04 when it joins Senegal in the Mali Federation, but
+  # OHM's Mali Federation only starts at independence, 1960-06-20: 14 months with
+  # Mali blank (107 sq deg). The federation existed (within the French Community)
+  # from 1959-04-04.
+  - entity_id: "ohm:2918540"          # Mali Federation
+    valid_from: "1959-04-04"
+
+  # OHM ends the Colony of Niger with a bare "1960" (read as 1960-01-01), but
+  # independent Niger begins 1960-08-03: seven months blank (86 sq deg).
+  - entity_id: "ohm:2917843"          # Colony of Niger
+    valid_to: "1960-08-03"
+
+  # Mozambique. OHM's Colony ends 1950 and its Province starts 1951 (a blank year),
+  # and the Province ends 1971 while the State starts 1972 (another blank year).
+  # Mozambique became an overseas province in 1951 and a "State" in 1972.
+  - entity_id: "ohm:2698263"          # Colony of Mozambique
+    valid_to: "1951"
+  - entity_id: "ohm:2698265"          # Province of Mozambique
+    valid_to: "1972"
+
+  # Afghanistan. The Taliban's Islamic Emirate ends 2001 and the Transitional State
+  # starts 2002 in OHM: a blank year. The Taliban government fell in Nov-Dec 2001;
+  # the Bonn-agreed Interim Administration took office 2001-12-22.
+  - entity_id: "ohm:2822859"          # Islamic Emirate of Afghanistan (1996-2001)
+    valid_to: "2001-12-22"
+  - entity_id: "ohm:2822858"          # Transitional Islamic State of Afghanistan
+    valid_from: "2001-12-22"
+
+  # --- More year-precision / successor gaps, from the exhaustive scan
+  # (python pipeline/gaps.py --events 1946 2020). OHM ends each of these with a bare
+  # year (read as Jan 1) while its successor starts months later.
+  - entity_id: "ohm:2690861"          # Portuguese Angola, ends "1951"; Portugal's polygon covers it from 1951-06-11
+    valid_to: "1951-06-11"            # (161 days of Angola missing, 103 sq deg)
+  - entity_id: "ohm:2803504"          # Portuguese Guinea, same gap and same fix
+    valid_to: "1951-06-11"
+  - entity_id: "ohm:2920399"          # Greece, ends "1947"; the Greece that follows starts 1947-02-10 (Treaty of Paris)
+    valid_to: "1947-02-10"
+
+  # --- One-day swap gaps: a version of an entity ends the day BEFORE its same-name successor starts,
+  # leaving the whole country blank for a day and creating a false "disappears / appears" breakpoint pair.
+  # Found by comparing same-name end/start dates; each predecessor is extended to its successor's start.
+  - entity_id: "ohm:2874803"          # United States, ends 1946-07-03; successor starts 1946-07-04
+    valid_to: "1946-07-04"
+  - entity_id: "ohm:2690512"          # Saar Protectorate, ends 1947-06-07; successor starts 1947-06-08
+    valid_to: "1947-06-08"
+  - entity_id: "ohm:2692207"          # Poland, ends 1951-06-10; successor starts 1951-06-11
+    valid_to: "1951-06-11"
+  - entity_id: "ohm:2695015"          # East Germany, ends 1951-06-10; successor starts 1951-06-11
+    valid_to: "1951-06-11"
+  - entity_id: "ohm:2746077"          # North Vietnam, ends 1954-07-20; successor starts 1954-07-21
+    valid_to: "1954-07-21"
+  - entity_id: "ohm:2798813"          # West Germany, ends 1967-10-03; successor starts 1967-10-04
+    valid_to: "1967-10-04"
+  - entity_id: "ohm:2798802"          # Switzerland, ends 1967-10-03; successor starts 1967-10-04
+    valid_to: "1967-10-04"
+  - entity_id: "ohm:2828409"          # Egypt, ends 1982-04-25; successor starts 1982-04-26
+    valid_to: "1982-04-26"
+  - entity_id: "ohm:2870562"          # Sweden, ends 1985-07-31; successor starts 1985-08-01
+    valid_to: "1985-08-01"
+  - entity_id: "ohm:2959439"          # Soviet Union, ends 1991-08-20; successor starts 1991-08-21
+    valid_to: "1991-08-21"
+  - entity_id: "ohm:2926753"          # Sudan, ends 2011-07-08; successor starts 2011-07-09
+    valid_to: "2011-07-09"
+
+  # --- One-day gaps where the successor has a DIFFERENT name (independence, republic proclaimed, rename).
+  # Found by pipeline/gaps.py; the predecessor is extended to the day its successor starts.
+  - entity_id: "ohm:2961653"          # British Raj, ends 1947-08-14
+    valid_to: "1947-08-15"
+  - entity_id: "ohm:2803204"          # Kingdom of Egypt, ends 1953-06-18
+    valid_to: "1953-06-19"
+  - entity_id: "ohm:2745675"          # State of Vietnam, ends 1955-10-25
+    valid_to: "1955-10-26"
+  - entity_id: "ohm:2744317"          # Jordan, ends 1965-08-09
+    valid_to: "1965-08-10"
+  - entity_id: "ohm:2946239"          # South Vietnam, ends 1975-04-29
+    valid_to: "1975-04-30"
+  - entity_id: "ohm:2942671"          # Mongolian People's Republic, ends 1992-02-12
+    valid_to: "1992-02-13"
+  - entity_id: "ohm:2877331"          # Czech and Slovak Federative Republic, ends 1992-12-31
+    valid_to: "1993-01-01"
+
+# OHM's Dominion of India (1947-08-15 .. 1949-06-01) leaves holes where princely
+# states had not yet acceded: Bhopal (1.8 sq deg, joined 1949-06-01) in the middle of
+# the country and a 0.9 sq deg hole in the east. No other entity covers them and
+# printed globes show India whole. Hyderabad (18 sq deg) is a hole too, but it has its
+# own OHM entity, so the 2 sq deg limit leaves it alone.
+fill_holes:
+  - entity_ids: ["ohm:2801014", "ohm:2922317", "ohm:2922171"]
+    max_hole_area: 2.0
+
+hide:
+  # A 10 km2 strip of shared border river between Germany and Luxembourg. Invisible at
+  # globe scale, and it overlaps both countries, which makes mapshaper's overlap cleanup
+  # emit an inverted ring that fills the entire sphere (the ocean turned solid).
+  - "ohm:2747937"   # Germany-Luxembourg condominium
+
+fill_from_natural_earth:
+  # Germany under four-power occupation. OHM only has the American and British
+  # zones; the Soviet and French zones are built here (all four render, as on a
+  # period globe). Before the zones settle (1945-05-08 .. 07-01) it is one Germany.
+  - entity_id: "yearth:germany-undivided"
+    name: "Germany"
+    ne_names: ["Germany"]
+    subtract_entities: ["ohm:2856522"]   # British zone (OHM has it from 05-08)
+    valid_from: "1945-05-08"             # German Reich ends
+    valid_to: "1945-07-01"
+    min_part_area: 0.3
+
+  # Soviet zone = the territory that became East Germany (Thuringia, Saxony,
+  # Saxony-Anhalt, Brandenburg, Mecklenburg). Geometry: OHM's East Germany polygon.
+  - entity_id: "yearth:soviet-zone"
+    name: "Soviet occupation zone in Germany"
+    from_entity: "ohm:2695015"
+    valid_from: "1945-07-01"
+    valid_to: "1949-10-07"               # East Germany proclaimed
+
+  # French zone before the Saar is split off (Saar separated 1946-02-16; OHM's Saar
+  # entity starts 1946-08-01, so the Saar is carved out only from then).
+  - entity_id: "yearth:french-zone-with-saar"
+    name: "French occupation zone in Germany"
+    ne_names: ["Germany"]
+    subtract_entities: ["ohm:2852492", "ohm:2856524", "ohm:2695015"]  # US, British, Soviet
+    valid_from: "1945-07-01"
+    valid_to: "1946-08-01"
+    min_part_area: 0.3
+  - entity_id: "yearth:french-zone"
+    name: "French occupation zone in Germany"
+    ne_names: ["Germany"]
+    subtract_entities: ["ohm:2852492", "ohm:2856524", "ohm:2695015", "ohm:2690511"]  # + Saar protectorate
+    valid_from: "1946-08-01"
+    valid_to: "1949-05-23"               # West Germany
+    min_part_area: 0.3
+
+  # Italian-administered Trust Territory of Somaliland, 1950-04-01 .. 1960-07-01.
+  # OHM ends the British Military Administration (which held all of Somalia) on
+  # 1950-04-01 with the note "Occupation zone divided into a British and Italian
+  # trust territory", draws only the British half, and never draws the Italian one,
+  # leaving ~38 sq deg of Somalia empty for a decade. The Italian territory is the
+  # 1960 Somali Republic's outline minus British Somaliland.
+  # https://en.wikipedia.org/wiki/Trust_Territory_of_Somaliland
+  - entity_id: "yearth:trust-territory-of-somaliland"
+    name: "Trust Territory of Somaliland (Italian administration)"
+    from_entity: "ohm:2859423"           # Somali Republic (1960-07-01 ..)
+    subtract_entities: ["ohm:2831552"]   # British Somaliland
+    valid_from: "1950-04-01"
+    valid_to: "1960-07-01"
+
+  # Senegal, 1958-10-05 .. 1959-04-04: an autonomous republic in the French Community from
+  # 1958-11-25, but OHM has no Senegal until independence (1960). From 1959-04-04 the Mali
+  # Federation entity (extended above) covers it. Outline: the 1960 Senegal polygon.
+  - entity_id: "yearth:senegal-autonomous"
+    name: "Senegal"
+    from_entity: "ohm:2803501"
+    valid_from: "1958-10-05"
+    valid_to: "1959-04-04"
+
+  # The Falkland Islands: OHM's United Kingdom polygon stops covering them on 1973-11-19 and
+  # nothing replaces it.
+  - entity_id: "yearth:falkland-islands"
+    name: "Falkland Islands"
+    ne_names: ["Falkland Is."]
+    valid_from: "1973-11-19"

@@ -1,0 +1,69 @@
+# Borders that were undefined, provisional or disputed, which printed globes
+# draw as dashed lines. Separate from conventions.yaml on purpose: that file
+# records how globe publishers chose to depict things and requires >=3 cited
+# printed examples per interval. This one records the historical status of the
+# border itself, from the sources named in each entry (every one is linked from
+# an OHM entity's tags or its Wikipedia article); it does not claim how any
+# particular publisher drew it. Applied by pipeline/undefined.py.
+#
+# kind: dashed_line      draw the shared boundary of two groups of entities dashed.
+#                        `between` is two lists of fnmatch patterns on entity names.
+# kind: undefined_region land that no OHM entity covers because the border was never
+#                        drawn. It is split among the bordering entities (nearest
+#                        owner), and the new lines are dashed. This invents
+#                        approximate positions -- the real line was never fixed.
+#
+# Dates are half-open [from, to), like everything else.
+
+- id: ethiopia-somalia-provisional-line
+  kind: dashed_line
+  between:
+    - ["Ethiopia*", "Ethiopian*"]
+    - ["British Military Administration of Somaliland", "British Somaliland", "State of Somaliland",
+       "Trust Territory of Somaliland*"]
+  from: 1946-01-01
+  to: 1960-07-01
+  label: "Ethiopia-Somalia (provisional administrative line)"
+  status: >
+    Never formally delimited or demarcated. Britain's 1948 withdrawal from the Ogaden left a
+    "Provisional Administrative Line"; the 1954 Anglo-Ethiopian agreement returning the Haud
+    "not delimited beyond the provisional line"; Ethiopia contested the Italian trust territory
+    and claimed Banaadir. Window ends at Somali independence (1960-07-01), the end of the
+    period the source describes; the border stayed undemarcated afterward.
+  sources:
+    - https://en.wikipedia.org/wiki/Ethiopia%E2%80%93Somalia_border
+    - https://en.wikipedia.org/wiki/Trust_Territory_of_Somaliland
+    - https://www.openhistoricalmap.org/relation/2859424   # OHM: BMA divided into British and Italian trust territories
+
+- id: yemen-aden-violet-line
+  kind: dashed_line
+  between:
+    - ["Kingdom of Yemen"]
+    - ["Aden Protectorate", "Sultanate of Lahej", "Federation of Arab Emirates of the South"]
+  from: 1946-01-01
+  to: 1962-09-26
+  label: "Yemen-Aden Protectorate (Violet Line, disputed)"
+  status: >
+    The 1914 Anglo-Ottoman "Violet Line" was contested by the Kingdom of Yemen, which did not
+    recognise British suzerainty in South Arabia and fought border skirmishes along it in the
+    late 1940s and 1950s. Window ends when the Kingdom of Yemen does (1962-09-26); the dispute
+    outlived it.
+  sources:
+    - https://en.wikipedia.org/wiki/Aden_Protectorate
+    - https://www.openhistoricalmap.org/relation/2960814   # OHM: Kingdom of Yemen (cites its Commons map)
+
+- id: arabia-undefined-interior
+  kind: undefined_region
+  regions:
+    - [50, 16, 59, 24]        # Rub' al Khali (Empty Quarter): Saudi Arabia / Yemen-Aden / Oman / Trucial States
+    - [44, 12.5, 48.5, 16]    # Yemen / Aden Protectorate frontier
+  from: 1946-01-01
+  to: 1970-08-09   # the gap in OHM only closes here (Oman's polygon is redrawn); the Saudi polygon alone doesn't cover it
+  label: "Arabian Peninsula interior (undefined borders)"
+  status: >
+    The Saudi-Yemen (Taif, 1934) border defined only the western section; the eastern desert
+    stayed undefined until the 2000 Treaty of Jeddah. Saudi Arabia, Oman and Abu Dhabi
+    disputed the Buraimi area from 1949 (arbitration collapsed 1955; Saudi-Abu Dhabi settlement 1974).
+  sources:
+    - https://en.wikipedia.org/wiki/Saudi_Arabia%E2%80%93Yemen_border
+    - https://en.wikipedia.org/wiki/Buraimi_dispute

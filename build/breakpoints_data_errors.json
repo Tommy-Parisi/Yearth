@@ -810,24 +810,6 @@
     "ratio": 13.832214254579638
   },
   {
-    "date": "1431",
-    "start": {
-      "date": "1431",
-      "type": "start",
-      "entity_id": "ohm:2751479",
-      "name": "Republic of Venice",
-      "area_km2": 7944.444886769119
-    },
-    "end": {
-      "date": "1431",
-      "type": "end",
-      "entity_id": "ohm:2751411",
-      "name": "Republic of Venice",
-      "area_km2": 35631.69605703096
-    },
-    "ratio": 4.485108344872893
-  },
-  {
     "date": "1438",
     "start": {
       "date": "1438",
@@ -844,24 +826,6 @@
       "area_km2": 14926.975044470084
     },
     "ratio": 3.6334419327390632
-  },
-  {
-    "date": "1441",
-    "start": {
-      "date": "1441",
-      "type": "start",
-      "entity_id": "ohm:2800701",
-      "name": "Republic of Venice",
-      "area_km2": 18703.85650623694
-    },
-    "end": {
-      "date": "1441",
-      "type": "end",
-      "entity_id": "ohm:2751479",
-      "name": "Republic of Venice",
-      "area_km2": 7944.444886769119
-    },
-    "ratio": 2.354331457114999
   },
   {
     "date": "1442",
@@ -898,24 +862,6 @@
       "area_km2": 4.156603314001202
     },
     "ratio": 77.05864247490332
-  },
-  {
-    "date": "1449",
-    "start": {
-      "date": "1449",
-      "type": "start",
-      "entity_id": "ohm:2800700",
-      "name": "Republic of Venice",
-      "area_km2": 9985.558984977863
-    },
-    "end": {
-      "date": "1449",
-      "type": "end",
-      "entity_id": "ohm:2800701",
-      "name": "Republic of Venice",
-      "area_km2": 18703.85650623694
-    },
-    "ratio": 1.87309058354918
   },
   {
     "date": "1460",
@@ -1008,40 +954,22 @@
     "ratio": 2.2916666654197986
   },
   {
-    "date": "1489",
-    "start": {
-      "date": "1489",
-      "type": "start",
-      "entity_id": "ohm:2835826",
-      "name": "Republic of Venice",
-      "area_km2": 28504.037419417946
-    },
-    "end": {
-      "date": "1489",
-      "type": "end",
-      "entity_id": "ohm:2923330",
-      "name": "Republic of Venice",
-      "area_km2": 16024.769939749112
-    },
-    "ratio": 1.778748620204167
-  },
-  {
     "date": "1510",
     "start": {
       "date": "1510",
       "type": "start",
       "entity_id": "ohm:2835817",
       "name": "Republic of Venice",
-      "area_km2": 5874.1393773089285
+      "area_km2": 60787.21525528329
     },
     "end": {
       "date": "1510",
       "type": "end",
       "entity_id": "ohm:2923329",
       "name": "Republic of Venice",
-      "area_km2": 29501.379195804795
+      "area_km2": 40145.6722264189
     },
-    "ratio": 5.022247056269206
+    "ratio": 1.5141660827709515
   },
   {
     "date": "1516-08-24",
@@ -1260,24 +1188,6 @@
     "ratio": 43.2926731664716
   },
   {
-    "date": "1572",
-    "start": {
-      "date": "1572",
-      "type": "start",
-      "entity_id": "ohm:2835825",
-      "name": "Republic of Venice",
-      "area_km2": 40776.55521717298
-    },
-    "end": {
-      "date": "1572",
-      "type": "end",
-      "entity_id": "ohm:2923227",
-      "name": "Republic of Venice",
-      "area_km2": 4174.603522542443
-    },
-    "ratio": 9.767767165668223
-  },
-  {
     "date": "1585",
     "start": {
       "date": "1585",
@@ -1384,6 +1294,24 @@
       "area_km2": 186620.22844692503
     },
     "ratio": 1.8658155861531152
+  },
+  {
+    "date": "1620",
+    "start": {
+      "date": "1620",
+      "type": "start",
+      "entity_id": "ohm:2847633",
+      "name": "Sultanate of Bijapur",
+      "area_km2": 156249.97121086754
+    },
+    "end": {
+      "date": "1620",
+      "type": "end",
+      "entity_id": "ohm:2847634",
+      "name": "Sultanate of Bijapur",
+      "area_km2": 92637.95309175705
+    },
+    "ratio": 1.6866733989265001
   },
   {
     "date": "1629",
@@ -1710,24 +1638,6 @@
     "ratio": 1.7912586200057081
   },
   {
-    "date": "1668",
-    "start": {
-      "date": "1668",
-      "type": "start",
-      "entity_id": "ohm:2835824",
-      "name": "Republic of Venice",
-      "area_km2": 2077.472925214807
-    },
-    "end": {
-      "date": "1668",
-      "type": "end",
-      "entity_id": "ohm:2835825",
-      "name": "Republic of Venice",
-      "area_km2": 40776.55521717298
-    },
-    "ratio": 19.627959874835312
-  },
-  {
     "date": "1672",
     "start": {
       "date": "1672",
@@ -1852,24 +1762,6 @@
       "area_km2": 9.658331103767882
     },
     "ratio": 27.973153964335182
-  },
-  {
-    "date": "1699-01-26",
-    "start": {
-      "date": "1699-01-26",
-      "type": "start",
-      "entity_id": "ohm:2923446",
-      "name": "Republic of Venice",
-      "area_km2": 56467.91920382636
-    },
-    "end": {
-      "date": "1699-01-26",
-      "type": "end",
-      "entity_id": "ohm:2835824",
-      "name": "Republic of Venice",
-      "area_km2": 2077.472925214807
-    },
-    "ratio": 27.181061432118383
   },
   {
     "date": "1703",
@@ -2022,16 +1914,16 @@
       "type": "start",
       "entity_id": "ohm:2799670",
       "name": "Republic of Venice",
-      "area_km2": 17957.650753113776
+      "area_km2": 33412.00865021201
     },
     "end": {
       "date": "1718-07-21",
       "type": "end",
       "entity_id": "ohm:2923446",
       "name": "Republic of Venice",
-      "area_km2": 56467.91920382636
+      "area_km2": 61941.23472739916
     },
-    "ratio": 3.144504811913389
+    "ratio": 1.853861447716527
   },
   {
     "date": "1720",
@@ -2196,6 +2088,42 @@
     "ratio": 1.5525184710974778
   },
   {
+    "date": "1742",
+    "start": {
+      "date": "1742",
+      "type": "start",
+      "entity_id": "ohm:2851379",
+      "name": "Republic of Genoa",
+      "area_km2": 5276.354455312992
+    },
+    "end": {
+      "date": "1742",
+      "type": "end",
+      "entity_id": "ohm:2852275",
+      "name": "Republic of Genoa",
+      "area_km2": 17707.621817385156
+    },
+    "ratio": 3.3560334066553423
+  },
+  {
+    "date": "1748-10-18",
+    "start": {
+      "date": "1748-10-18",
+      "type": "start",
+      "entity_id": "ohm:2800011",
+      "name": "Duchy of Parma and Piacenza",
+      "area_km2": 152.57272603500093
+    },
+    "end": {
+      "date": "1748-10-18",
+      "type": "end",
+      "entity_id": "ohm:2750993",
+      "name": "Duchy of Parma and Piacenza",
+      "area_km2": 19.256233892825126
+    },
+    "ratio": 7.923290030863695
+  },
+  {
     "date": "1750",
     "start": {
       "date": "1750",
@@ -2212,6 +2140,42 @@
       "area_km2": 14079.593074625858
     },
     "ratio": 1.578413071495714
+  },
+  {
+    "date": "1751-03",
+    "start": {
+      "date": "1751-03",
+      "type": "start",
+      "entity_id": "ohm:2922306",
+      "name": "French India",
+      "area_km2": 1236.468833075429
+    },
+    "end": {
+      "date": "1751-03",
+      "type": "end",
+      "entity_id": "ohm:2961644",
+      "name": "French India",
+      "area_km2": 578.8214866580231
+    },
+    "ratio": 2.1361833684069067
+  },
+  {
+    "date": "1751-09",
+    "start": {
+      "date": "1751-09",
+      "type": "start",
+      "entity_id": "ohm:2922307",
+      "name": "French India",
+      "area_km2": 547.2703837132326
+    },
+    "end": {
+      "date": "1751-09",
+      "type": "end",
+      "entity_id": "ohm:2922306",
+      "name": "French India",
+      "area_km2": 1236.468833075429
+    },
+    "ratio": 2.2593381075840084
   },
   {
     "date": "1756",
@@ -2472,16 +2436,16 @@
       "type": "start",
       "entity_id": "ohm:2848836",
       "name": "Governorate of Chile",
-      "area_km2": 1000330.5387195137
+      "area_km2": 713391.3733622412
     },
     "end": {
       "date": "1768",
       "type": "end",
       "entity_id": "ohm:2848834",
       "name": "Governorate of Chile",
-      "area_km2": 6424.68241956236
+      "area_km2": 1345067.9528322371
     },
-    "ratio": 155.70116519279324
+    "ratio": 1.8854558704472129
   },
   {
     "date": "1768-11-05",
@@ -2562,7 +2526,7 @@
       "type": "start",
       "entity_id": "ohm:2850566",
       "name": "Viceroyalty of Peru",
-      "area_km2": 2019505.7492050966
+      "area_km2": 3358149.0196177713
     },
     "end": {
       "date": "1776-08-01",
@@ -2571,7 +2535,7 @@
       "name": "Viceroyalty of Peru",
       "area_km2": 7588781.096318108
     },
-    "ratio": 3.757741763946525
+    "ratio": 2.2598107028561443
   },
   {
     "date": "1777-11",
@@ -2974,6 +2938,24 @@
     "start": {
       "date": "1807-07-09",
       "type": "start",
+      "entity_id": "ohm:2693944",
+      "name": "Kingdom of Prussia",
+      "area_km2": 161382.74761389216
+    },
+    "end": {
+      "date": "1807-07-09",
+      "type": "end",
+      "entity_id": "ohm:2835457",
+      "name": "Kingdom of Prussia",
+      "area_km2": 350130.30781958374
+    },
+    "ratio": 2.169564671542646
+  },
+  {
+    "date": "1807-07-09",
+    "start": {
+      "date": "1807-07-09",
+      "type": "start",
       "entity_id": "ohm:2960342",
       "name": "Grand Duchy of Berg",
       "area_km2": 16115.863680421733
@@ -3096,6 +3078,24 @@
     "ratio": 1.654256935490395
   },
   {
+    "date": "1809-10-14",
+    "start": {
+      "date": "1809-10-14",
+      "type": "start",
+      "entity_id": "ohm:2830677",
+      "name": "Principality of Schwarzburg-Sondershausen",
+      "area_km2": 202.36643523087923
+    },
+    "end": {
+      "date": "1809-10-14",
+      "type": "end",
+      "entity_id": "ohm:2830676",
+      "name": "Principality of Schwarzburg-Sondershausen",
+      "area_km2": 937.5693933136138
+    },
+    "ratio": 4.633028161236046
+  },
+  {
     "date": "1811-07-05",
     "start": {
       "date": "1811-07-05",
@@ -3204,6 +3204,24 @@
     "ratio": 2.0107092308402543
   },
   {
+    "date": "1819",
+    "start": {
+      "date": "1819",
+      "type": "start",
+      "entity_id": "ohm:2848229",
+      "name": "Company Raj",
+      "area_km2": 2570505.733809755
+    },
+    "end": {
+      "date": "1819",
+      "type": "end",
+      "entity_id": "ohm:2848335",
+      "name": "Company Raj",
+      "area_km2": 1324734.741723365
+    },
+    "ratio": 1.94039278419297
+  },
+  {
     "date": "1819-01-29",
     "start": {
       "date": "1819-01-29",
@@ -3258,22 +3276,22 @@
     "ratio": 8.172630154194488
   },
   {
-    "date": "1829-11-14",
+    "date": "1825-08-06",
     "start": {
-      "date": "1829-11-14",
+      "date": "1825-08-06",
       "type": "start",
-      "entity_id": "ohm:2800111",
-      "name": "Duchy of Modena and Reggio",
-      "area_km2": 5433.4997975623
+      "entity_id": "ohm:2848679",
+      "name": "United Provinces of the R\u00edo de la Plata",
+      "area_km2": 1768338.9460074808
     },
     "end": {
-      "date": "1829-11-14",
+      "date": "1825-08-06",
       "type": "end",
-      "entity_id": "ohm:2747005",
-      "name": "Duchy of Modena and Reggio",
-      "area_km2": 271.44212789023976
+      "entity_id": "ohm:2907170",
+      "name": "United Provinces of the R\u00edo de la Plata",
+      "area_km2": 3781465.1414000266
     },
-    "ratio": 20.017157394814515
+    "ratio": 2.138427788370403
   },
   {
     "date": "1830",
@@ -3456,6 +3474,24 @@
     "ratio": 2.5892794020469956
   },
   {
+    "date": "1847-12-17",
+    "start": {
+      "date": "1847-12-17",
+      "type": "start",
+      "entity_id": "ohm:2799901",
+      "name": "Duchy of Parma and Piacenza",
+      "area_km2": 19.256233892825126
+    },
+    "end": {
+      "date": "1847-12-17",
+      "type": "end",
+      "entity_id": "ohm:2696938",
+      "name": "Duchy of Parma and Piacenza",
+      "area_km2": 152.57272603500093
+    },
+    "ratio": 7.923290030863695
+  },
+  {
     "date": "1848-02-02",
     "start": {
       "date": "1848-02-02",
@@ -3631,9 +3667,9 @@
       "type": "end",
       "entity_id": "ohm:2850444",
       "name": "Kingdom of Sardinia",
-      "area_km2": 29514.307859686527
+      "area_km2": 29533.564093579353
     },
-    "ratio": 4.561882470105028
+    "ratio": 4.558908068655965
   },
   {
     "date": "1860-07-27",
@@ -3766,24 +3802,6 @@
     "start": {
       "date": "1861",
       "type": "start",
-      "entity_id": "ohm:2941255",
-      "name": "Chile",
-      "area_km2": 644.9640607540865
-    },
-    "end": {
-      "date": "1861",
-      "type": "end",
-      "entity_id": "ohm:2941239",
-      "name": "Chile",
-      "area_km2": 45502.13173969105
-    },
-    "ratio": 70.54987170368895
-  },
-  {
-    "date": "1861",
-    "start": {
-      "date": "1861",
-      "type": "start",
       "entity_id": "ohm:2961078",
       "name": "Raj of Sarawak",
       "area_km2": 92427.11535258013
@@ -3906,24 +3924,6 @@
     "ratio": 2.2489131760331618
   },
   {
-    "date": "1877",
-    "start": {
-      "date": "1877",
-      "type": "start",
-      "entity_id": "ohm:2949553",
-      "name": "Chile",
-      "area_km2": 7350.840444955627
-    },
-    "end": {
-      "date": "1877",
-      "type": "end",
-      "entity_id": "ohm:2860758",
-      "name": "Chile",
-      "area_km2": 644.9640607540865
-    },
-    "ratio": 11.397286906748086
-  },
-  {
     "date": "1878-01-22",
     "start": {
       "date": "1878-01-22",
@@ -3978,24 +3978,6 @@
     "ratio": 2.9896089875935283
   },
   {
-    "date": "1881-01-01",
-    "start": {
-      "date": "1881-01-01",
-      "type": "start",
-      "entity_id": "ohm:2941253",
-      "name": "Chile",
-      "area_km2": 644.9640607540865
-    },
-    "end": {
-      "date": "1881-01-01",
-      "type": "end",
-      "entity_id": "ohm:2949553",
-      "name": "Chile",
-      "area_km2": 7350.840444955627
-    },
-    "ratio": 11.397286906748086
-  },
-  {
     "date": "1881-07-02",
     "start": {
       "date": "1881-07-02",
@@ -4020,34 +4002,16 @@
       "type": "start",
       "entity_id": "ohm:2848842",
       "name": "Chile",
-      "area_km2": 5920.93769406927
+      "area_km2": 725621.0669435335
     },
     "end": {
       "date": "1881-07-23",
       "type": "end",
       "entity_id": "ohm:2941253",
       "name": "Chile",
-      "area_km2": 644.9640607540865
+      "area_km2": 372436.1007366882
     },
-    "ratio": 9.180259884785766
-  },
-  {
-    "date": "1881-07-23",
-    "start": {
-      "date": "1881-07-23",
-      "type": "start",
-      "entity_id": "ohm:2848696",
-      "name": "Argentina",
-      "area_km2": 46884.62441475635
-    },
-    "end": {
-      "date": "1881-07-23",
-      "type": "end",
-      "entity_id": "ohm:2863121",
-      "name": "Argentina",
-      "area_km2": 25946.43210309519
-    },
-    "ratio": 1.806977708089715
+    "ratio": 1.9483102349859114
   },
   {
     "date": "1882",
@@ -4138,24 +4102,6 @@
       "area_km2": 767390.3992735588
     },
     "ratio": 219.50999788012965
-  },
-  {
-    "date": "1889-11-15",
-    "start": {
-      "date": "1889-11-15",
-      "type": "start",
-      "entity_id": "ohm:2860729",
-      "name": "Argentina",
-      "area_km2": 20938.19231166115
-    },
-    "end": {
-      "date": "1889-11-15",
-      "type": "end",
-      "entity_id": "ohm:2848696",
-      "name": "Argentina",
-      "area_km2": 46884.62441475635
-    },
-    "ratio": 2.239191603405266
   },
   {
     "date": "1890",
@@ -4266,24 +4212,6 @@
     "ratio": 2.1314281123465983
   },
   {
-    "date": "1893",
-    "start": {
-      "date": "1893",
-      "type": "start",
-      "entity_id": "ohm:2943069",
-      "name": "Argentina",
-      "area_km2": 46884.62441475635
-    },
-    "end": {
-      "date": "1893",
-      "type": "end",
-      "entity_id": "ohm:2860729",
-      "name": "Argentina",
-      "area_km2": 20938.19231166115
-    },
-    "ratio": 2.239191603405266
-  },
-  {
     "date": "1893-10-02",
     "start": {
       "date": "1893-10-02",
@@ -4338,22 +4266,76 @@
     "ratio": 3.5154570114440418
   },
   {
+    "date": "1898-11-02",
+    "start": {
+      "date": "1898-11-02",
+      "type": "start",
+      "entity_id": "ohm:2936893",
+      "name": "Argentina",
+      "area_km2": 47555.202931637454
+    },
+    "end": {
+      "date": "1898-11-02",
+      "type": "end",
+      "entity_id": "ohm:2860949",
+      "name": "Argentina",
+      "area_km2": 2767569.15719215
+    },
+    "ratio": 58.196979227922625
+  },
+  {
+    "date": "1898-11-02",
+    "start": {
+      "date": "1898-11-02",
+      "type": "start",
+      "entity_id": "ohm:2936894",
+      "name": "Chile",
+      "area_km2": 5220.870974950897
+    },
+    "end": {
+      "date": "1898-11-02",
+      "type": "end",
+      "entity_id": "ohm:2943070",
+      "name": "Chile",
+      "area_km2": 952908.2690907805
+    },
+    "ratio": 182.5190229106826
+  },
+  {
+    "date": "1899-03-24",
+    "start": {
+      "date": "1899-03-24",
+      "type": "start",
+      "entity_id": "ohm:2860799",
+      "name": "Chile",
+      "area_km2": 890847.9926795237
+    },
+    "end": {
+      "date": "1899-03-24",
+      "type": "end",
+      "entity_id": "ohm:2936894",
+      "name": "Chile",
+      "area_km2": 5220.870974950897
+    },
+    "ratio": 170.6320644493426
+  },
+  {
     "date": "1899-03-24",
     "start": {
       "date": "1899-03-24",
       "type": "start",
       "entity_id": "ohm:2860948",
       "name": "Argentina",
-      "area_km2": 21614.10135740448
+      "area_km2": 2803683.0015003113
     },
     "end": {
       "date": "1899-03-24",
       "type": "end",
       "entity_id": "ohm:2936893",
       "name": "Argentina",
-      "area_km2": 47560.533460499675
+      "area_km2": 47555.202931637454
     },
-    "ratio": 2.2004400124739196
+    "ratio": 58.956388127093476
   },
   {
     "date": "1900-06-27",
@@ -4426,24 +4408,6 @@
       "area_km2": 6122604.590035419
     },
     "ratio": 1.5397192273716527
-  },
-  {
-    "date": "1904-05-02",
-    "start": {
-      "date": "1904-05-02",
-      "type": "start",
-      "entity_id": "ohm:2860947",
-      "name": "Argentina",
-      "area_km2": 47560.533460499675
-    },
-    "end": {
-      "date": "1904-05-02",
-      "type": "end",
-      "entity_id": "ohm:2801045",
-      "name": "Argentina",
-      "area_km2": 21614.10135740448
-    },
-    "ratio": 2.2004400124739196
   },
   {
     "date": "1904-05-04",
@@ -4914,6 +4878,24 @@
     "ratio": 1.8798179055924196
   },
   {
+    "date": "1933",
+    "start": {
+      "date": "1933",
+      "type": "start",
+      "entity_id": "ohm:2848197",
+      "name": "Australia",
+      "area_km2": 14078668.327249398
+    },
+    "end": {
+      "date": "1933",
+      "type": "end",
+      "entity_id": "ohm:2926852",
+      "name": "Australia",
+      "area_km2": 8509298.450188834
+    },
+    "ratio": 1.6545040004957132
+  },
+  {
     "date": "1934-06-30",
     "start": {
       "date": "1934-06-30",
@@ -5256,6 +5238,24 @@
     "ratio": 3.3895928482257656
   },
   {
+    "date": "1950-05-01",
+    "start": {
+      "date": "1950-05-01",
+      "type": "start",
+      "entity_id": "ohm:2889970",
+      "name": "Republic of China",
+      "area_km2": 47861.16831791728
+    },
+    "end": {
+      "date": "1950-05-01",
+      "type": "end",
+      "entity_id": "ohm:2694468",
+      "name": "Republic of China",
+      "area_km2": 88928.74445023976
+    },
+    "ratio": 1.8580562818594721
+  },
+  {
     "date": "1950-07-09",
     "start": {
       "date": "1950-07-09",
@@ -5316,16 +5316,34 @@
       "type": "start",
       "entity_id": "ohm:2945320",
       "name": "Chile",
-      "area_km2": 1188707.4125445741
+      "area_km2": 2108133.5112603237
     },
     "end": {
       "date": "1952-08-18",
       "type": "end",
       "entity_id": "ohm:2801347",
       "name": "Chile",
-      "area_km2": 5215.540446088674
+      "area_km2": 877363.5861287611
     },
-    "ratio": 227.9164402676677
+    "ratio": 2.40280488567135
+  },
+  {
+    "date": "1954-07-21",
+    "start": {
+      "date": "1954-07-21",
+      "type": "start",
+      "entity_id": "ohm:2745244",
+      "name": "North Vietnam",
+      "area_km2": 181943.98079859136
+    },
+    "end": {
+      "date": "1954-07-21",
+      "type": "end",
+      "entity_id": "ohm:2746077",
+      "name": "North Vietnam",
+      "area_km2": 350546.5073472758
+    },
+    "ratio": 1.9266727363480318
   },
   {
     "date": "1955-11-23",
@@ -5508,24 +5526,6 @@
     "ratio": 1.9309305906204808
   },
   {
-    "date": "1967-01-19",
-    "start": {
-      "date": "1967-01-19",
-      "type": "start",
-      "entity_id": "ohm:2945181",
-      "name": "Argentina",
-      "area_km2": 25946.43210309519
-    },
-    "end": {
-      "date": "1967-01-19",
-      "type": "end",
-      "entity_id": "ohm:2860947",
-      "name": "Argentina",
-      "area_km2": 47560.533460499675
-    },
-    "ratio": 1.8330278811176548
-  },
-  {
     "date": "1967-06-10",
     "start": {
       "date": "1967-06-10",
@@ -5704,24 +5704,6 @@
       "area_km2": 704630.8026590933
     },
     "ratio": 2.1233860672556544
-  },
-  {
-    "date": "1973-11-19",
-    "start": {
-      "date": "1973-11-19",
-      "type": "start",
-      "entity_id": "ohm:2905925",
-      "name": "Argentina",
-      "area_km2": 2.0852519455142935
-    },
-    "end": {
-      "date": "1973-11-19",
-      "type": "end",
-      "entity_id": "ohm:2945181",
-      "name": "Argentina",
-      "area_km2": 25946.43210309519
-    },
-    "ratio": 12442.828387672802
   },
   {
     "date": "1975-11-11",
@@ -5976,6 +5958,24 @@
     "ratio": 3.328183105822557
   },
   {
+    "date": "1978-12-21",
+    "start": {
+      "date": "1978-12-21",
+      "type": "start",
+      "entity_id": "ohm:2945164",
+      "name": "Solomon Islands",
+      "area_km2": 246160.37823476456
+    },
+    "end": {
+      "date": "1978-12-21",
+      "type": "end",
+      "entity_id": "ohm:2831244",
+      "name": "Solomon Islands",
+      "area_km2": 64728.87924534856
+    },
+    "ratio": 3.80294516303484
+  },
+  {
     "date": "1979-12-19",
     "start": {
       "date": "1979-12-19",
@@ -6082,6 +6082,24 @@
       "area_km2": 28527.20468803514
     },
     "ratio": 4.440543426979724
+  },
+  {
+    "date": "1983-02-14",
+    "start": {
+      "date": "1983-02-14",
+      "type": "start",
+      "entity_id": "ohm:2926851",
+      "name": "Australia",
+      "area_km2": 8611346.389532054
+    },
+    "end": {
+      "date": "1983-02-14",
+      "type": "end",
+      "entity_id": "ohm:2800965",
+      "name": "Australia",
+      "area_km2": 13522163.169034328
+    },
+    "ratio": 1.570272818832588
   },
   {
     "date": "1983-05-16",
@@ -6198,16 +6216,16 @@
       "type": "start",
       "entity_id": "ohm:2945319",
       "name": "Chile",
-      "area_km2": 552.7036179269786
+      "area_km2": 1003271.9643562041
     },
     "end": {
       "date": "1986-10-26",
       "type": "end",
       "entity_id": "ohm:2945320",
       "name": "Chile",
-      "area_km2": 1188707.4125445741
+      "area_km2": 2108133.5112603237
     },
-    "ratio": 2150.7140065466738
+    "ratio": 2.101258269100647
   },
   {
     "date": "1987-05-14",
@@ -6388,6 +6406,24 @@
       "area_km2": 2070545.744353507
     },
     "ratio": 1.596619318709433
+  },
+  {
+    "date": "1992-03-03",
+    "start": {
+      "date": "1992-03-03",
+      "type": "start",
+      "entity_id": "ohm:2922721",
+      "name": "Yugoslavia",
+      "area_km2": 104644.67138784747
+    },
+    "end": {
+      "date": "1992-03-03",
+      "type": "end",
+      "entity_id": "ohm:2922722",
+      "name": "Yugoslavia",
+      "area_km2": 181290.04170259924
+    },
+    "ratio": 1.7324345262710883
   },
   {
     "date": "1993-04-20",

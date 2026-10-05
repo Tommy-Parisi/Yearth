@@ -1,0 +1,61 @@
+# Colonial powers and their signature colours (spec: "Dependencies are tinted toward their
+# sovereign's color (British pink, French blue), the way printed globes were. That color is
+# itself a tell"). A feature belongs to a power if its own Wikidata id (the mother country) or its
+# sovereign_id (a dependency) is in that power's `qids`. The mother country is painted in the
+# power's colour; dependencies are tinted mostly toward it.
+#
+# `names` are the plain-text sovereigns OHM writes in its colony_of / dependency_of / protectorate_of
+# tags; they catch dependencies whose Wikidata link couldn't be resolved.
+#
+# `qids` include the successor/predecessor forms a dependency might name as its sovereign
+# (e.g. "British Empire", "UK of Great Britain and Ireland"), found by counting the sovereign_id
+# values in the atlas. `color` must match web/src/lib/globe/powers.ts (a test checks it).
+
+british:
+  color: "#e08fa0"
+  names: ["British Empire", "Britain", "United Kingdom", "New Zealand", "Australia", "British/French Empire"]
+  qids: [Q145, Q8680, Q174193, Q129286, Q112660052, Q408, Q664]  # UK, British Empire, UK of GB & Ireland, Raj, British India, Australia, New Zealand
+french:
+  color: "#6c9bde"
+  names: ["French Empire", "France"]
+  qids: [Q142, Q179023, Q70802, Q271894, Q185682]                # France, colonial empire, Third Republic, FEA, Indochina
+portuguese:
+  color: "#6fbf7f"
+  names: ["Portugal", "Portuguese Empire"]
+  qids: [Q45, Q45670, Q200464]                                   # Portugal, Kingdom of Portugal, Portuguese Empire
+spanish:
+  color: "#c9805a"
+  names: ["Spanish Empire", "Spain"]
+  qids: [Q29, Q80702]                                            # Spain, Spanish Empire
+italian:
+  color: "#b9c76f"
+  names: ["Italy", "Italian Empire"]
+  qids: [Q38, Q172579, Q926295]                                  # Italy, Kingdom of Italy, Italian Empire
+belgian:
+  color: "#e2c94d"
+  names: ["Belgium"]
+  qids: [Q31, Q815524]                                           # Belgium, Belgian Empire
+dutch:
+  color: "#e8944a"
+  names: ["Dutch Empire", "Netherlands"]
+  qids: [Q55, Q29999]                                            # Netherlands, Kingdom of the Netherlands
+german:
+  color: "#8f98a3"
+  names: ["German Empire", "Germany", "Deutsche Reich"]
+  qids: [Q43287, Q329618, Q183, Q7318]                           # German Empire, colonial empire, Germany, Nazi Germany
+danish:
+  color: "#9fb2d8"
+  names: ["Denmark"]
+  qids: [Q756617, Q35]                                           # Kingdom of Denmark, Denmark
+japanese:
+  color: "#e06f6f"
+  names: ["Japan", "Empire of Japan"]
+  qids: [Q17, Q188712]                                           # Japan, Empire of Japan
+american:
+  color: "#7fb7a3"
+  names: ["United States of America", "United States"]
+  qids: [Q30]                                                    # United States
+soviet:
+  color: "#c0625e"
+  names: ["Soviet Union"]
+  qids: [Q15180]                                                 # Soviet Union

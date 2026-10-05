@@ -203,6 +203,19 @@
       ]
     },
     {
+      "date": "-3649",
+      "score_km2": 10399.545088123006,
+      "events": [
+        {
+          "date": "-3649",
+          "type": "start",
+          "entity_id": "ohm:2827493",
+          "name": "Gerzeh culture",
+          "area_km2": 10399.545088123006
+        }
+      ]
+    },
+    {
       "date": "-3600",
       "score_km2": 282373.6016472716,
       "events": [
@@ -344,7 +357,7 @@
     },
     {
       "date": "-3299",
-      "score_km2": 66970.20377206952,
+      "score_km2": 77369.74886019253,
       "events": [
         {
           "date": "-3299",
@@ -359,6 +372,13 @@
           "entity_id": "ohm:2920057",
           "name": "Pitted Ware culture",
           "area_km2": 15757.730272757637
+        },
+        {
+          "date": "-3299",
+          "type": "end",
+          "entity_id": "ohm:2827493",
+          "name": "Gerzeh culture",
+          "area_km2": 10399.545088123006
         },
         {
           "date": "-3299",
@@ -1965,6 +1985,19 @@
       ]
     },
     {
+      "date": "-0100",
+      "score_km2": 16110.801977536674,
+      "events": [
+        {
+          "date": "-0100",
+          "type": "start",
+          "entity_id": "ohm:2894821",
+          "name": "Byeonhan",
+          "area_km2": 16110.801977536674
+        }
+      ]
+    },
+    {
       "date": "-0075",
       "score_km2": 3988979.3609190197,
       "events": [
@@ -2020,6 +2053,46 @@
           "entity_id": "ohm:2890031",
           "name": "Western Han",
           "area_km2": 3964779.662204163
+        }
+      ]
+    },
+    {
+      "date": "0041",
+      "score_km2": 16110.801977536674,
+      "events": [
+        {
+          "date": "0041",
+          "type": "end",
+          "entity_id": "ohm:2894821",
+          "name": "Byeonhan",
+          "area_km2": 16110.801977536674
+        }
+      ]
+    },
+    {
+      "date": "0042",
+      "score_km2": 15536.463332232819,
+      "events": [
+        {
+          "date": "0042",
+          "type": "start",
+          "entity_id": "ohm:2694615",
+          "name": "Gaya confederacy",
+          "area_km2": 15536.463332232819
+        },
+        {
+          "date": "0042",
+          "type": "start",
+          "entity_id": "ohm:2849142",
+          "name": "Roman Empire",
+          "area_km2": 3975499.0647739326
+        },
+        {
+          "date": "0042",
+          "type": "end",
+          "entity_id": "ohm:2849198",
+          "name": "Roman Empire",
+          "area_km2": 3811491.796317667
         }
       ]
     },
@@ -2173,6 +2246,19 @@
           "entity_id": "ohm:2874273",
           "name": "Uxwitza",
           "area_km2": 3683.769381550959
+        }
+      ]
+    },
+    {
+      "date": "0371-10",
+      "score_km2": 84226.82016265823,
+      "events": [
+        {
+          "date": "0371-10",
+          "type": "start",
+          "entity_id": "ohm:2692875",
+          "name": "Baekje",
+          "area_km2": 84226.82016265823
         }
       ]
     },
@@ -2976,14 +3062,60 @@
     },
     {
       "date": "0554",
-      "score_km2": 23456.85295725379,
+      "score_km2": 107683.67311991201,
       "events": [
+        {
+          "date": "0554",
+          "type": "end",
+          "entity_id": "ohm:2692875",
+          "name": "Baekje",
+          "area_km2": 84226.82016265823
+        },
         {
           "date": "0554",
           "type": "end",
           "entity_id": "ohm:2694614",
           "name": "Silla",
           "area_km2": 23456.85295725379
+        }
+      ]
+    },
+    {
+      "date": "0555",
+      "score_km2": 54070.53518619905,
+      "events": [
+        {
+          "date": "0555",
+          "type": "start",
+          "entity_id": "ohm:2735215",
+          "name": "Baekje",
+          "area_km2": 54070.53518619905
+        }
+      ]
+    },
+    {
+      "date": "0562",
+      "score_km2": 15536.463332232819,
+      "events": [
+        {
+          "date": "0562",
+          "type": "end",
+          "entity_id": "ohm:2694615",
+          "name": "Gaya confederacy",
+          "area_km2": 15536.463332232819
+        }
+      ]
+    },
+    {
+      "date": "0563",
+      "score_km2": 69149.6012659458,
+      "events": [
+        {
+          "date": "0563",
+          "type": "start",
+          "entity_id": "ohm:2735214",
+          "name": "Silla",
+          "area_km2": 69149.6012659458
         }
       ]
     },
@@ -3392,6 +3524,19 @@
       ]
     },
     {
+      "date": "0660",
+      "score_km2": 54070.53518619905,
+      "events": [
+        {
+          "date": "0660",
+          "type": "end",
+          "entity_id": "ohm:2735215",
+          "name": "Baekje",
+          "area_km2": 54070.53518619905
+        }
+      ]
+    },
+    {
       "date": "0661",
       "score_km2": 17770345.851706386,
       "events": [
@@ -3408,6 +3553,19 @@
           "entity_id": "ohm:2820427",
           "name": "Rashidun Caliphate",
           "area_km2": 6890155.269099215
+        }
+      ]
+    },
+    {
+      "date": "0676-10",
+      "score_km2": 69149.6012659458,
+      "events": [
+        {
+          "date": "0676-10",
+          "type": "end",
+          "entity_id": "ohm:2735214",
+          "name": "Silla",
+          "area_km2": 69149.6012659458
         }
       ]
     },
@@ -7998,6 +8156,19 @@
       ]
     },
     {
+      "date": "1228-10-01",
+      "score_km2": 11866.165545315704,
+      "events": [
+        {
+          "date": "1228-10-01",
+          "type": "start",
+          "entity_id": "ohm:2696306",
+          "name": "Bishopric of \u00d6sel-Wiek",
+          "area_km2": 11866.165545315704
+        }
+      ]
+    },
+    {
       "date": "1229",
       "score_km2": 263562.968872355,
       "events": [
@@ -8160,7 +8331,7 @@
     },
     {
       "date": "1237",
-      "score_km2": 391487.7282872045,
+      "score_km2": 465882.2343227474,
       "events": [
         {
           "date": "1237",
@@ -8175,6 +8346,13 @@
           "entity_id": "ohm:2739976",
           "name": "Crown of Aragon",
           "area_km2": 85156.97225703056
+        },
+        {
+          "date": "1237",
+          "type": "start",
+          "entity_id": "ohm:2826609",
+          "name": "State of the Teutonic Order",
+          "area_km2": 74394.50603554287
         }
       ]
     },
@@ -10918,7 +11096,7 @@
     },
     {
       "date": "1441",
-      "score_km2": 535707.7342223936,
+      "score_km2": 551179.0334383073,
       "events": [
         {
           "date": "1441",
@@ -10947,6 +11125,13 @@
           "entity_id": "ohm:2840555",
           "name": "Ekab",
           "area_km2": 16009.005111631734
+        },
+        {
+          "date": "1441",
+          "type": "start",
+          "entity_id": "ohm:2840575",
+          "name": "Uaymil",
+          "area_km2": 15818.304276955267
         },
         {
           "date": "1441",
@@ -11014,23 +11199,16 @@
         {
           "date": "1441",
           "type": "start",
-          "entity_id": "ohm:2840575",
-          "name": "Uaymil",
-          "area_km2": 347.0050610414542
-        },
-        {
-          "date": "1441",
-          "type": "start",
           "entity_id": "ohm:2800701",
           "name": "Republic of Venice",
-          "area_km2": 18703.85650623694
+          "area_km2": 26376.486768059465
         },
         {
           "date": "1441",
           "type": "end",
           "entity_id": "ohm:2751479",
           "name": "Republic of Venice",
-          "area_km2": 7944.444886769119
+          "area_km2": 24335.372669850723
         }
       ]
     },
@@ -11183,17 +11361,17 @@
         },
         {
           "date": "1449",
-          "type": "end",
-          "entity_id": "ohm:2800701",
-          "name": "Republic of Venice",
-          "area_km2": 18703.85650623694
-        },
-        {
-          "date": "1449",
           "type": "start",
           "entity_id": "ohm:2800700",
           "name": "Republic of Venice",
-          "area_km2": 9985.558984977863
+          "area_km2": 26555.83955151053
+        },
+        {
+          "date": "1449",
+          "type": "end",
+          "entity_id": "ohm:2800701",
+          "name": "Republic of Venice",
+          "area_km2": 26376.486768059465
         }
       ]
     },
@@ -11909,8 +12087,15 @@
     },
     {
       "date": "1489",
-      "score_km2": 34282.820762146686,
+      "score_km2": 97894.83888125721,
       "events": [
+        {
+          "date": "1489",
+          "type": "start",
+          "entity_id": "ohm:2847636",
+          "name": "Bidar Sultanate",
+          "area_km2": 63612.018119110515
+        },
         {
           "date": "1489",
           "type": "end",
@@ -11930,14 +12115,14 @@
           "type": "start",
           "entity_id": "ohm:2835826",
           "name": "Republic of Venice",
-          "area_km2": 28504.037419417946
+          "area_km2": 39148.33045003206
         },
         {
           "date": "1489",
           "type": "end",
           "entity_id": "ohm:2923330",
           "name": "Republic of Venice",
-          "area_km2": 16024.769939749112
+          "area_km2": 26669.06297036324
         }
       ]
     },
@@ -11979,6 +12164,19 @@
           "entity_id": "ohm:2865813",
           "name": "Sultanate of Ndzuwani",
           "area_km2": 2194.197273282709
+        }
+      ]
+    },
+    {
+      "date": "1490-05-28",
+      "score_km2": 108046.75391742124,
+      "events": [
+        {
+          "date": "1490-05-28",
+          "type": "start",
+          "entity_id": "ohm:2847885",
+          "name": "Ahmadnagar Sultanate",
+          "area_km2": 108046.75391742124
         }
       ]
     },
@@ -12288,14 +12486,14 @@
           "type": "start",
           "entity_id": "ohm:2923329",
           "name": "Republic of Venice",
-          "area_km2": 29501.379195804795
+          "area_km2": 40145.6722264189
         },
         {
           "date": "1502",
           "type": "end",
           "entity_id": "ohm:2835826",
           "name": "Republic of Venice",
-          "area_km2": 28504.037419417946
+          "area_km2": 39148.33045003206
         }
       ]
     },
@@ -13375,14 +13573,14 @@
           "type": "end",
           "entity_id": "ohm:2835817",
           "name": "Republic of Venice",
-          "area_km2": 5874.1393773089285
+          "area_km2": 60787.21525528329
         },
         {
           "date": "1538",
           "type": "start",
           "entity_id": "ohm:2923227",
           "name": "Republic of Venice",
-          "area_km2": 4174.603522542443
+          "area_km2": 58888.79546648347
         }
       ]
     },
@@ -13517,14 +13715,14 @@
     },
     {
       "date": "1541-06-11",
-      "score_km2": 6424.68241956236,
+      "score_km2": 1345067.9528322371,
       "events": [
         {
           "date": "1541-06-11",
           "type": "start",
           "entity_id": "ohm:2848834",
           "name": "Governorate of Chile",
-          "area_km2": 6424.68241956236
+          "area_km2": 1345067.9528322371
         }
       ]
     },
@@ -13590,7 +13788,7 @@
     },
     {
       "date": "1543",
-      "score_km2": 2329893.5981076504,
+      "score_km2": 2345364.897323564,
       "events": [
         {
           "date": "1543",
@@ -13605,6 +13803,13 @@
           "entity_id": "ohm:2845459",
           "name": "New Spain (1542-1543)",
           "area_km2": 1093690.729857659
+        },
+        {
+          "date": "1543",
+          "type": "end",
+          "entity_id": "ohm:2840575",
+          "name": "Uaymil",
+          "area_km2": 15818.304276955267
         },
         {
           "date": "1543",
@@ -13654,13 +13859,6 @@
           "entity_id": "ohm:2840576",
           "name": "Calotmul",
           "area_km2": 731.095051964926
-        },
-        {
-          "date": "1543",
-          "type": "end",
-          "entity_id": "ohm:2840575",
-          "name": "Uaymil",
-          "area_km2": 347.0050610414542
         }
       ]
     },
@@ -13732,17 +13930,17 @@
         },
         {
           "date": "1545",
+          "type": "end",
+          "entity_id": "ohm:2848959",
+          "name": "Papal States",
+          "area_km2": 46830.67737080368
+        },
+        {
+          "date": "1545",
           "type": "start",
           "entity_id": "ohm:2809353",
           "name": "Papal States",
           "area_km2": 42929.92433538524
-        },
-        {
-          "date": "1545",
-          "type": "end",
-          "entity_id": "ohm:2848959",
-          "name": "Papal States",
-          "area_km2": 42928.74170265172
         }
       ]
     },
@@ -14050,8 +14248,15 @@
     },
     {
       "date": "1558",
-      "score_km2": 128689.59542554399,
+      "score_km2": 203084.10146108686,
       "events": [
+        {
+          "date": "1558",
+          "type": "end",
+          "entity_id": "ohm:2826609",
+          "name": "State of the Teutonic Order",
+          "area_km2": 74394.50603554287
+        },
         {
           "date": "1558",
           "type": "start",
@@ -14085,6 +14290,19 @@
           "entity_id": "ohm:2744563",
           "name": "Lan Na Kingdom Mandala (1474-1558)",
           "area_km2": 183714.31674211044
+        }
+      ]
+    },
+    {
+      "date": "1560",
+      "score_km2": 11866.165545315704,
+      "events": [
+        {
+          "date": "1560",
+          "type": "end",
+          "entity_id": "ohm:2696306",
+          "name": "Bishopric of \u00d6sel-Wiek",
+          "area_km2": 11866.165545315704
         }
       ]
     },
@@ -15361,22 +15579,42 @@
       ]
     },
     {
-      "date": "1620",
-      "score_km2": 102418.58427416814,
+      "date": "1619",
+      "score_km2": 63612.018119110515,
       "events": [
         {
-          "date": "1620",
+          "date": "1619",
           "type": "end",
-          "entity_id": "ohm:2847634",
-          "name": "Sultanate of Bijapur",
-          "area_km2": 92637.95309175705
-        },
+          "entity_id": "ohm:2847636",
+          "name": "Bidar Sultanate",
+          "area_km2": 63612.018119110515
+        }
+      ]
+    },
+    {
+      "date": "1620",
+      "score_km2": 9780.631182411094,
+      "events": [
         {
           "date": "1620",
           "type": "start",
           "entity_id": "ohm:2847777",
           "name": "Plymouth Colony",
           "area_km2": 9780.631182411094
+        },
+        {
+          "date": "1620",
+          "type": "start",
+          "entity_id": "ohm:2847633",
+          "name": "Sultanate of Bijapur",
+          "area_km2": 156249.97121086754
+        },
+        {
+          "date": "1620",
+          "type": "end",
+          "entity_id": "ohm:2847634",
+          "name": "Sultanate of Bijapur",
+          "area_km2": 92637.95309175705
         }
       ]
     },
@@ -15964,7 +16202,7 @@
     },
     {
       "date": "1636",
-      "score_km2": 5694452.032883731,
+      "score_km2": 5802498.786801152,
       "events": [
         {
           "date": "1636",
@@ -15979,6 +16217,13 @@
           "entity_id": "ohm:2918532",
           "name": "Later Jin",
           "area_km2": 2845289.826424087
+        },
+        {
+          "date": "1636",
+          "type": "end",
+          "entity_id": "ohm:2847885",
+          "name": "Ahmadnagar Sultanate",
+          "area_km2": 108046.75391742124
         },
         {
           "date": "1636",
@@ -16418,14 +16663,14 @@
     },
     {
       "date": "1648",
-      "score_km2": 14200.01321412231,
+      "score_km2": 20436.833215884522,
       "events": [
         {
           "date": "1648",
           "type": "start",
           "entity_id": "ohm:2852275",
           "name": "Republic of Genoa",
-          "area_km2": 11520.199623319759
+          "area_km2": 17707.621817385156
         },
         {
           "date": "1648",
@@ -16447,6 +16692,13 @@
           "entity_id": "ohm:2852274",
           "name": "Republic of Noli",
           "area_km2": 58.300824995975226
+        },
+        {
+          "date": "1648",
+          "type": "start",
+          "entity_id": "ohm:2696936",
+          "name": "Duchy of Massa and Carrara",
+          "area_km2": 49.39780769681511
         },
         {
           "date": "1648",
@@ -16493,7 +16745,7 @@
     },
     {
       "date": "1648-10-24",
-      "score_km2": 1290699.5331836094,
+      "score_km2": 1263099.0953677823,
       "events": [
         {
           "date": "1648-10-24",
@@ -16511,13 +16763,6 @@
         },
         {
           "date": "1648-10-24",
-          "type": "end",
-          "entity_id": "ohm:2848631",
-          "name": "Republic of the Seven United Netherlands",
-          "area_km2": 40103.30883285938
-        },
-        {
-          "date": "1648-10-24",
           "type": "start",
           "entity_id": "ohm:2831181",
           "name": "Swiss Confederacy",
@@ -16529,6 +16774,13 @@
           "entity_id": "ohm:2832268",
           "name": "Grand Duchy of Tuscany",
           "area_km2": 21469.20621096177
+        },
+        {
+          "date": "1648-10-24",
+          "type": "start",
+          "entity_id": "ohm:2831180",
+          "name": "Free State of the Three Leagues",
+          "area_km2": 10350.362440207778
         },
         {
           "date": "1648-10-24",
@@ -16550,6 +16802,13 @@
           "entity_id": "ohm:2860167",
           "name": "Principality of Piombino",
           "area_km2": 2240.0852514624826
+        },
+        {
+          "date": "1648-10-24",
+          "type": "start",
+          "entity_id": "ohm:2751406",
+          "name": "Duchy of Mantua",
+          "area_km2": 2134.6299675595847
         },
         {
           "date": "1648-10-24",
@@ -16596,9 +16855,23 @@
         {
           "date": "1648-10-24",
           "type": "start",
-          "entity_id": "ohm:2751406",
-          "name": "Duchy of Mantua",
-          "area_km2": 1.377624627876427
+          "entity_id": "ohm:2750993",
+          "name": "Duchy of Parma and Piacenza",
+          "area_km2": 19.256233892825126
+        },
+        {
+          "date": "1648-10-24",
+          "type": "start",
+          "entity_id": "ohm:2942107",
+          "name": "Republic of the Seven United Netherlands",
+          "area_km2": 40708.23209536766
+        },
+        {
+          "date": "1648-10-24",
+          "type": "end",
+          "entity_id": "ohm:2848631",
+          "name": "Republic of the Seven United Netherlands",
+          "area_km2": 40103.30883285938
         }
       ]
     },
@@ -17612,33 +17885,6 @@
       ]
     },
     {
-      "date": "1667-02-09",
-      "score_km2": 10026861.357976284,
-      "events": [
-        {
-          "date": "1667-02-09",
-          "type": "end",
-          "entity_id": "ohm:2961395",
-          "name": "Tsardom of Russia",
-          "area_km2": 10026861.357976284
-        },
-        {
-          "date": "1667-02-09",
-          "type": "end",
-          "entity_id": "ohm:2692526",
-          "name": "Poland-Lithuania",
-          "area_km2": 918542.4222574249
-        },
-        {
-          "date": "1667-02-09",
-          "type": "start",
-          "entity_id": "ohm:2692682",
-          "name": "Poland-Lithuania",
-          "area_km2": 822986.6990815628
-        }
-      ]
-    },
-    {
       "date": "1667-03-06",
       "score_km2": 295205.01151700993,
       "events": [
@@ -17885,6 +18131,19 @@
           "entity_id": "ohm:2834836",
           "name": "New Walcheren Colony",
           "area_km2": 1024.3738691600242
+        }
+      ]
+    },
+    {
+      "date": "1674-06-06",
+      "score_km2": 883800.5812051857,
+      "events": [
+        {
+          "date": "1674-06-06",
+          "type": "start",
+          "entity_id": "ohm:2847581",
+          "name": "Maratha Confederacy",
+          "area_km2": 883800.5812051857
         }
       ]
     },
@@ -18144,19 +18403,6 @@
       ]
     },
     {
-      "date": "1686-05-06",
-      "score_km2": 822986.6990815628,
-      "events": [
-        {
-          "date": "1686-05-06",
-          "type": "end",
-          "entity_id": "ohm:2692682",
-          "name": "Poland-Lithuania",
-          "area_km2": 822986.6990815628
-        }
-      ]
-    },
-    {
       "date": "1686-05-25",
       "score_km2": 386228.32775291585,
       "events": [
@@ -18222,6 +18468,19 @@
           "entity_id": "ohm:2847775",
           "name": "Colony of Rhode Island and Providence Plantations",
           "area_km2": 3470.3450231359393
+        }
+      ]
+    },
+    {
+      "date": "1686-09-12",
+      "score_km2": 156249.97121086754,
+      "events": [
+        {
+          "date": "1686-09-12",
+          "type": "end",
+          "entity_id": "ohm:2847633",
+          "name": "Sultanate of Bijapur",
+          "area_km2": 156249.97121086754
         }
       ]
     },
@@ -18636,6 +18895,20 @@
           "entity_id": "ohm:2692735",
           "name": "San Marino",
           "area_km2": 61.20847374718956
+        },
+        {
+          "date": "1699",
+          "type": "start",
+          "entity_id": "ohm:2851289",
+          "name": "Tsardom of Russia",
+          "area_km2": 15212865.166908098
+        },
+        {
+          "date": "1699",
+          "type": "end",
+          "entity_id": "ohm:2851290",
+          "name": "Tsardom of Russia",
+          "area_km2": 14864990.745567217
         }
       ]
     },
@@ -19007,6 +19280,19 @@
           "entity_id": "ohm:2896674",
           "name": "Kingdom of Prussia",
           "area_km2": 98664.41365631236
+        }
+      ]
+    },
+    {
+      "date": "1708",
+      "score_km2": 2134.6299675595847,
+      "events": [
+        {
+          "date": "1708",
+          "type": "end",
+          "entity_id": "ohm:2751406",
+          "name": "Duchy of Mantua",
+          "area_km2": 2134.6299675595847
         }
       ]
     },
@@ -19426,19 +19712,6 @@
       ]
     },
     {
-      "date": "1718",
-      "score_km2": 526743.425303169,
-      "events": [
-        {
-          "date": "1718",
-          "type": "end",
-          "entity_id": "ohm:2955314",
-          "name": "Kingdom of France",
-          "area_km2": 526743.425303169
-        }
-      ]
-    },
-    {
       "date": "1718-06",
       "score_km2": 5458904.268035042,
       "events": [
@@ -19581,6 +19854,40 @@
           "entity_id": "ohm:2809443",
           "name": "Sweden",
           "area_km2": 844838.3783662303
+        },
+        {
+          "date": "1721-09-10",
+          "type": "start",
+          "entity_id": "ohm:2890610",
+          "name": "Tsardom of Russia",
+          "area_km2": 15366834.5653737
+        },
+        {
+          "date": "1721-09-10",
+          "type": "end",
+          "entity_id": "ohm:2851289",
+          "name": "Tsardom of Russia",
+          "area_km2": 15212865.166908098
+        }
+      ]
+    },
+    {
+      "date": "1721-11-01",
+      "score_km2": 30733669.1307474,
+      "events": [
+        {
+          "date": "1721-11-01",
+          "type": "start",
+          "entity_id": "ohm:2696913",
+          "name": "Russian Empire",
+          "area_km2": 15366834.5653737
+        },
+        {
+          "date": "1721-11-01",
+          "type": "end",
+          "entity_id": "ohm:2890610",
+          "name": "Tsardom of Russia",
+          "area_km2": 15366834.5653737
         }
       ]
     },
@@ -19655,6 +19962,20 @@
           "entity_id": "ohm:2923683",
           "name": "Kangleipak",
           "area_km2": 22321.319237691234
+        },
+        {
+          "date": "1724",
+          "type": "end",
+          "entity_id": "ohm:2696913",
+          "name": "Russian Empire",
+          "area_km2": 15366834.5653737
+        },
+        {
+          "date": "1724",
+          "type": "start",
+          "entity_id": "ohm:2851142",
+          "name": "Russian Empire",
+          "area_km2": 15366834.5653737
         }
       ]
     },
@@ -20049,21 +20370,28 @@
           "type": "end",
           "entity_id": "ohm:2852275",
           "name": "Republic of Genoa",
-          "area_km2": 11520.199623319759
+          "area_km2": 17707.621817385156
         },
         {
           "date": "1742",
           "type": "start",
           "entity_id": "ohm:2851379",
           "name": "Republic of Genoa",
-          "area_km2": 11519.938777926955
+          "area_km2": 5276.354455312992
         }
       ]
     },
     {
       "date": "1743",
-      "score_km2": 1343911.9316075915,
+      "score_km2": 230063.72352463024,
       "events": [
+        {
+          "date": "1743",
+          "type": "end",
+          "entity_id": "ohm:2923409",
+          "name": "Kingdom of Nagpur",
+          "area_km2": 230063.72352463024
+        },
         {
           "date": "1743",
           "type": "start",
@@ -20074,9 +20402,9 @@
         {
           "date": "1743",
           "type": "end",
-          "entity_id": "ohm:2923409",
-          "name": "Kingdom of Nagpur",
-          "area_km2": 230063.72352463024
+          "entity_id": "ohm:2847581",
+          "name": "Maratha Confederacy",
+          "area_km2": 883800.5812051857
         }
       ]
     },
@@ -21107,33 +21435,6 @@
       ]
     },
     {
-      "date": "1766-02-23",
-      "score_km2": 542714.8587104111,
-      "events": [
-        {
-          "date": "1766-02-23",
-          "type": "start",
-          "entity_id": "ohm:2815505",
-          "name": "Kingdom of France",
-          "area_km2": 542714.8587104111
-        },
-        {
-          "date": "1766-02-23",
-          "type": "end",
-          "entity_id": "ohm:2815362",
-          "name": "Holy Roman Empire",
-          "area_km2": 651475.6998059201
-        },
-        {
-          "date": "1766-02-23",
-          "type": "start",
-          "entity_id": "ohm:2815499",
-          "name": "Holy Roman Empire",
-          "area_km2": 617466.8223966684
-        }
-      ]
-    },
-    {
       "date": "1766-08-02",
       "score_km2": 5873.647032608733,
       "events": [
@@ -21344,7 +21645,7 @@
     },
     {
       "date": "1768",
-      "score_km2": 225421.6694454926,
+      "score_km2": 213901.73066756563,
       "events": [
         {
           "date": "1768",
@@ -21356,16 +21657,16 @@
         {
           "date": "1768",
           "type": "end",
-          "entity_id": "ohm:2851379",
-          "name": "Republic of Genoa",
-          "area_km2": 11519.938777926955
+          "entity_id": "ohm:2848834",
+          "name": "Governorate of Chile",
+          "area_km2": 1345067.9528322371
         },
         {
           "date": "1768",
           "type": "start",
           "entity_id": "ohm:2848836",
           "name": "Governorate of Chile",
-          "area_km2": 1000330.5387195137
+          "area_km2": 713391.3733622412
         },
         {
           "date": "1768",
@@ -21383,10 +21684,17 @@
         },
         {
           "date": "1768",
+          "type": "start",
+          "entity_id": "ohm:2851381",
+          "name": "Republic of Genoa",
+          "area_km2": 6243.584322613962
+        },
+        {
+          "date": "1768",
           "type": "end",
-          "entity_id": "ohm:2848834",
-          "name": "Governorate of Chile",
-          "area_km2": 6424.68241956236
+          "entity_id": "ohm:2851379",
+          "name": "Republic of Genoa",
+          "area_km2": 5276.354455312992
         }
       ]
     },
@@ -22300,6 +22608,33 @@
           "entity_id": "ohm:2828571",
           "name": "Rhode Island",
           "area_km2": 3419.785846827925
+        }
+      ]
+    },
+    {
+      "date": "1776-08-01",
+      "score_km2": 4230577.005898017,
+      "events": [
+        {
+          "date": "1776-08-01",
+          "type": "start",
+          "entity_id": "ohm:2848673",
+          "name": "Viceroyalty of the R\u00edo de la Plata",
+          "area_km2": 4230577.005898017
+        },
+        {
+          "date": "1776-08-01",
+          "type": "end",
+          "entity_id": "ohm:2850567",
+          "name": "Viceroyalty of Peru",
+          "area_km2": 7588781.096318108
+        },
+        {
+          "date": "1776-08-01",
+          "type": "start",
+          "entity_id": "ohm:2850566",
+          "name": "Viceroyalty of Peru",
+          "area_km2": 3358149.0196177713
         }
       ]
     },
@@ -23309,6 +23644,19 @@
       ]
     },
     {
+      "date": "1786-09-26",
+      "score_km2": 10829.439280123857,
+      "events": [
+        {
+          "date": "1786-09-26",
+          "type": "start",
+          "entity_id": "ohm:2809350",
+          "name": "Duchy of Milan",
+          "area_km2": 10829.439280123857
+        }
+      ]
+    },
+    {
       "date": "1787",
       "score_km2": 197844.54240128855,
       "events": [
@@ -23493,7 +23841,7 @@
     },
     {
       "date": "1789",
-      "score_km2": 4357887.889059054,
+      "score_km2": 3784009.5583445085,
       "events": [
         {
           "date": "1789",
@@ -23507,14 +23855,14 @@
           "type": "end",
           "entity_id": "ohm:2848836",
           "name": "Governorate of Chile",
-          "area_km2": 1000330.5387195137
+          "area_km2": 713391.3733622412
         },
         {
           "date": "1789",
           "type": "start",
           "entity_id": "ohm:2848837",
           "name": "Captaincy General of Chile",
-          "area_km2": 999249.2239103373
+          "area_km2": 712310.0585530648
         },
         {
           "date": "1789",
@@ -23660,6 +24008,19 @@
       ]
     },
     {
+      "date": "1791-01-23",
+      "score_km2": 10829.439280123857,
+      "events": [
+        {
+          "date": "1791-01-23",
+          "type": "end",
+          "entity_id": "ohm:2809350",
+          "name": "Duchy of Milan",
+          "area_km2": 10829.439280123857
+        }
+      ]
+    },
+    {
       "date": "1791-12-26",
       "score_km2": 2638027.1281206394,
       "events": [
@@ -23789,19 +24150,6 @@
       ]
     },
     {
-      "date": "1793-01-23",
-      "score_km2": 14367057.031487718,
-      "events": [
-        {
-          "date": "1793-01-23",
-          "type": "start",
-          "entity_id": "ohm:2890609",
-          "name": "Russian Empire",
-          "area_km2": 14367057.031487718
-        }
-      ]
-    },
-    {
       "date": "1793-03-19",
       "score_km2": 6222.487963888549,
       "events": [
@@ -23831,6 +24179,19 @@
           "entity_id": "ohm:2748128",
           "name": "Poland-Lithuania",
           "area_km2": 358143.06684206385
+        }
+      ]
+    },
+    {
+      "date": "1793-07-23",
+      "score_km2": 551087.8661476815,
+      "events": [
+        {
+          "date": "1793-07-23",
+          "type": "end",
+          "entity_id": "ohm:2692511",
+          "name": "Poland-Lithuania",
+          "area_km2": 551087.8661476815
         }
       ]
     },
@@ -23926,6 +24287,19 @@
           "entity_id": "ohm:2922220",
           "name": "Company Raj",
           "area_km2": 483714.5488911484
+        }
+      ]
+    },
+    {
+      "date": "1795-01-18",
+      "score_km2": 40769.547756804364,
+      "events": [
+        {
+          "date": "1795-01-18",
+          "type": "end",
+          "entity_id": "ohm:2942108",
+          "name": "Republic of the Seven United Netherlands",
+          "area_km2": 40769.547756804364
         }
       ]
     },
@@ -24220,20 +24594,20 @@
     },
     {
       "date": "1797-05-15",
-      "score_km2": 17957.650753113776,
+      "score_km2": 33412.00865021201,
       "events": [
         {
           "date": "1797-05-15",
           "type": "end",
           "entity_id": "ohm:2799670",
           "name": "Republic of Venice",
-          "area_km2": 17957.650753113776
+          "area_km2": 33412.00865021201
         }
       ]
     },
     {
       "date": "1797-05-18",
-      "score_km2": 16479.653888411136,
+      "score_km2": 16580.421774689985,
       "events": [
         {
           "date": "1797-05-18",
@@ -24247,13 +24621,13 @@
           "type": "end",
           "entity_id": "ohm:2852206",
           "name": "Transpadane Republic",
-          "area_km2": 4.042356654069256
+          "area_km2": 104.81024293291898
         }
       ]
     },
     {
       "date": "1797-05-19",
-      "score_km2": 11142.681497340245,
+      "score_km2": 11329.931597048353,
       "events": [
         {
           "date": "1797-05-19",
@@ -24267,7 +24641,20 @@
           "type": "start",
           "entity_id": "ohm:2852205",
           "name": "Transpadane Republic",
-          "area_km2": 25.46319990717099
+          "area_km2": 212.71329961527886
+        }
+      ]
+    },
+    {
+      "date": "1797-06-13",
+      "score_km2": 6243.584322613962,
+      "events": [
+        {
+          "date": "1797-06-13",
+          "type": "end",
+          "entity_id": "ohm:2851381",
+          "name": "Republic of Genoa",
+          "area_km2": 6243.584322613962
         }
       ]
     },
@@ -24286,7 +24673,7 @@
     },
     {
       "date": "1797-06-28",
-      "score_km2": 11142.681497340245,
+      "score_km2": 11329.931597048353,
       "events": [
         {
           "date": "1797-06-28",
@@ -24300,20 +24687,7 @@
           "type": "end",
           "entity_id": "ohm:2852205",
           "name": "Transpadane Republic",
-          "area_km2": 25.46319990717099
-        }
-      ]
-    },
-    {
-      "date": "1797-10-10",
-      "score_km2": 7132.095866039087,
-      "events": [
-        {
-          "date": "1797-10-10",
-          "type": "start",
-          "entity_id": "ohm:2830615",
-          "name": "Free State of the Three Leagues",
-          "area_km2": 7132.095866039087
+          "area_km2": 212.71329961527886
         }
       ]
     },
@@ -24879,7 +25253,7 @@
     },
     {
       "date": "1802-01-26",
-      "score_km2": 94406.05512047,
+      "score_km2": 94425.31135436283,
       "events": [
         {
           "date": "1802-01-26",
@@ -24894,6 +25268,13 @@
           "entity_id": "ohm:2832650",
           "name": "Cisalpine Republic",
           "area_km2": 47135.77799779715
+        },
+        {
+          "date": "1802-01-26",
+          "type": "start",
+          "entity_id": "ohm:2832333",
+          "name": "Duchy of Parma and Piacenza",
+          "area_km2": 19.256233892825126
         }
       ]
     },
@@ -25430,19 +25811,6 @@
       ]
     },
     {
-      "date": "1805-12-15",
-      "score_km2": 269519.91854040127,
-      "events": [
-        {
-          "date": "1805-12-15",
-          "type": "end",
-          "entity_id": "ohm:2748627",
-          "name": "Kingdom of Prussia",
-          "area_km2": 269519.91854040127
-        }
-      ]
-    },
-    {
       "date": "1805-12-26",
       "score_km2": 638221.0685978823,
       "events": [
@@ -25471,7 +25839,7 @@
     },
     {
       "date": "1806",
-      "score_km2": 307014.2767303599,
+      "score_km2": 307777.498429166,
       "events": [
         {
           "date": "1806",
@@ -25493,6 +25861,13 @@
           "entity_id": "ohm:2692831",
           "name": "Louisiana Disputed Territory",
           "area_km2": 20624.485608118026
+        },
+        {
+          "date": "1806",
+          "type": "start",
+          "entity_id": "ohm:2661274",
+          "name": "Principality Isenburg",
+          "area_km2": 763.2216988060585
         },
         {
           "date": "1806",
@@ -25565,7 +25940,7 @@
     },
     {
       "date": "1806-08-06",
-      "score_km2": 640363.2587602644,
+      "score_km2": 641300.828153578,
       "events": [
         {
           "date": "1806-08-06",
@@ -25643,6 +26018,13 @@
           "entity_id": "ohm:2830673",
           "name": "Principality of Schwarzburg-Rudolstadt",
           "area_km2": 1067.512684403602
+        },
+        {
+          "date": "1806-08-06",
+          "type": "start",
+          "entity_id": "ohm:2830676",
+          "name": "Principality of Schwarzburg-Sondershausen",
+          "area_km2": 937.5693933136138
         },
         {
           "date": "1806-08-06",
@@ -25764,7 +26146,7 @@
     },
     {
       "date": "1806-12-20",
-      "score_km2": 38866.99092473458,
+      "score_km2": 76104.93171701807,
       "events": [
         {
           "date": "1806-12-20",
@@ -25772,6 +26154,13 @@
           "entity_id": "ohm:2808058",
           "name": "Electorate of Saxony",
           "area_km2": 38866.99092473458
+        },
+        {
+          "date": "1806-12-20",
+          "type": "start",
+          "entity_id": "ohm:2808061",
+          "name": "Kingdom of Saxony",
+          "area_km2": 37237.940792283494
         }
       ]
     },
@@ -25824,21 +26213,28 @@
     },
     {
       "date": "1807-07-09",
-      "score_km2": 162871.18604566614,
+      "score_km2": 1488.438431773975,
       "events": [
-        {
-          "date": "1807-07-09",
-          "type": "start",
-          "entity_id": "ohm:2693944",
-          "name": "Kingdom of Prussia",
-          "area_km2": 161382.74761389216
-        },
         {
           "date": "1807-07-09",
           "type": "start",
           "entity_id": "ohm:2855709",
           "name": "Free City of Danzig",
           "area_km2": 1488.438431773975
+        },
+        {
+          "date": "1807-07-09",
+          "type": "end",
+          "entity_id": "ohm:2835457",
+          "name": "Kingdom of Prussia",
+          "area_km2": 350130.30781958374
+        },
+        {
+          "date": "1807-07-09",
+          "type": "start",
+          "entity_id": "ohm:2693944",
+          "name": "Kingdom of Prussia",
+          "area_km2": 161382.74761389216
         },
         {
           "date": "1807-07-09",
@@ -25853,6 +26249,20 @@
           "entity_id": "ohm:2810047",
           "name": "Kingdom of Holland",
           "area_km2": 39578.038178583214
+        },
+        {
+          "date": "1807-07-09",
+          "type": "start",
+          "entity_id": "ohm:2808060",
+          "name": "Kingdom of Saxony",
+          "area_km2": 38028.85346048502
+        },
+        {
+          "date": "1807-07-09",
+          "type": "end",
+          "entity_id": "ohm:2808061",
+          "name": "Kingdom of Saxony",
+          "area_km2": 37237.940792283494
         },
         {
           "date": "1807-07-09",
@@ -26060,110 +26470,6 @@
       ]
     },
     {
-      "date": "1809-10-14",
-      "score_km2": 38487.0821666476,
-      "events": [
-        {
-          "date": "1809-10-14",
-          "type": "start",
-          "entity_id": "ohm:2808059",
-          "name": "Kingdom of Saxony",
-          "area_km2": 38284.71573141672
-        },
-        {
-          "date": "1809-10-14",
-          "type": "start",
-          "entity_id": "ohm:2830677",
-          "name": "Principality of Schwarzburg-Sondershausen",
-          "area_km2": 202.36643523087923
-        },
-        {
-          "date": "1809-10-14",
-          "type": "start",
-          "entity_id": "ohm:2746528",
-          "name": "Russian Empire",
-          "area_km2": 14969277.26706059
-        },
-        {
-          "date": "1809-10-14",
-          "type": "end",
-          "entity_id": "ohm:2956696",
-          "name": "Russian Empire",
-          "area_km2": 14961791.511240343
-        },
-        {
-          "date": "1809-10-14",
-          "type": "start",
-          "entity_id": "ohm:2696589",
-          "name": "French Empire",
-          "area_km2": 698450.8128259802
-        },
-        {
-          "date": "1809-10-14",
-          "type": "end",
-          "entity_id": "ohm:2831261",
-          "name": "Austrian Empire",
-          "area_km2": 638032.4330633617
-        },
-        {
-          "date": "1809-10-14",
-          "type": "end",
-          "entity_id": "ohm:2810164",
-          "name": "French Empire",
-          "area_km2": 630882.536371824
-        },
-        {
-          "date": "1809-10-14",
-          "type": "start",
-          "entity_id": "ohm:2806826",
-          "name": "Austrian Empire",
-          "area_km2": 523765.58760222833
-        },
-        {
-          "date": "1809-10-14",
-          "type": "start",
-          "entity_id": "ohm:2692577",
-          "name": "Duchy of Warsaw",
-          "area_km2": 163156.46351687983
-        },
-        {
-          "date": "1809-10-14",
-          "type": "end",
-          "entity_id": "ohm:2696464",
-          "name": "Duchy of Warsaw",
-          "area_km2": 106375.39119508618
-        },
-        {
-          "date": "1809-10-14",
-          "type": "start",
-          "entity_id": "ohm:2832596",
-          "name": "Kingdom of Italy",
-          "area_km2": 87621.99743890835
-        },
-        {
-          "date": "1809-10-14",
-          "type": "end",
-          "entity_id": "ohm:2832341",
-          "name": "Kingdom of Italy",
-          "area_km2": 52967.58656957561
-        },
-        {
-          "date": "1809-10-14",
-          "type": "end",
-          "entity_id": "ohm:2830673",
-          "name": "Principality of Schwarzburg-Rudolstadt",
-          "area_km2": 1067.512684403602
-        },
-        {
-          "date": "1809-10-14",
-          "type": "start",
-          "entity_id": "ohm:2831863",
-          "name": "Principality of Schwarzburg-Rudolstadt",
-          "area_km2": 919.7609991627776
-        }
-      ]
-    },
-    {
       "date": "1810",
       "score_km2": 1247092.8337394688,
       "events": [
@@ -26227,6 +26533,26 @@
           "entity_id": "ohm:2861177",
           "name": "Colony of Guadelupe",
           "area_km2": 4160.657765031585
+        }
+      ]
+    },
+    {
+      "date": "1810-05-25",
+      "score_km2": 8753608.563412093,
+      "events": [
+        {
+          "date": "1810-05-25",
+          "type": "start",
+          "entity_id": "ohm:2848637",
+          "name": "United Provinces of the R\u00edo de la Plata",
+          "area_km2": 4600403.392678378
+        },
+        {
+          "date": "1810-05-25",
+          "type": "end",
+          "entity_id": "ohm:2875952",
+          "name": "Viceroyalty of the R\u00edo de la Plata",
+          "area_km2": 4153205.170733715
         }
       ]
     },
@@ -26313,6 +26639,33 @@
       ]
     },
     {
+      "date": "1810-08-31",
+      "score_km2": 146367.67485717608,
+      "events": [
+        {
+          "date": "1810-08-31",
+          "type": "start",
+          "entity_id": "ohm:2848261",
+          "name": "British occupation of the Spice Islands",
+          "area_km2": 146367.67485717608
+        },
+        {
+          "date": "1810-08-31",
+          "type": "end",
+          "entity_id": "ohm:2801147",
+          "name": "Dutch East Indies",
+          "area_km2": 1341323.0469305657
+        },
+        {
+          "date": "1810-08-31",
+          "type": "start",
+          "entity_id": "ohm:2848263",
+          "name": "Dutch East Indies",
+          "area_km2": 1194588.7317453756
+        }
+      ]
+    },
+    {
       "date": "1810-09-01",
       "score_km2": 35759.286073306714,
       "events": [
@@ -26327,8 +26680,15 @@
     },
     {
       "date": "1810-09-18",
-      "score_km2": 5233578.833159953,
+      "score_km2": 7607276.544030188,
       "events": [
+        {
+          "date": "1810-09-18",
+          "type": "end",
+          "entity_id": "ohm:2875951",
+          "name": "Viceroyalty of Peru",
+          "area_km2": 3440959.053353951
+        },
         {
           "date": "1810-09-18",
           "type": "start",
@@ -26338,17 +26698,17 @@
         },
         {
           "date": "1810-09-18",
-          "type": "end",
-          "entity_id": "ohm:2875951",
-          "name": "Viceroyalty of Peru",
-          "area_km2": 2102315.7829412757
+          "type": "start",
+          "entity_id": "ohm:2848838",
+          "name": "Kingdom of Chile",
+          "area_km2": 1328881.8128898598
         },
         {
           "date": "1810-09-18",
           "type": "end",
           "entity_id": "ohm:2848837",
           "name": "Captaincy General of Chile",
-          "area_km2": 999249.2239103373
+          "area_km2": 712310.0585530648
         },
         {
           "date": "1810-09-18",
@@ -26356,13 +26716,6 @@
           "entity_id": "ohm:2861460",
           "name": "Governorate of Chiloe",
           "area_km2": 15157.916760387432
-        },
-        {
-          "date": "1810-09-18",
-          "type": "start",
-          "entity_id": "ohm:2848838",
-          "name": "Kingdom of Chile",
-          "area_km2": 6888.207075028612
         }
       ]
     },
@@ -26481,7 +26834,7 @@
     },
     {
       "date": "1811-05-14",
-      "score_km2": 714536.4398621314,
+      "score_km2": 688590.0077590361,
       "events": [
         {
           "date": "1811-05-14",
@@ -26492,23 +26845,30 @@
         },
         {
           "date": "1811-05-14",
+          "type": "end",
+          "entity_id": "ohm:2848637",
+          "name": "United Provinces of the R\u00edo de la Plata",
+          "area_km2": 4600403.392678378
+        },
+        {
+          "date": "1811-05-14",
           "type": "start",
           "entity_id": "ohm:2848683",
           "name": "United Provinces of the R\u00edo de la Plata",
-          "area_km2": 25946.43210309519
+          "area_km2": 4373918.636882672
         }
       ]
     },
     {
       "date": "1811-07-05",
-      "score_km2": 4243.224159005402,
+      "score_km2": 354417.09399636096,
       "events": [
         {
           "date": "1811-07-05",
           "type": "start",
           "entity_id": "ohm:2842582",
           "name": "Confederation of Venezuela",
-          "area_km2": 4243.224159005402
+          "area_km2": 354417.09399636096
         },
         {
           "date": "1811-07-05",
@@ -26582,14 +26942,14 @@
     },
     {
       "date": "1812-07-25",
-      "score_km2": 4243.224159005402,
+      "score_km2": 354417.09399636096,
       "events": [
         {
           "date": "1812-07-25",
           "type": "end",
           "entity_id": "ohm:2842582",
           "name": "Confederation of Venezuela",
-          "area_km2": 4243.224159005402
+          "area_km2": 354417.09399636096
         },
         {
           "date": "1812-07-25",
@@ -26808,7 +27168,7 @@
     },
     {
       "date": "1814-04-11",
-      "score_km2": 88416.25796621488,
+      "score_km2": 88435.5142001077,
       "events": [
         {
           "date": "1814-04-11",
@@ -26829,7 +27189,7 @@
           "type": "start",
           "entity_id": "ohm:2696938",
           "name": "Duchy of Parma and Piacenza",
-          "area_km2": 133.3164921421758
+          "area_km2": 152.57272603500093
         }
       ]
     },
@@ -26848,7 +27208,7 @@
     },
     {
       "date": "1814-05-30",
-      "score_km2": 568515.8730502501,
+      "score_km2": 568565.2708579468,
       "events": [
         {
           "date": "1814-05-30",
@@ -26884,6 +27244,13 @@
           "entity_id": "ohm:2801184",
           "name": "British Protectorate of Malta",
           "area_km2": 935.388458936013
+        },
+        {
+          "date": "1814-05-30",
+          "type": "start",
+          "entity_id": "ohm:2832340",
+          "name": "Duchy of Massa and Carrara",
+          "area_km2": 49.39780769681511
         }
       ]
     },
@@ -26904,6 +27271,19 @@
           "entity_id": "ohm:2748491",
           "name": "Principality of Neuch\u00e2tel",
           "area_km2": 792.5733955636272
+        }
+      ]
+    },
+    {
+      "date": "1814-07-14",
+      "score_km2": 4720.145318634774,
+      "events": [
+        {
+          "date": "1814-07-14",
+          "type": "start",
+          "entity_id": "ohm:2747005",
+          "name": "Duchy of Modena and Reggio",
+          "area_km2": 4720.145318634774
         }
       ]
     },
@@ -26929,7 +27309,7 @@
     },
     {
       "date": "1814-08-13",
-      "score_km2": 512833.239801602,
+      "score_km2": 659200.9146587781,
       "events": [
         {
           "date": "1814-08-13",
@@ -26937,6 +27317,13 @@
           "entity_id": "ohm:2691739",
           "name": "Cape Colony",
           "area_km2": 512833.239801602
+        },
+        {
+          "date": "1814-08-13",
+          "type": "end",
+          "entity_id": "ohm:2848261",
+          "name": "British occupation of the Spice Islands",
+          "area_km2": 146367.67485717608
         },
         {
           "date": "1814-08-13",
@@ -26956,8 +27343,15 @@
     },
     {
       "date": "1814-10-02",
-      "score_km2": 5218420.916399566,
+      "score_km2": 7592118.6272698,
       "events": [
+        {
+          "date": "1814-10-02",
+          "type": "start",
+          "entity_id": "ohm:2850563",
+          "name": "Viceroyalty of Peru",
+          "area_km2": 3440959.053353951
+        },
         {
           "date": "1814-10-02",
           "type": "end",
@@ -26967,24 +27361,17 @@
         },
         {
           "date": "1814-10-02",
-          "type": "start",
-          "entity_id": "ohm:2850563",
-          "name": "Viceroyalty of Peru",
-          "area_km2": 2102315.7829412757
+          "type": "end",
+          "entity_id": "ohm:2848838",
+          "name": "Kingdom of Chile",
+          "area_km2": 1328881.8128898598
         },
         {
           "date": "1814-10-02",
           "type": "start",
           "entity_id": "ohm:2848839",
           "name": "Captaincy General of Chile",
-          "area_km2": 999249.2239103373
-        },
-        {
-          "date": "1814-10-02",
-          "type": "end",
-          "entity_id": "ohm:2848838",
-          "name": "Kingdom of Chile",
-          "area_km2": 6888.207075028612
+          "area_km2": 712310.0585530648
         }
       ]
     },
@@ -27003,7 +27390,7 @@
     },
     {
       "date": "1815",
-      "score_km2": 1166.7935097921604,
+      "score_km2": 1930.015208598219,
       "events": [
         {
           "date": "1815",
@@ -27011,6 +27398,13 @@
           "entity_id": "ohm:2923778",
           "name": "Kahlur State",
           "area_km2": 1166.7935097921604
+        },
+        {
+          "date": "1815",
+          "type": "end",
+          "entity_id": "ohm:2661274",
+          "name": "Principality Isenburg",
+          "area_km2": 763.2216988060585
         },
         {
           "date": "1815",
@@ -27071,8 +27465,15 @@
     },
     {
       "date": "1815-03-20",
-      "score_km2": 561118.6608131924,
+      "score_km2": 1124015.3020432296,
       "events": [
+        {
+          "date": "1815-03-20",
+          "type": "start",
+          "entity_id": "ohm:2961059",
+          "name": "French Empire",
+          "area_km2": 562896.6412300372
+        },
         {
           "date": "1815-03-20",
           "type": "end",
@@ -27124,8 +27525,15 @@
     },
     {
       "date": "1815-06-09",
-      "score_km2": 932912.2727469534,
+      "score_km2": 1495920.1829527456,
       "events": [
+        {
+          "date": "1815-06-09",
+          "type": "end",
+          "entity_id": "ohm:2961059",
+          "name": "French Empire",
+          "area_km2": 562896.6412300372
+        },
         {
           "date": "1815-06-09",
           "type": "start",
@@ -27187,7 +27595,7 @@
           "type": "start",
           "entity_id": "ohm:2696937",
           "name": "Duchy of Lucca",
-          "area_km2": 1048.3855564741398
+          "area_km2": 1159.6545322292438
         },
         {
           "date": "1815-06-09",
@@ -27278,7 +27686,7 @@
           "type": "start",
           "entity_id": "ohm:2852041",
           "name": "Kingdom of Sardinia",
-          "area_km2": 29514.307859686527
+          "area_km2": 29533.564093579353
         },
         {
           "date": "1815-06-09",
@@ -27373,14 +27781,14 @@
           "type": "end",
           "entity_id": "ohm:2848683",
           "name": "United Provinces of the R\u00edo de la Plata",
-          "area_km2": 25946.43210309519
+          "area_km2": 4373918.636882672
         },
         {
           "date": "1815-06-29",
           "type": "start",
           "entity_id": "ohm:2848682",
           "name": "United Provinces of the R\u00edo de la Plata",
-          "area_km2": 25946.43210309519
+          "area_km2": 3797510.0519063943
         }
       ]
     },
@@ -27574,14 +27982,14 @@
           "type": "start",
           "entity_id": "ohm:2835578",
           "name": "Kingdom of Sardinia",
-          "area_km2": 29514.307859686527
+          "area_km2": 29533.564093579353
         },
         {
           "date": "1816-03-16",
           "type": "end",
           "entity_id": "ohm:2852041",
           "name": "Kingdom of Sardinia",
-          "area_km2": 29514.307859686527
+          "area_km2": 29533.564093579353
         }
       ]
     },
@@ -27667,14 +28075,14 @@
     },
     {
       "date": "1817-02-12",
-      "score_km2": 5214605.532383021,
+      "score_km2": 6492671.168186728,
       "events": [
         {
           "date": "1817-02-12",
           "type": "end",
           "entity_id": "ohm:2850563",
           "name": "Viceroyalty of Peru",
-          "area_km2": 2102315.7829412757
+          "area_km2": 3440959.053353951
         },
         {
           "date": "1817-02-12",
@@ -27688,14 +28096,14 @@
           "type": "end",
           "entity_id": "ohm:2848839",
           "name": "Captaincy General of Chile",
-          "area_km2": 999249.2239103373
+          "area_km2": 712310.0585530648
         },
         {
           "date": "1817-02-12",
           "type": "start",
           "entity_id": "ohm:2848840",
           "name": "Chile",
-          "area_km2": 32042.934667198497
+          "area_km2": 258404.46541550342
         }
       ]
     },
@@ -27757,19 +28165,6 @@
           "entity_id": "ohm:2807435",
           "name": "Oldenburg",
           "area_km2": 5217.9148797554
-        }
-      ]
-    },
-    {
-      "date": "1819",
-      "score_km2": 1324734.741723365,
-      "events": [
-        {
-          "date": "1819",
-          "type": "end",
-          "entity_id": "ohm:2848335",
-          "name": "Company Raj",
-          "area_km2": 1324734.741723365
         }
       ]
     },
@@ -27967,17 +28362,17 @@
         },
         {
           "date": "1820-02-23",
-          "type": "end",
-          "entity_id": "ohm:2848682",
-          "name": "United Provinces of the R\u00edo de la Plata",
-          "area_km2": 25946.43210309519
-        },
-        {
-          "date": "1820-02-23",
           "type": "start",
           "entity_id": "ohm:2848681",
           "name": "United Provinces of the R\u00edo de la Plata",
-          "area_km2": 25946.43210309519
+          "area_km2": 3865053.5581661905
+        },
+        {
+          "date": "1820-02-23",
+          "type": "end",
+          "entity_id": "ohm:2848682",
+          "name": "United Provinces of the R\u00edo de la Plata",
+          "area_km2": 3797510.0519063943
         }
       ]
     },
@@ -27994,17 +28389,17 @@
         },
         {
           "date": "1820-09-18",
-          "type": "start",
-          "entity_id": "ohm:2907172",
-          "name": "United Provinces of the R\u00edo de la Plata",
-          "area_km2": 25946.43210309519
-        },
-        {
-          "date": "1820-09-18",
           "type": "end",
           "entity_id": "ohm:2848681",
           "name": "United Provinces of the R\u00edo de la Plata",
-          "area_km2": 25946.43210309519
+          "area_km2": 3865053.5581661905
+        },
+        {
+          "date": "1820-09-18",
+          "type": "start",
+          "entity_id": "ohm:2907172",
+          "name": "United Provinces of the R\u00edo de la Plata",
+          "area_km2": 3583731.9797206274
         }
       ]
     },
@@ -28166,14 +28561,14 @@
           "type": "start",
           "entity_id": "ohm:2848680",
           "name": "United Provinces of the R\u00edo de la Plata",
-          "area_km2": 25946.43210309519
+          "area_km2": 3781465.1414000266
         },
         {
           "date": "1821-07-10",
           "type": "end",
           "entity_id": "ohm:2907172",
           "name": "United Provinces of the R\u00edo de la Plata",
-          "area_km2": 25946.43210309519
+          "area_km2": 3583731.9797206274
         }
       ]
     },
@@ -28247,14 +28642,14 @@
           "type": "start",
           "entity_id": "ohm:2907171",
           "name": "United Provinces of the R\u00edo de la Plata",
-          "area_km2": 25946.43210309519
+          "area_km2": 4062786.7198455897
         },
         {
           "date": "1821-08-29",
           "type": "end",
           "entity_id": "ohm:2848680",
           "name": "United Provinces of the R\u00edo de la Plata",
-          "area_km2": 25946.43210309519
+          "area_km2": 3781465.1414000266
         }
       ]
     },
@@ -28734,17 +29129,17 @@
         },
         {
           "date": "1824-02-19",
-          "type": "start",
-          "entity_id": "ohm:2907170",
-          "name": "United Provinces of the R\u00edo de la Plata",
-          "area_km2": 25946.43210309519
-        },
-        {
-          "date": "1824-02-19",
           "type": "end",
           "entity_id": "ohm:2907171",
           "name": "United Provinces of the R\u00edo de la Plata",
-          "area_km2": 25946.43210309519
+          "area_km2": 4062786.7198455897
+        },
+        {
+          "date": "1824-02-19",
+          "type": "start",
+          "entity_id": "ohm:2907170",
+          "name": "United Provinces of the R\u00edo de la Plata",
+          "area_km2": 3781465.1414000266
         }
       ]
     },
@@ -28789,6 +29184,13 @@
         {
           "date": "1825-08-06",
           "type": "end",
+          "entity_id": "ohm:2907170",
+          "name": "United Provinces of the R\u00edo de la Plata",
+          "area_km2": 3781465.1414000266
+        },
+        {
+          "date": "1825-08-06",
+          "type": "end",
           "entity_id": "ohm:2848864",
           "name": "Peru",
           "area_km2": 2064055.436565669
@@ -28796,23 +29198,16 @@
         {
           "date": "1825-08-06",
           "type": "start",
-          "entity_id": "ohm:2848869",
-          "name": "Peru",
-          "area_km2": 1616857.2146210058
+          "entity_id": "ohm:2848679",
+          "name": "United Provinces of the R\u00edo de la Plata",
+          "area_km2": 1768338.9460074808
         },
         {
           "date": "1825-08-06",
           "type": "start",
-          "entity_id": "ohm:2848679",
-          "name": "United Provinces of the R\u00edo de la Plata",
-          "area_km2": 25946.43210309519
-        },
-        {
-          "date": "1825-08-06",
-          "type": "end",
-          "entity_id": "ohm:2907170",
-          "name": "United Provinces of the R\u00edo de la Plata",
-          "area_km2": 25946.43210309519
+          "entity_id": "ohm:2848869",
+          "name": "Peru",
+          "area_km2": 1616857.2146210058
         }
       ]
     },
@@ -28829,17 +29224,17 @@
         },
         {
           "date": "1825-11-25",
-          "type": "end",
-          "entity_id": "ohm:2848679",
-          "name": "United Provinces of the R\u00edo de la Plata",
-          "area_km2": 25946.43210309519
-        },
-        {
-          "date": "1825-11-25",
           "type": "start",
           "entity_id": "ohm:2907169",
           "name": "United Provinces of the R\u00edo de la Plata",
-          "area_km2": 25946.43210309519
+          "area_km2": 2001648.2202410086
+        },
+        {
+          "date": "1825-11-25",
+          "type": "end",
+          "entity_id": "ohm:2848679",
+          "name": "United Provinces of the R\u00edo de la Plata",
+          "area_km2": 1768338.9460074808
         }
       ]
     },
@@ -28886,21 +29281,28 @@
           "type": "start",
           "entity_id": "ohm:2848841",
           "name": "Chile",
-          "area_km2": 47200.85142758593
+          "area_km2": 273562.38217589085
         },
         {
           "date": "1826-01-18",
           "type": "end",
           "entity_id": "ohm:2848840",
           "name": "Chile",
-          "area_km2": 32042.934667198497
+          "area_km2": 258404.46541550342
         }
       ]
     },
     {
       "date": "1826-11-12",
-      "score_km2": 4679.018537841325,
+      "score_km2": 8297.644059106024,
       "events": [
+        {
+          "date": "1826-11-12",
+          "type": "start",
+          "entity_id": "ohm:2747274",
+          "name": "Saxe-Weimar-Eisenach",
+          "area_km2": 3618.6255212646993
+        },
         {
           "date": "1826-11-12",
           "type": "start",
@@ -28926,28 +29328,28 @@
     },
     {
       "date": "1828-08-28",
-      "score_km2": 341686.8345213066,
+      "score_km2": 4293090.410797133,
       "events": [
-        {
-          "date": "1828-08-28",
-          "type": "start",
-          "entity_id": "ohm:2848988",
-          "name": "Uruguay",
-          "area_km2": 289793.9703151162
-        },
         {
           "date": "1828-08-28",
           "type": "start",
           "entity_id": "ohm:2848678",
           "name": "United Provinces of the R\u00edo de la Plata 1828-1831",
-          "area_km2": 25946.43210309519
+          "area_km2": 2001648.2202410086
         },
         {
           "date": "1828-08-28",
           "type": "end",
           "entity_id": "ohm:2907169",
           "name": "United Provinces of the R\u00edo de la Plata",
-          "area_km2": 25946.43210309519
+          "area_km2": 2001648.2202410086
+        },
+        {
+          "date": "1828-08-28",
+          "type": "start",
+          "entity_id": "ohm:2848988",
+          "name": "Uruguay",
+          "area_km2": 289793.9703151162
         },
         {
           "date": "1828-08-28",
@@ -29188,14 +29590,21 @@
     },
     {
       "date": "1831-01-04",
-      "score_km2": 25946.43210309519,
+      "score_km2": 4136948.6313766316,
       "events": [
+        {
+          "date": "1831-01-04",
+          "type": "start",
+          "entity_id": "ohm:2848676",
+          "name": "Argentine Confederation",
+          "area_km2": 2135300.411135623
+        },
         {
           "date": "1831-01-04",
           "type": "end",
           "entity_id": "ohm:2848678",
           "name": "United Provinces of the R\u00edo de la Plata 1828-1831",
-          "area_km2": 25946.43210309519
+          "area_km2": 2001648.2202410086
         }
       ]
     },
@@ -29275,15 +29684,8 @@
     },
     {
       "date": "1832",
-      "score_km2": 3540515.708323121,
+      "score_km2": 343819.86025375675,
       "events": [
-        {
-          "date": "1832",
-          "type": "start",
-          "entity_id": "ohm:2848328",
-          "name": "Company Raj",
-          "area_km2": 3196695.848069364
-        },
         {
           "date": "1832",
           "type": "end",
@@ -29297,6 +29699,20 @@
           "entity_id": "ohm:2865810",
           "name": "Sultanate of Maore",
           "area_km2": 1633.8557275900018
+        },
+        {
+          "date": "1832",
+          "type": "start",
+          "entity_id": "ohm:2848328",
+          "name": "Company Raj",
+          "area_km2": 3196695.848069364
+        },
+        {
+          "date": "1832",
+          "type": "end",
+          "entity_id": "ohm:2848228",
+          "name": "Company Raj",
+          "area_km2": 2801885.666171176
         },
         {
           "date": "1832",
@@ -30656,28 +31072,14 @@
     },
     {
       "date": "1847-12-17",
-      "score_km2": 6615.201846178616,
+      "score_km2": 1159.6545322292438,
       "events": [
-        {
-          "date": "1847-12-17",
-          "type": "end",
-          "entity_id": "ohm:2800111",
-          "name": "Duchy of Modena and Reggio",
-          "area_km2": 5433.4997975623
-        },
         {
           "date": "1847-12-17",
           "type": "end",
           "entity_id": "ohm:2696937",
           "name": "Duchy of Lucca",
-          "area_km2": 1048.3855564741398
-        },
-        {
-          "date": "1847-12-17",
-          "type": "end",
-          "entity_id": "ohm:2696938",
-          "name": "Duchy of Parma and Piacenza",
-          "area_km2": 133.3164921421758
+          "area_km2": 1159.6545322292438
         },
         {
           "date": "1847-12-17",
@@ -30692,6 +31094,34 @@
           "entity_id": "ohm:2696931",
           "name": "Grand Duchy of Tuscany",
           "area_km2": 22901.49103919472
+        },
+        {
+          "date": "1847-12-17",
+          "type": "start",
+          "entity_id": "ohm:2799902",
+          "name": "Duchy of Modena and Reggio",
+          "area_km2": 6236.5372365265475
+        },
+        {
+          "date": "1847-12-17",
+          "type": "end",
+          "entity_id": "ohm:2800111",
+          "name": "Duchy of Modena and Reggio",
+          "area_km2": 5433.4997975623
+        },
+        {
+          "date": "1847-12-17",
+          "type": "end",
+          "entity_id": "ohm:2696938",
+          "name": "Duchy of Parma and Piacenza",
+          "area_km2": 152.57272603500093
+        },
+        {
+          "date": "1847-12-17",
+          "type": "start",
+          "entity_id": "ohm:2799901",
+          "name": "Duchy of Parma and Piacenza",
+          "area_km2": 19.256233892825126
         }
       ]
     },
@@ -31086,7 +31516,7 @@
     },
     {
       "date": "1850",
-      "score_km2": 620655.17898709,
+      "score_km2": 614405.0291451162,
       "events": [
         {
           "date": "1850",
@@ -31094,13 +31524,6 @@
           "entity_id": "ohm:2958072",
           "name": "Turkmen Tribes",
           "area_km2": 614405.0291451162
-        },
-        {
-          "date": "1850",
-          "type": "start",
-          "entity_id": "ohm:2696939",
-          "name": "Duchy of Modena and Reggio",
-          "area_km2": 6250.149841973804
         },
         {
           "date": "1850",
@@ -31129,6 +31552,20 @@
           "entity_id": "ohm:2694606",
           "name": "Kingdom of Prussia",
           "area_km2": 285895.3049125333
+        },
+        {
+          "date": "1850",
+          "type": "start",
+          "entity_id": "ohm:2696939",
+          "name": "Duchy of Modena and Reggio",
+          "area_km2": 6250.149841973804
+        },
+        {
+          "date": "1850",
+          "type": "end",
+          "entity_id": "ohm:2799902",
+          "name": "Duchy of Modena and Reggio",
+          "area_km2": 6236.5372365265475
         }
       ]
     },
@@ -31337,6 +31774,20 @@
           "entity_id": "ohm:2848674",
           "name": "State of Buenos Aires",
           "area_km2": 317932.70357715106
+        },
+        {
+          "date": "1852-09-11",
+          "type": "end",
+          "entity_id": "ohm:2848676",
+          "name": "Argentine Confederation",
+          "area_km2": 2135300.411135623
+        },
+        {
+          "date": "1852-09-11",
+          "type": "start",
+          "entity_id": "ohm:2848677",
+          "name": "Argentine Confederation",
+          "area_km2": 1817367.7075584722
         }
       ]
     },
@@ -31821,33 +32272,33 @@
     },
     {
       "date": "1859-07-12",
-      "score_km2": 29514.307859686527,
+      "score_km2": 29533.564093579353,
       "events": [
         {
           "date": "1859-07-12",
           "type": "start",
           "entity_id": "ohm:2850444",
           "name": "Kingdom of Sardinia",
-          "area_km2": 29514.307859686527
+          "area_km2": 29533.564093579353
         }
       ]
     },
     {
       "date": "1859-10-10",
-      "score_km2": 29514.307859686527,
+      "score_km2": 29533.564093579353,
       "events": [
         {
           "date": "1859-10-10",
           "type": "end",
           "entity_id": "ohm:2687432",
           "name": "Kingdom of Sardinia",
-          "area_km2": 29514.307859686527
+          "area_km2": 29533.564093579353
         }
       ]
     },
     {
       "date": "1859-12-08",
-      "score_km2": 23932.22207910602,
+      "score_km2": 24489.86469376611,
       "events": [
         {
           "date": "1859-12-08",
@@ -31861,7 +32312,7 @@
           "type": "start",
           "entity_id": "ohm:2850447",
           "name": "United Provinces of Central Italy",
-          "area_km2": 151.04445743203746
+          "area_km2": 708.6870720921291
         },
         {
           "date": "1859-12-08",
@@ -32059,6 +32510,20 @@
         },
         {
           "date": "1861",
+          "type": "start",
+          "entity_id": "ohm:2941255",
+          "name": "Chile",
+          "area_km2": 294506.3601496054
+        },
+        {
+          "date": "1861",
+          "type": "end",
+          "entity_id": "ohm:2941239",
+          "name": "Chile",
+          "area_km2": 271863.662487996
+        },
+        {
+          "date": "1861",
           "type": "end",
           "entity_id": "ohm:2961071",
           "name": "Sultanate of Brunei",
@@ -32073,13 +32538,6 @@
         },
         {
           "date": "1861",
-          "type": "end",
-          "entity_id": "ohm:2941239",
-          "name": "Chile",
-          "area_km2": 45502.13173969105
-        },
-        {
-          "date": "1861",
           "type": "start",
           "entity_id": "ohm:2961070",
           "name": "Sultanate of Brunei",
@@ -32091,13 +32549,6 @@
           "entity_id": "ohm:2961079",
           "name": "Raj of Sarawak",
           "area_km2": 21087.386512107052
-        },
-        {
-          "date": "1861",
-          "type": "start",
-          "entity_id": "ohm:2941255",
-          "name": "Chile",
-          "area_km2": 644.9640607540865
         }
       ]
     },
@@ -32412,21 +32863,28 @@
     },
     {
       "date": "1861-12-12",
-      "score_km2": 343879.1356802462,
+      "score_km2": 4296547.254374342,
       "events": [
+        {
+          "date": "1861-12-12",
+          "type": "start",
+          "entity_id": "ohm:2848675",
+          "name": "Argentina",
+          "area_km2": 2161246.8432387183
+        },
+        {
+          "date": "1861-12-12",
+          "type": "end",
+          "entity_id": "ohm:2848677",
+          "name": "Argentine Confederation",
+          "area_km2": 1817367.7075584722
+        },
         {
           "date": "1861-12-12",
           "type": "end",
           "entity_id": "ohm:2848674",
           "name": "State of Buenos Aires",
           "area_km2": 317932.70357715106
-        },
-        {
-          "date": "1861-12-12",
-          "type": "start",
-          "entity_id": "ohm:2848675",
-          "name": "Argentina",
-          "area_km2": 25946.43210309519
         }
       ]
     },
@@ -33127,7 +33585,7 @@
     },
     {
       "date": "1867-07-01",
-      "score_km2": 3536535.2771906704,
+      "score_km2": 3540153.902711935,
       "events": [
         {
           "date": "1867-07-01",
@@ -33205,6 +33663,13 @@
           "entity_id": "ohm:2690436",
           "name": "Hesse",
           "area_km2": 4348.471509191845
+        },
+        {
+          "date": "1867-07-01",
+          "type": "end",
+          "entity_id": "ohm:2747274",
+          "name": "Saxe-Weimar-Eisenach",
+          "area_km2": 3618.6255212646993
         },
         {
           "date": "1867-07-01",
@@ -33756,7 +34221,7 @@
     },
     {
       "date": "1871-07-20",
-      "score_km2": 989043.1356325512,
+      "score_km2": 989043.1429030234,
       "events": [
         {
           "date": "1871-07-20",
@@ -33764,6 +34229,13 @@
           "entity_id": "ohm:2831210",
           "name": "Colony of British Columbia",
           "area_km2": 989043.1356325512
+        },
+        {
+          "date": "1871-07-20",
+          "type": "start",
+          "entity_id": "ohm:2693581",
+          "name": "Canada",
+          "area_km2": 0.007270472261607647
         },
         {
           "date": "1871-07-20",
@@ -35352,14 +35824,14 @@
           "type": "end",
           "entity_id": "ohm:2848696",
           "name": "Argentina",
-          "area_km2": 46884.62441475635
+          "area_km2": 2763770.277650146
         },
         {
           "date": "1889-11-15",
           "type": "start",
           "entity_id": "ohm:2860729",
           "name": "Argentina",
-          "area_km2": 20938.19231166115
+          "area_km2": 2737823.8455470507
         }
       ]
     },
@@ -35775,6 +36247,20 @@
         },
         {
           "date": "1893",
+          "type": "start",
+          "entity_id": "ohm:2943069",
+          "name": "Argentina",
+          "area_km2": 2766892.1327711176
+        },
+        {
+          "date": "1893",
+          "type": "end",
+          "entity_id": "ohm:2860729",
+          "name": "Argentina",
+          "area_km2": 2737823.8455470507
+        },
+        {
+          "date": "1893",
           "type": "end",
           "entity_id": "ohm:2848689",
           "name": "Bolivia",
@@ -35814,20 +36300,6 @@
           "entity_id": "ohm:2846242",
           "name": "British Western Pacific Territories",
           "area_km2": 57209.89123303646
-        },
-        {
-          "date": "1893",
-          "type": "start",
-          "entity_id": "ohm:2943069",
-          "name": "Argentina",
-          "area_km2": 46884.62441475635
-        },
-        {
-          "date": "1893",
-          "type": "end",
-          "entity_id": "ohm:2860729",
-          "name": "Argentina",
-          "area_km2": 20938.19231166115
         },
         {
           "date": "1893",
@@ -36778,8 +37250,15 @@
     },
     {
       "date": "1901-01-01",
-      "score_km2": 8172508.547380445,
+      "score_km2": 16390613.279877739,
       "events": [
+        {
+          "date": "1901-01-01",
+          "type": "start",
+          "entity_id": "ohm:2828359",
+          "name": "Australia",
+          "area_km2": 8218104.732497295
+        },
         {
           "date": "1901-01-01",
           "type": "end",
@@ -38280,8 +38759,15 @@
     },
     {
       "date": "1914",
-      "score_km2": 24958.534959337663,
+      "score_km2": 8243063.267456633,
       "events": [
+        {
+          "date": "1914",
+          "type": "end",
+          "entity_id": "ohm:2828359",
+          "name": "Australia",
+          "area_km2": 8218104.732497295
+        },
         {
           "date": "1914",
           "type": "end",
@@ -38369,6 +38855,19 @@
           "entity_id": "ohm:2851294",
           "name": "Russian Empire",
           "area_km2": 22482033.78933942
+        }
+      ]
+    },
+    {
+      "date": "1914-07-01",
+      "score_km2": 8218465.458805455,
+      "events": [
+        {
+          "date": "1914-07-01",
+          "type": "start",
+          "entity_id": "ohm:2846174",
+          "name": "Australia",
+          "area_km2": 8218465.458805455
         }
       ]
     },
@@ -38907,7 +39406,7 @@
     },
     {
       "date": "1917-12-06",
-      "score_km2": 22417116.304831434,
+      "score_km2": 22417132.812955394,
       "events": [
         {
           "date": "1917-12-06",
@@ -38922,6 +39421,20 @@
           "entity_id": "ohm:2696817",
           "name": "Finland",
           "area_km2": 413409.71636261314
+        },
+        {
+          "date": "1917-12-06",
+          "type": "start",
+          "entity_id": "ohm:2694430",
+          "name": "\u0413\u0440\u0430\u043d\u0438\u0446\u0430 \u0421\u0421\u0421\u0420-\u0424\u0438\u043d\u043b\u044f\u043d\u0434\u0438\u044f",
+          "area_km2": 16.48930616639481
+        },
+        {
+          "date": "1917-12-06",
+          "type": "start",
+          "entity_id": "ohm:2694422",
+          "name": "Boundary  Finland-USSR 1917-1940, 1944",
+          "area_km2": 0.018817794380486013
         }
       ]
     },
@@ -39931,6 +40444,20 @@
           "entity_id": "ohm:2961774",
           "name": "Australian occupation of German New Guinea",
           "area_km2": 262783.4383882419
+        },
+        {
+          "date": "1920-12-17",
+          "type": "start",
+          "entity_id": "ohm:2828360",
+          "name": "Australia",
+          "area_km2": 8508480.02334988
+        },
+        {
+          "date": "1920-12-17",
+          "type": "end",
+          "entity_id": "ohm:2846174",
+          "name": "Australia",
+          "area_km2": 8218465.458805455
         }
       ]
     },
@@ -41151,6 +41678,20 @@
           "entity_id": "ohm:2803190",
           "name": "Italian Cyrenaica",
           "area_km2": 663565.0198597627
+        },
+        {
+          "date": "1933",
+          "type": "start",
+          "entity_id": "ohm:2848197",
+          "name": "Australia",
+          "area_km2": 14078668.327249398
+        },
+        {
+          "date": "1933",
+          "type": "end",
+          "entity_id": "ohm:2926852",
+          "name": "Australia",
+          "area_km2": 8509298.450188834
         }
       ]
     },
@@ -42683,8 +43224,15 @@
     },
     {
       "date": "1944-06-17",
-      "score_km2": 125557.8084716131,
+      "score_km2": 2431111.1589828036,
       "events": [
+        {
+          "date": "1944-06-17",
+          "type": "start",
+          "entity_id": "ohm:2870649",
+          "name": "Greenland",
+          "area_km2": 2305553.3505111905
+        },
         {
           "date": "1944-06-17",
           "type": "start",
@@ -42871,7 +43419,7 @@
     },
     {
       "date": "1945",
-      "score_km2": 33672.47952635141,
+      "score_km2": 33665.52059481195,
       "events": [
         {
           "date": "1945",
@@ -42886,13 +43434,6 @@
           "entity_id": "ohm:2692839",
           "name": "Luxembourg",
           "area_km2": 2599.9646892359124
-        },
-        {
-          "date": "1945",
-          "type": "start",
-          "entity_id": "ohm:2747937",
-          "name": "Germany-Luxembourg condominium",
-          "area_km2": 6.958931539465291
         }
       ]
     },
@@ -43049,7 +43590,7 @@
     },
     {
       "date": "1945-05-08",
-      "score_km2": 1210385.4808340769,
+      "score_km2": 1467621.6706220452,
       "events": [
         {
           "date": "1945-05-08",
@@ -43057,6 +43598,13 @@
           "entity_id": "ohm:2692712",
           "name": "German Reich",
           "area_km2": 955354.8812404472
+        },
+        {
+          "date": "1945-05-08",
+          "type": "start",
+          "entity_id": "yearth:germany-undivided",
+          "name": "Germany",
+          "area_km2": 257236.18978796832
         },
         {
           "date": "1945-05-08",
@@ -43098,6 +43646,40 @@
           "entity_id": "ohm:2747830",
           "name": "Independent State of Croatia",
           "area_km2": 114615.95274922413
+        }
+      ]
+    },
+    {
+      "date": "1945-07-01",
+      "score_km2": 519847.5039198714,
+      "events": [
+        {
+          "date": "1945-07-01",
+          "type": "end",
+          "entity_id": "yearth:germany-undivided",
+          "name": "Germany",
+          "area_km2": 257236.18978796832
+        },
+        {
+          "date": "1945-07-01",
+          "type": "start",
+          "entity_id": "yearth:soviet-zone",
+          "name": "Soviet occupation zone in Germany",
+          "area_km2": 112468.42949186453
+        },
+        {
+          "date": "1945-07-01",
+          "type": "start",
+          "entity_id": "ohm:2855433",
+          "name": "American occupation zone in Germany",
+          "area_km2": 106690.16029999989
+        },
+        {
+          "date": "1945-07-01",
+          "type": "start",
+          "entity_id": "yearth:french-zone-with-saar",
+          "name": "French occupation zone in Germany",
+          "area_km2": 43452.72434003867
         }
       ]
     },
@@ -43151,33 +43733,6 @@
           "entity_id": "ohm:2692206",
           "name": "Poland",
           "area_km2": 315622.1071559948
-        }
-      ]
-    },
-    {
-      "date": "1945-08-01",
-      "score_km2": 106690.16029999989,
-      "events": [
-        {
-          "date": "1945-08-01",
-          "type": "start",
-          "entity_id": "ohm:2855433",
-          "name": "American occupation zone in Germany",
-          "area_km2": 106690.16029999989
-        },
-        {
-          "date": "1945-08-01",
-          "type": "end",
-          "entity_id": "ohm:2957472",
-          "name": "Soviet Union",
-          "area_km2": 22317652.011158343
-        },
-        {
-          "date": "1945-08-01",
-          "type": "start",
-          "entity_id": "ohm:2851943",
-          "name": "Soviet Union",
-          "area_km2": 22315456.699888963
         }
       ]
     },
@@ -43652,29 +44207,9 @@
       ]
     },
     {
-      "date": "1946-07-03",
-      "score_km2": 9427826.928068971,
-      "events": [
-        {
-          "date": "1946-07-03",
-          "type": "end",
-          "entity_id": "ohm:2874803",
-          "name": "United States",
-          "area_km2": 9427826.928068971
-        }
-      ]
-    },
-    {
       "date": "1946-07-04",
-      "score_km2": 10716373.584039733,
+      "score_km2": 859206.2075714715,
       "events": [
-        {
-          "date": "1946-07-04",
-          "type": "start",
-          "entity_id": "ohm:2815541",
-          "name": "United States",
-          "area_km2": 9857167.376468262
-        },
         {
           "date": "1946-07-04",
           "type": "start",
@@ -43695,6 +44230,20 @@
           "entity_id": "ohm:2697345",
           "name": "U.S. Naval Base Subic Bay",
           "area_km2": 199.04778890707232
+        },
+        {
+          "date": "1946-07-04",
+          "type": "start",
+          "entity_id": "ohm:2815541",
+          "name": "United States",
+          "area_km2": 9857167.376468262
+        },
+        {
+          "date": "1946-07-04",
+          "type": "end",
+          "entity_id": "ohm:2874803",
+          "name": "United States",
+          "area_km2": 9427826.928068971
         }
       ]
     },
@@ -43735,6 +44284,20 @@
           "entity_id": "ohm:2690512",
           "name": "Saar Protectorate",
           "area_km2": 2802.6220740144604
+        },
+        {
+          "date": "1946-08-01",
+          "type": "end",
+          "entity_id": "yearth:french-zone-with-saar",
+          "name": "French occupation zone in Germany",
+          "area_km2": 43452.72434003867
+        },
+        {
+          "date": "1946-08-01",
+          "type": "start",
+          "entity_id": "yearth:french-zone",
+          "name": "French occupation zone in Germany",
+          "area_km2": 40840.2010555261
         }
       ]
     },
@@ -43807,7 +44370,7 @@
     },
     {
       "date": "1947",
-      "score_km2": 3038889.826540076,
+      "score_km2": 2889013.0234535257,
       "events": [
         {
           "date": "1947",
@@ -43815,13 +44378,6 @@
           "entity_id": "ohm:2692931",
           "name": "France",
           "area_km2": 2849836.534178232
-        },
-        {
-          "date": "1947",
-          "type": "end",
-          "entity_id": "ohm:2920399",
-          "name": "Greece",
-          "area_km2": 149876.80308655056
         },
         {
           "date": "1947",
@@ -43847,7 +44403,7 @@
     },
     {
       "date": "1947-02-10",
-      "score_km2": 2989367.183805892,
+      "score_km2": 2859007.0748427096,
       "events": [
         {
           "date": "1947-02-10",
@@ -43858,17 +44414,24 @@
         },
         {
           "date": "1947-02-10",
-          "type": "start",
-          "entity_id": "ohm:2692866",
-          "name": "Greece",
-          "area_km2": 130360.10896318211
-        },
-        {
-          "date": "1947-02-10",
           "type": "end",
           "entity_id": "ohm:2920369",
           "name": "Italian Islands of the Aegean",
           "area_km2": 9870.118549671692
+        },
+        {
+          "date": "1947-02-10",
+          "type": "end",
+          "entity_id": "ohm:2920399",
+          "name": "Greece",
+          "area_km2": 149876.80308655056
+        },
+        {
+          "date": "1947-02-10",
+          "type": "start",
+          "entity_id": "ohm:2692866",
+          "name": "Greece",
+          "area_km2": 130360.10896318211
         }
       ]
     },
@@ -43889,32 +44452,6 @@
           "entity_id": "ohm:2889895",
           "name": "Empire of Japan",
           "area_km2": 47385.23905139856
-        }
-      ]
-    },
-    {
-      "date": "1947-06-07",
-      "score_km2": 2802.6220740144604,
-      "events": [
-        {
-          "date": "1947-06-07",
-          "type": "end",
-          "entity_id": "ohm:2690512",
-          "name": "Saar Protectorate",
-          "area_km2": 2802.6220740144604
-        }
-      ]
-    },
-    {
-      "date": "1947-06-08",
-      "score_km2": 2571.826205995031,
-      "events": [
-        {
-          "date": "1947-06-08",
-          "type": "start",
-          "entity_id": "ohm:2690511",
-          "name": "Saar Protectorate",
-          "area_km2": 2571.826205995031
         }
       ]
     },
@@ -43954,15 +44491,8 @@
     },
     {
       "date": "1947-08-14",
-      "score_km2": 4914355.177522809,
+      "score_km2": 728698.7700594321,
       "events": [
-        {
-          "date": "1947-08-14",
-          "type": "end",
-          "entity_id": "ohm:2961653",
-          "name": "British Raj",
-          "area_km2": 4185656.4074633773
-        },
         {
           "date": "1947-08-14",
           "type": "start",
@@ -43974,14 +44504,21 @@
     },
     {
       "date": "1947-08-15",
-      "score_km2": 3880874.101653926,
+      "score_km2": 8076859.456888936,
       "events": [
+        {
+          "date": "1947-08-15",
+          "type": "end",
+          "entity_id": "ohm:2961653",
+          "name": "British Raj",
+          "area_km2": 4185656.4074633773
+        },
         {
           "date": "1947-08-15",
           "type": "start",
           "entity_id": "ohm:2801014",
           "name": "Dominion of India",
-          "area_km2": 3255227.5049600345
+          "area_km2": 3265556.452731668
         },
         {
           "date": "1947-08-15",
@@ -44057,14 +44594,14 @@
           "type": "start",
           "entity_id": "ohm:2922317",
           "name": "Dominion of India",
-          "area_km2": 3362523.231072299
+          "area_km2": 3372852.1788439327
         },
         {
           "date": "1947-10-26",
           "type": "end",
           "entity_id": "ohm:2801014",
           "name": "Dominion of India",
-          "area_km2": 3255227.5049600345
+          "area_km2": 3265556.452731668
         },
         {
           "date": "1947-10-26",
@@ -44433,7 +44970,7 @@
     },
     {
       "date": "1949-05-23",
-      "score_km2": 360441.73610568035,
+      "score_km2": 507462.3974214707,
       "events": [
         {
           "date": "1949-05-23",
@@ -44448,6 +44985,20 @@
           "entity_id": "ohm:2852492",
           "name": "American occupation zone in Germany",
           "area_km2": 106687.59208117999
+        },
+        {
+          "date": "1949-05-23",
+          "type": "end",
+          "entity_id": "ohm:2856524",
+          "name": "British occupation zone in Germany",
+          "area_km2": 106180.46026026426
+        },
+        {
+          "date": "1949-05-23",
+          "type": "end",
+          "entity_id": "yearth:french-zone",
+          "name": "French occupation zone in Germany",
+          "area_km2": 40840.2010555261
         }
       ]
     },
@@ -44486,7 +45037,7 @@
     },
     {
       "date": "1949-10-01",
-      "score_km2": 15419191.198368289,
+      "score_km2": 15508119.942818528,
       "events": [
         {
           "date": "1949-10-01",
@@ -44501,12 +45052,19 @@
           "entity_id": "ohm:2694466",
           "name": "People's Republic of China",
           "area_km2": 7653845.91699637
+        },
+        {
+          "date": "1949-10-01",
+          "type": "start",
+          "entity_id": "ohm:2694468",
+          "name": "Republic of China",
+          "area_km2": 88928.74445023976
         }
       ]
     },
     {
       "date": "1949-10-07",
-      "score_km2": 218648.8897521288,
+      "score_km2": 224936.85898372906,
       "events": [
         {
           "date": "1949-10-07",
@@ -44518,9 +45076,9 @@
         {
           "date": "1949-10-07",
           "type": "end",
-          "entity_id": "ohm:2856524",
-          "name": "British occupation zone in Germany",
-          "area_km2": 106180.46026026426
+          "entity_id": "yearth:soviet-zone",
+          "name": "Soviet occupation zone in Germany",
+          "area_km2": 112468.42949186453
         }
       ]
     },
@@ -44555,19 +45113,6 @@
           "entity_id": "ohm:2888164",
           "name": "Kingdom of the Netherlands",
           "area_km2": 106991.04539731679
-        }
-      ]
-    },
-    {
-      "date": "1950",
-      "score_km2": 809385.1989037019,
-      "events": [
-        {
-          "date": "1950",
-          "type": "end",
-          "entity_id": "ohm:2698263",
-          "name": "Colony of Mozambique",
-          "area_km2": 809385.1989037019
         }
       ]
     },
@@ -44620,7 +45165,7 @@
     },
     {
       "date": "1950-04-01",
-      "score_km2": 829912.8978912772,
+      "score_km2": 1309265.1813925435,
       "events": [
         {
           "date": "1950-04-01",
@@ -44628,6 +45173,13 @@
           "entity_id": "ohm:2859424",
           "name": "British Military Administration of Somaliland",
           "area_km2": 654632.5906962717
+        },
+        {
+          "date": "1950-04-01",
+          "type": "start",
+          "entity_id": "yearth:trust-territory-of-somaliland",
+          "name": "Trust Territory of Somaliland (Italian administration)",
+          "area_km2": 479352.2835012664
         },
         {
           "date": "1950-04-01",
@@ -44660,15 +45212,8 @@
     },
     {
       "date": "1951",
-      "score_km2": 2112679.307114649,
+      "score_km2": 1631523.999560801,
       "events": [
-        {
-          "date": "1951",
-          "type": "end",
-          "entity_id": "ohm:2690861",
-          "name": "Portuguese Angola",
-          "area_km2": 1249975.064448529
-        },
         {
           "date": "1951",
           "type": "start",
@@ -44679,9 +45224,9 @@
         {
           "date": "1951",
           "type": "end",
-          "entity_id": "ohm:2803504",
-          "name": "Portuguese Guinea",
-          "area_km2": 40565.4420090208
+          "entity_id": "ohm:2698263",
+          "name": "Colony of Mozambique",
+          "area_km2": 809385.1989037019
         },
         {
           "date": "1951",
@@ -44727,29 +45272,44 @@
       ]
     },
     {
-      "date": "1951-06-10",
-      "score_km2": 428106.65271893906,
+      "date": "1951-06-11",
+      "score_km2": 1307267.1381900597,
       "events": [
         {
-          "date": "1951-06-10",
+          "date": "1951-06-11",
+          "type": "end",
+          "entity_id": "ohm:2690861",
+          "name": "Portuguese Angola",
+          "area_km2": 1249975.064448529
+        },
+        {
+          "date": "1951-06-11",
+          "type": "end",
+          "entity_id": "ohm:2803504",
+          "name": "Portuguese Guinea",
+          "area_km2": 40565.4420090208
+        },
+        {
+          "date": "1951-06-11",
+          "type": "end",
+          "entity_id": "ohm:2864412",
+          "name": "Portuguese Timor",
+          "area_km2": 16726.631732509963
+        },
+        {
+          "date": "1951-06-11",
+          "type": "start",
+          "entity_id": "ohm:2905980",
+          "name": "Portugal",
+          "area_km2": 1398220.7363920654
+        },
+        {
+          "date": "1951-06-11",
           "type": "end",
           "entity_id": "ohm:2692207",
           "name": "Poland",
           "area_km2": 315638.22322707454
         },
-        {
-          "date": "1951-06-10",
-          "type": "end",
-          "entity_id": "ohm:2695015",
-          "name": "East Germany",
-          "area_km2": 112468.42949186453
-        }
-      ]
-    },
-    {
-      "date": "1951-06-11",
-      "score_km2": 444817.4565179939,
-      "events": [
         {
           "date": "1951-06-11",
           "type": "start",
@@ -44767,16 +45327,9 @@
         {
           "date": "1951-06-11",
           "type": "end",
-          "entity_id": "ohm:2864412",
-          "name": "Portuguese Timor",
-          "area_km2": 16726.631732509963
-        },
-        {
-          "date": "1951-06-11",
-          "type": "start",
-          "entity_id": "ohm:2905980",
-          "name": "Portugal",
-          "area_km2": 1398220.7363920654
+          "entity_id": "ohm:2695015",
+          "name": "East Germany",
+          "area_km2": 112468.42949186453
         },
         {
           "date": "1951-06-11",
@@ -44937,35 +45490,16 @@
       ]
     },
     {
-      "date": "1953-06-05",
-      "score_km2": 2305553.3505111905,
+      "date": "1953-06-19",
+      "score_km2": 2019384.8007445098,
       "events": [
         {
-          "date": "1953-06-05",
-          "type": "start",
-          "entity_id": "ohm:2870649",
-          "name": "Greenland",
-          "area_km2": 2305553.3505111905
-        }
-      ]
-    },
-    {
-      "date": "1953-06-18",
-      "score_km2": 1018774.7090694082,
-      "events": [
-        {
-          "date": "1953-06-18",
+          "date": "1953-06-19",
           "type": "end",
           "entity_id": "ohm:2803204",
           "name": "Kingdom of Egypt",
           "area_km2": 1018774.7090694082
-        }
-      ]
-    },
-    {
-      "date": "1953-06-19",
-      "score_km2": 1000610.0916751014,
-      "events": [
+        },
         {
           "date": "1953-06-19",
           "type": "start",
@@ -45044,21 +45578,8 @@
       ]
     },
     {
-      "date": "1954-07-20",
-      "score_km2": 350546.5073472758,
-      "events": [
-        {
-          "date": "1954-07-20",
-          "type": "end",
-          "entity_id": "ohm:2746077",
-          "name": "North Vietnam",
-          "area_km2": 350546.5073472758
-        }
-      ]
-    },
-    {
       "date": "1954-07-21",
-      "score_km2": 485743.5211041501,
+      "score_km2": 303799.54030555877,
       "events": [
         {
           "date": "1954-07-21",
@@ -45066,6 +45587,13 @@
           "entity_id": "ohm:2745675",
           "name": "State of Vietnam",
           "area_km2": 303799.54030555877
+        },
+        {
+          "date": "1954-07-21",
+          "type": "end",
+          "entity_id": "ohm:2746077",
+          "name": "North Vietnam",
+          "area_km2": 350546.5073472758
         },
         {
           "date": "1954-07-21",
@@ -45144,22 +45672,16 @@
       ]
     },
     {
-      "date": "1955-10-25",
-      "score_km2": 303799.54030555877,
+      "date": "1955-10-26",
+      "score_km2": 607599.0806111175,
       "events": [
         {
-          "date": "1955-10-25",
+          "date": "1955-10-26",
           "type": "end",
           "entity_id": "ohm:2745675",
           "name": "State of Vietnam",
           "area_km2": 303799.54030555877
-        }
-      ]
-    },
-    {
-      "date": "1955-10-26",
-      "score_km2": 303799.54030555877,
-      "events": [
+        },
         {
           "date": "1955-10-26",
           "type": "start",
@@ -45495,8 +46017,15 @@
     },
     {
       "date": "1958-02-22",
-      "score_km2": 1257911.5081734518,
+      "score_km2": 2515823.0163469035,
       "events": [
+        {
+          "date": "1958-02-22",
+          "type": "start",
+          "entity_id": "ohm:2839468",
+          "name": "United Arab Republic",
+          "area_km2": 1257911.5081734518
+        },
         {
           "date": "1958-02-22",
           "type": "end",
@@ -45534,33 +46063,6 @@
       ]
     },
     {
-      "date": "1958-09-04",
-      "score_km2": 48478.939688804436,
-      "events": [
-        {
-          "date": "1958-09-04",
-          "type": "start",
-          "entity_id": "ohm:2889543",
-          "name": "Republic of China",
-          "area_km2": 48478.939688804436
-        },
-        {
-          "date": "1958-09-04",
-          "type": "start",
-          "entity_id": "ohm:2889427",
-          "name": "People's Republic of China",
-          "area_km2": 9740101.223663894
-        },
-        {
-          "date": "1958-09-04",
-          "type": "end",
-          "entity_id": "ohm:2919209",
-          "name": "People's Republic of China",
-          "area_km2": 9381517.750394925
-        }
-      ]
-    },
-    {
       "date": "1958-10-02",
       "score_km2": 248481.64022504532,
       "events": [
@@ -45589,7 +46091,7 @@
     },
     {
       "date": "1958-10-05",
-      "score_km2": 8416676.043983676,
+      "score_km2": 8889170.829501553,
       "events": [
         {
           "date": "1958-10-05",
@@ -45625,6 +46127,20 @@
           "entity_id": "ohm:2917204",
           "name": "French Ivory Coast",
           "area_km2": 324648.6142977182
+        },
+        {
+          "date": "1958-10-05",
+          "type": "start",
+          "entity_id": "ohm:2855495",
+          "name": "Upper Volta Protectorate",
+          "area_km2": 272976.6916889115
+        },
+        {
+          "date": "1958-10-05",
+          "type": "start",
+          "entity_id": "yearth:senegal-autonomous",
+          "name": "Senegal",
+          "area_km2": 199518.09382896614
         },
         {
           "date": "1958-10-05",
@@ -45710,19 +46226,6 @@
       ]
     },
     {
-      "date": "1958-12-11",
-      "score_km2": 272976.6916889115,
-      "events": [
-        {
-          "date": "1958-12-11",
-          "type": "start",
-          "entity_id": "ohm:2855495",
-          "name": "Upper Volta Protectorate",
-          "area_km2": 272976.6916889115
-        }
-      ]
-    },
-    {
       "date": "1959-02-11",
       "score_km2": 54889.15720653407,
       "events": [
@@ -45737,14 +46240,28 @@
     },
     {
       "date": "1959-04-04",
-      "score_km2": 1250741.5220987734,
+      "score_km2": 2900519.231855479,
       "events": [
+        {
+          "date": "1959-04-04",
+          "type": "start",
+          "entity_id": "ohm:2918540",
+          "name": "Mali Federation",
+          "area_km2": 1450259.6159277395
+        },
         {
           "date": "1959-04-04",
           "type": "end",
           "entity_id": "ohm:2906149",
           "name": "French Sudan",
           "area_km2": 1250741.5220987734
+        },
+        {
+          "date": "1959-04-04",
+          "type": "end",
+          "entity_id": "yearth:senegal-autonomous",
+          "name": "Senegal",
+          "area_km2": 199518.09382896614
         }
       ]
     },
@@ -45802,19 +46319,6 @@
       ]
     },
     {
-      "date": "1960",
-      "score_km2": 1181109.1627959595,
-      "events": [
-        {
-          "date": "1960",
-          "type": "end",
-          "entity_id": "ohm:2917843",
-          "name": "Colony of Niger",
-          "area_km2": 1181109.1627959595
-        }
-      ]
-    },
-    {
       "date": "1960-04-27",
       "score_km2": 113754.88562877424,
       "events": [
@@ -45836,15 +46340,8 @@
     },
     {
       "date": "1960-06-20",
-      "score_km2": 1452572.0005138486,
+      "score_km2": 2312.384586109003,
       "events": [
-        {
-          "date": "1960-06-20",
-          "type": "start",
-          "entity_id": "ohm:2918540",
-          "name": "Mali Federation",
-          "area_km2": 1450259.6159277395
-        },
         {
           "date": "1960-06-20",
           "type": "end",
@@ -45916,7 +46413,7 @@
     },
     {
       "date": "1960-07-01",
-      "score_km2": 829912.8978912772,
+      "score_km2": 1309265.1813925435,
       "events": [
         {
           "date": "1960-07-01",
@@ -45924,6 +46421,13 @@
           "entity_id": "ohm:2859423",
           "name": "Somali Republic",
           "area_km2": 654632.5906962717
+        },
+        {
+          "date": "1960-07-01",
+          "type": "end",
+          "entity_id": "yearth:trust-territory-of-somaliland",
+          "name": "Trust Territory of Somaliland (Italian administration)",
+          "area_km2": 479352.2835012664
         },
         {
           "date": "1960-07-01",
@@ -45976,8 +46480,15 @@
     },
     {
       "date": "1960-08-03",
-      "score_km2": 1181109.1627959595,
+      "score_km2": 2362218.325591919,
       "events": [
+        {
+          "date": "1960-08-03",
+          "type": "end",
+          "entity_id": "ohm:2917843",
+          "name": "Colony of Niger",
+          "area_km2": 1181109.1627959595
+        },
         {
           "date": "1960-08-03",
           "type": "start",
@@ -46263,8 +46774,15 @@
     },
     {
       "date": "1961-09-29",
-      "score_km2": 188328.19186238528,
+      "score_km2": 1446239.700035837,
       "events": [
+        {
+          "date": "1961-09-29",
+          "type": "end",
+          "entity_id": "ohm:2839468",
+          "name": "United Arab Republic",
+          "area_km2": 1257911.5081734518
+        },
         {
           "date": "1961-09-29",
           "type": "start",
@@ -47100,8 +47618,15 @@
     },
     {
       "date": "1965-08-09",
-      "score_km2": 1332.6806320721344,
+      "score_km2": 97300.0467106779,
       "events": [
+        {
+          "date": "1965-08-09",
+          "type": "start",
+          "entity_id": "ohm:2744318",
+          "name": "Jordan",
+          "area_km2": 95967.36607860576
+        },
         {
           "date": "1965-08-09",
           "type": "start",
@@ -47122,20 +47647,33 @@
           "entity_id": "ohm:2801994",
           "name": "Malaysia",
           "area_km2": 419003.64460290736
-        },
+        }
+      ]
+    },
+    {
+      "date": "1965-08-10",
+      "score_km2": 98198.06473760636,
+      "events": [
         {
-          "date": "1965-08-09",
+          "date": "1965-08-10",
           "type": "end",
           "entity_id": "ohm:2744317",
           "name": "Jordan",
           "area_km2": 98198.06473760636
         },
         {
-          "date": "1965-08-09",
+          "date": "1965-08-10",
           "type": "start",
-          "entity_id": "ohm:2744318",
-          "name": "Jordan",
-          "area_km2": 95967.36607860576
+          "entity_id": "ohm:2905962",
+          "name": "Saudi Arabia",
+          "area_km2": 2066272.9558242857
+        },
+        {
+          "date": "1965-08-10",
+          "type": "end",
+          "entity_id": "ohm:2905960",
+          "name": "Saudi Arabia",
+          "area_km2": 2064042.257165285
         }
       ]
     },
@@ -47428,46 +47966,6 @@
       ]
     },
     {
-      "date": "1967-10-03",
-      "score_km2": 297690.24394425907,
-      "events": [
-        {
-          "date": "1967-10-03",
-          "type": "end",
-          "entity_id": "ohm:2798813",
-          "name": "West Germany",
-          "area_km2": 256404.68937507304
-        },
-        {
-          "date": "1967-10-03",
-          "type": "end",
-          "entity_id": "ohm:2798802",
-          "name": "Switzerland",
-          "area_km2": 41285.55456918601
-        }
-      ]
-    },
-    {
-      "date": "1967-10-04",
-      "score_km2": 297674.32199970336,
-      "events": [
-        {
-          "date": "1967-10-04",
-          "type": "start",
-          "entity_id": "ohm:2743610",
-          "name": "West Germany",
-          "area_km2": 256388.86389897217
-        },
-        {
-          "date": "1967-10-04",
-          "type": "start",
-          "entity_id": "ohm:2692557",
-          "name": "Switzerland",
-          "area_km2": 41285.45810073121
-        }
-      ]
-    },
-    {
       "date": "1967-11-30",
       "score_km2": 666594.9353750343,
       "events": [
@@ -47738,15 +48236,8 @@
     },
     {
       "date": "1971",
-      "score_km2": 825514.6983583545,
+      "score_km2": 16129.49945465261,
       "events": [
-        {
-          "date": "1971",
-          "type": "end",
-          "entity_id": "ohm:2698265",
-          "name": "Province of Mozambique",
-          "area_km2": 809385.1989037019
-        },
         {
           "date": "1971",
           "type": "start",
@@ -47919,13 +48410,20 @@
     },
     {
       "date": "1972",
-      "score_km2": 809385.1989037019,
+      "score_km2": 1618770.3978074037,
       "events": [
         {
           "date": "1972",
           "type": "start",
           "entity_id": "ohm:2698266",
           "name": "State of Mozambique",
+          "area_km2": 809385.1989037019
+        },
+        {
+          "date": "1972",
+          "type": "end",
+          "entity_id": "ohm:2698265",
+          "name": "Province of Mozambique",
           "area_km2": 809385.1989037019
         }
       ]
@@ -48097,6 +48595,47 @@
       ]
     },
     {
+      "date": "1973-11-19",
+      "score_km2": 11429.971881889547,
+      "events": [
+        {
+          "date": "1973-11-19",
+          "type": "start",
+          "entity_id": "yearth:falkland-islands",
+          "name": "Falkland Islands",
+          "area_km2": 11429.971881889547
+        },
+        {
+          "date": "1973-11-19",
+          "type": "end",
+          "entity_id": "ohm:2945181",
+          "name": "Argentina",
+          "area_km2": 3896141.312027044
+        },
+        {
+          "date": "1973-11-19",
+          "type": "start",
+          "entity_id": "ohm:2905925",
+          "name": "Argentina",
+          "area_km2": 3870093.1292336592
+        },
+        {
+          "date": "1973-11-19",
+          "type": "start",
+          "entity_id": "ohm:2905924",
+          "name": "Uruguay",
+          "area_km2": 303809.11451574584
+        },
+        {
+          "date": "1973-11-19",
+          "type": "end",
+          "entity_id": "ohm:2945183",
+          "name": "Uruguay",
+          "area_km2": 303766.2083626046
+        }
+      ]
+    },
+    {
       "date": "1974-02-07",
       "score_km2": 3002.8990481059295,
       "events": [
@@ -48113,19 +48652,6 @@
           "entity_id": "ohm:2834753",
           "name": "Colony of Grenada",
           "area_km2": 1501.4495240529648
-        }
-      ]
-    },
-    {
-      "date": "1974-03-13",
-      "score_km2": 2305553.3505111905,
-      "events": [
-        {
-          "date": "1974-03-13",
-          "type": "end",
-          "entity_id": "ohm:2870649",
-          "name": "Greenland",
-          "area_km2": 2305553.3505111905
         }
       ]
     },
@@ -48150,27 +48676,21 @@
       ]
     },
     {
-      "date": "1975-04-29",
-      "score_km2": 302875.21177013556,
-      "events": [
-        {
-          "date": "1975-04-29",
-          "type": "end",
-          "entity_id": "ohm:2946239",
-          "name": "South Vietnam",
-          "area_km2": 302875.21177013556
-        }
-      ]
-    },
-    {
       "date": "1975-04-30",
-      "score_km2": 302875.21177013556,
+      "score_km2": 605750.4235402711,
       "events": [
         {
           "date": "1975-04-30",
           "type": "start",
           "entity_id": "ohm:2745245",
           "name": "Provisional Revolutionary Government of the Republic of South Vietnam",
+          "area_km2": 302875.21177013556
+        },
+        {
+          "date": "1975-04-30",
+          "type": "end",
+          "entity_id": "ohm:2946239",
+          "name": "South Vietnam",
           "area_km2": 302875.21177013556
         }
       ]
@@ -48326,6 +48846,20 @@
           "entity_id": "ohm:2801150",
           "name": "Papua New Guinea",
           "area_km2": 557734.8378276824
+        },
+        {
+          "date": "1975-09-16",
+          "type": "end",
+          "entity_id": "ohm:2846261",
+          "name": "Australia",
+          "area_km2": 14079898.006862015
+        },
+        {
+          "date": "1975-09-16",
+          "type": "start",
+          "entity_id": "ohm:2800965",
+          "name": "Australia",
+          "area_km2": 13522163.169034328
         }
       ]
     },
@@ -48786,19 +49320,6 @@
       ]
     },
     {
-      "date": "1978-12-21",
-      "score_km2": 64728.87924534856,
-      "events": [
-        {
-          "date": "1978-12-21",
-          "type": "end",
-          "entity_id": "ohm:2831244",
-          "name": "Solomon Islands",
-          "area_km2": 64728.87924534856
-        }
-      ]
-    },
-    {
       "date": "1979-02-22",
       "score_km2": 2743.6006346771087,
       "events": [
@@ -48820,21 +49341,28 @@
     },
     {
       "date": "1979-05-01",
-      "score_km2": 2332123.3854761804,
+      "score_km2": 26722.92184566592,
       "events": [
-        {
-          "date": "1979-05-01",
-          "type": "start",
-          "entity_id": "ohm:2828343",
-          "name": "Greenland",
-          "area_km2": 2305400.463630514
-        },
         {
           "date": "1979-05-01",
           "type": "start",
           "entity_id": "ohm:2889777",
           "name": "Marshall Islands",
           "area_km2": 26722.92184566592
+        },
+        {
+          "date": "1979-05-01",
+          "type": "end",
+          "entity_id": "ohm:2870649",
+          "name": "Greenland",
+          "area_km2": 2305553.3505111905
+        },
+        {
+          "date": "1979-05-01",
+          "type": "start",
+          "entity_id": "ohm:2828343",
+          "name": "Greenland",
+          "area_km2": 2305400.463630514
         }
       ]
     },
@@ -49116,53 +49644,6 @@
       ]
     },
     {
-      "date": "1982-04-25",
-      "score_km2": 995257.7324361871,
-      "events": [
-        {
-          "date": "1982-04-25",
-          "type": "end",
-          "entity_id": "ohm:2828409",
-          "name": "Egypt",
-          "area_km2": 994880.668306396
-        },
-        {
-          "date": "1982-04-25",
-          "type": "start",
-          "entity_id": "ohm:2855297",
-          "name": "Israeli administration of Gaza",
-          "area_km2": 377.0641297910531
-        },
-        {
-          "date": "1982-04-25",
-          "type": "end",
-          "entity_id": "ohm:2864017",
-          "name": "Israel",
-          "area_km2": 95536.5791362061
-        },
-        {
-          "date": "1982-04-25",
-          "type": "start",
-          "entity_id": "ohm:2734968",
-          "name": "Israel",
-          "area_km2": 28921.37587637763
-        }
-      ]
-    },
-    {
-      "date": "1982-04-26",
-      "score_km2": 1067919.8563838606,
-      "events": [
-        {
-          "date": "1982-04-26",
-          "type": "start",
-          "entity_id": "ohm:2828408",
-          "name": "Egypt",
-          "area_km2": 1067919.8563838606
-        }
-      ]
-    },
-    {
       "date": "1983-01-01",
       "score_km2": 4882.351811154263,
       "events": [
@@ -49207,19 +49688,6 @@
           "entity_id": "ohm:2832828",
           "name": "Anguilla",
           "area_km2": 873.3043875980921
-        }
-      ]
-    },
-    {
-      "date": "1983-02-14",
-      "score_km2": 8611346.389532054,
-      "events": [
-        {
-          "date": "1983-02-14",
-          "type": "start",
-          "entity_id": "ohm:2926851",
-          "name": "Australia",
-          "area_km2": 8611346.389532054
         }
       ]
     },
@@ -49348,46 +49816,6 @@
           "entity_id": "ohm:2831373",
           "name": "Burkina Faso",
           "area_km2": 272976.6916889115
-        }
-      ]
-    },
-    {
-      "date": "1985-07-31",
-      "score_km2": 532022.4108222361,
-      "events": [
-        {
-          "date": "1985-07-31",
-          "type": "end",
-          "entity_id": "ohm:2870562",
-          "name": "Sweden",
-          "area_km2": 532022.4108222361
-        }
-      ]
-    },
-    {
-      "date": "1985-08-01",
-      "score_km2": 532022.4108225703,
-      "events": [
-        {
-          "date": "1985-08-01",
-          "type": "start",
-          "entity_id": "ohm:2869936",
-          "name": "Sweden",
-          "area_km2": 532022.4108225703
-        },
-        {
-          "date": "1985-08-01",
-          "type": "end",
-          "entity_id": "ohm:2959047",
-          "name": "Finland",
-          "area_km2": 370344.8787306533
-        },
-        {
-          "date": "1985-08-01",
-          "type": "start",
-          "entity_id": "ohm:2852345",
-          "name": "Finland",
-          "area_km2": 370344.8787303191
         }
       ]
     },
@@ -49742,35 +50170,35 @@
     },
     {
       "date": "1991-08-20",
-      "score_km2": 64710.89763925589,
+      "score_km2": 23143999.66739661,
       "events": [
-        {
-          "date": "1991-08-20",
-          "type": "start",
-          "entity_id": "ohm:2692826",
-          "name": "Estonia",
-          "area_km2": 64710.89763925589
-        },
-        {
-          "date": "1991-08-20",
-          "type": "end",
-          "entity_id": "ohm:2959439",
-          "name": "Soviet Union",
-          "area_km2": 23149775.202501185
-        },
         {
           "date": "1991-08-20",
           "type": "start",
           "entity_id": "ohm:2959350",
           "name": "Soviet Union",
           "area_km2": 23079288.769757353
+        },
+        {
+          "date": "1991-08-20",
+          "type": "start",
+          "entity_id": "ohm:2692826",
+          "name": "Estonia",
+          "area_km2": 64710.89763925589
         }
       ]
     },
     {
       "date": "1991-08-21",
-      "score_km2": 70889.05536248817,
+      "score_km2": 23150177.82511984,
       "events": [
+        {
+          "date": "1991-08-21",
+          "type": "end",
+          "entity_id": "ohm:2959350",
+          "name": "Soviet Union",
+          "area_km2": 23079288.769757353
+        },
         {
           "date": "1991-08-21",
           "type": "start",
@@ -49781,9 +50209,9 @@
         {
           "date": "1991-08-21",
           "type": "end",
-          "entity_id": "ohm:2959350",
+          "entity_id": "ohm:2959439",
           "name": "Soviet Union",
-          "area_km2": 23079288.769757353
+          "area_km2": 23149775.202501185
         },
         {
           "date": "1991-08-21",
@@ -49985,11 +50413,18 @@
       ]
     },
     {
-      "date": "1992-02-12",
-      "score_km2": 1558764.492897319,
+      "date": "1992-02-13",
+      "score_km2": 3123865.351515278,
       "events": [
         {
-          "date": "1992-02-12",
+          "date": "1992-02-13",
+          "type": "start",
+          "entity_id": "ohm:2694470",
+          "name": "Mongolia",
+          "area_km2": 1565100.8586179593
+        },
+        {
+          "date": "1992-02-13",
           "type": "end",
           "entity_id": "ohm:2942671",
           "name": "Mongolian People's Republic",
@@ -49998,22 +50433,16 @@
       ]
     },
     {
-      "date": "1992-02-13",
-      "score_km2": 1565100.8586179593,
+      "date": "1992-03-03",
+      "score_km2": 51206.545727585355,
       "events": [
         {
-          "date": "1992-02-13",
+          "date": "1992-03-03",
           "type": "start",
-          "entity_id": "ohm:2694470",
-          "name": "Mongolia",
-          "area_km2": 1565100.8586179593
-        }
-      ]
-    },
-    {
-      "date": "1992-03-03",
-      "score_km2": 232496.5874301846,
-      "events": [
+          "entity_id": "ohm:2692355",
+          "name": "Bosnia and Herzegovina",
+          "area_km2": 51206.545727585355
+        },
         {
           "date": "1992-03-03",
           "type": "end",
@@ -50024,35 +50453,9 @@
         {
           "date": "1992-03-03",
           "type": "start",
-          "entity_id": "ohm:2692355",
-          "name": "Bosnia and Herzegovina",
-          "area_km2": 51206.545727585355
-        }
-      ]
-    },
-    {
-      "date": "1992-04-27",
-      "score_km2": 104640.7212960599,
-      "events": [
-        {
-          "date": "1992-04-27",
-          "type": "start",
-          "entity_id": "ohm:2692988",
+          "entity_id": "ohm:2922721",
           "name": "Yugoslavia",
-          "area_km2": 104640.7212960599
-        }
-      ]
-    },
-    {
-      "date": "1992-12-31",
-      "score_km2": 127899.43655195534,
-      "events": [
-        {
-          "date": "1992-12-31",
-          "type": "end",
-          "entity_id": "ohm:2877331",
-          "name": "Czech and Slovak Federative Republic",
-          "area_km2": 127899.43655195534
+          "area_km2": 104644.67138784747
         }
       ]
     },
@@ -50085,8 +50488,15 @@
     },
     {
       "date": "1993-01-01",
-      "score_km2": 127900.01521188841,
+      "score_km2": 255799.45176384377,
       "events": [
+        {
+          "date": "1993-01-01",
+          "type": "end",
+          "entity_id": "ohm:2877331",
+          "name": "Czech and Slovak Federative Republic",
+          "area_km2": 127899.43655195534
+        },
         {
           "date": "1993-01-01",
           "type": "start",
@@ -50270,24 +50680,18 @@
       ]
     },
     {
-      "date": "2001",
-      "score_km2": 641755.9354336099,
+      "date": "2001-12-22",
+      "score_km2": 1283511.8708672198,
       "events": [
         {
-          "date": "2001",
+          "date": "2001-12-22",
           "type": "end",
           "entity_id": "ohm:2822859",
           "name": "Islamic Emirate of Afghanistan (1996\u20132001)",
           "area_km2": 641755.9354336099
-        }
-      ]
-    },
-    {
-      "date": "2002",
-      "score_km2": 641755.9354336099,
-      "events": [
+        },
         {
-          "date": "2002",
+          "date": "2001-12-22",
           "type": "start",
           "entity_id": "ohm:2822858",
           "name": "Transitional Islamic State of Afghanistan",
@@ -50511,35 +50915,29 @@
       ]
     },
     {
-      "date": "2011-07-08",
-      "score_km2": 2508175.633182054,
-      "events": [
-        {
-          "date": "2011-07-08",
-          "type": "end",
-          "entity_id": "ohm:2926753",
-          "name": "Sudan",
-          "area_km2": 2508175.633182054
-        }
-      ]
-    },
-    {
       "date": "2011-07-09",
-      "score_km2": 2531731.387363985,
+      "score_km2": 652656.0199371903,
       "events": [
-        {
-          "date": "2011-07-09",
-          "type": "start",
-          "entity_id": "ohm:2801039",
-          "name": "Sudan",
-          "area_km2": 1879075.367426795
-        },
         {
           "date": "2011-07-09",
           "type": "start",
           "entity_id": "ohm:2801038",
           "name": "South Sudan",
           "area_km2": 652656.0199371903
+        },
+        {
+          "date": "2011-07-09",
+          "type": "end",
+          "entity_id": "ohm:2926753",
+          "name": "Sudan",
+          "area_km2": 2508175.633182054
+        },
+        {
+          "date": "2011-07-09",
+          "type": "start",
+          "entity_id": "ohm:2801039",
+          "name": "Sudan",
+          "area_km2": 1879075.367426795
         }
       ]
     },
