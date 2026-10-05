@@ -4,7 +4,7 @@
   import Confetti from '../lib/game/Confetti.svelte';
   import AdSlot from '../lib/ads/AdSlot.svelte';
   import { evaluateGuess, gameStatusAfter, MAX_GUESSES, MIN_YEAR, validYearRange } from '../lib/game/logic';
-  import { shareText, BAND_BLOCK, DIRECTION_ARROW, HIT_MARK } from '../lib/game/share';
+  import { shareMessage, BAND_BLOCK, DIRECTION_ARROW, HIT_MARK } from '../lib/game/share';
   import type { ReportContext } from '../lib/feedback/report';
   import { loadPuzzle } from '../lib/game/puzzle';
   import type { Guess, Puzzle } from '../lib/game/types';
@@ -147,7 +147,7 @@
 
   async function copyShare() {
     if (!puzzle) return;
-    const text = shareText(puzzle.n, guesses, blankMode ?? false);
+    const text = shareMessage(puzzle.n, guesses, blankMode ?? false);
     // On a phone the native share sheet is the natural thing (and works without clipboard permission)
     if (typeof navigator.share === 'function' && window.matchMedia('(pointer: coarse)').matches) {
       try {

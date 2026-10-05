@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { shareText } from './share';
+import { shareMessage, shareText } from './share';
 import type { Guess } from './types';
 
 describe('shareText', () => {
@@ -39,5 +39,12 @@ describe('shareText', () => {
   it('marks Blank mode with a star', () => {
     const guesses: Guess[] = [{ year: 1977, band: 'hit', direction: null }];
     expect(shareText(1, guesses, true)).toContain('1/6 ★ (No labels)');
+  });
+});
+
+describe('shareMessage', () => {
+  it('ends with the site link on its own line', () => {
+    const guesses: Guess[] = [{ year: 1977, band: 'hit', direction: null }];
+    expect(shareMessage(1, guesses, false, 'https://yearth.fun')).toBe('Yearth #1 1/6\n🟩🎉\nhttps://yearth.fun');
   });
 });
