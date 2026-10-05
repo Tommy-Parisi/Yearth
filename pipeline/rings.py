@@ -40,16 +40,20 @@ def _way_points(member: dict) -> list[Point]:
     return [(p["lon"], p["lat"]) for p in member.get("geometry", []) if "lon" in p and "lat" in p]
 
 
-def assemble_rings(ways: list[list[Point]], close_gap_tolerance_deg: float = 0.01) -> list[list[Point]]:
+def assemble_rings(ways: list[list[Point]], close_gap_tolerance_deg: float = 0.25) -> list[list[Point]]:
     """Chains way segments into closed rings.
 
     A way that's already self-closed becomes its own ring immediately,
     rather than being offered up as a bridge candidate for other ways.
     The rest are greedily chained by matching either endpoint. A chain
     that ends up short of closing by less than `close_gap_tolerance_deg`
-    (~1km at the equator) is force-closed — small gaps are a known,
+    (~28km at the equator) is force-closed — small gaps are a known,
     common issue in historical boundary mapping, not a reason to
-    discard the whole ring.
+    discard the whole ring. The tolerance was 0.01 (~1km) originally, but
+    Argentina's and Chile's mainland rings both stop 0.136 degrees short
+    of closing; with the tight tolerance they were silently dropped,
+    leaving only their island rings (Chile rendered as two circles, and
+    Argentina as a single dot).
     """
     rings: list[list[Point]] = []
     open_ways: list[list[Point]] = []

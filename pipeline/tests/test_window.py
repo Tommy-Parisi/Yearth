@@ -68,5 +68,39 @@ class TestWindow(unittest.TestCase):
         self.assertIsNone(result["window"]["to"])
 
 
+
+
+class AcceptedYearTests(unittest.TestCase):
+    """The globe's own year must always be an accepted answer."""
+
+    def test_accepted_years_mirror_the_web_rule(self):
+        from window import accepted_years
+
+        # the spec's own example: 1975-06-25 .. 1980-04-18 reads "any year 1975-1979"
+        self.assertEqual(accepted_years({"from": "1975-06-25", "to": "1980-04-18"}), (1975, 1979))
+        # a window inside one calendar year still accepts that year
+        self.assertEqual(accepted_years({"from": "1977", "to": "1977-06-27"}), (1977, 1977))
+
+    def test_a_render_date_in_the_last_partial_year_is_rejected(self):
+        from window import render_year_is_accepted
+
+        win = {"from": "1990-11-15", "to": "1991-01-26"}
+        self.assertFalse(render_year_is_accepted("1991-01-01", win))  # globe says 1991, answer is 1990
+        self.assertTrue(render_year_is_accepted("1990-12-20", win))
+
+    def test_pick_render_date_always_lands_on_an_accepted_year(self):
+        from window import pick_render_date, render_year_is_accepted
+
+        for win in (
+            {"from": "1990-11-15", "to": "1991-01-26"},
+            {"from": "1947-12-30", "to": "1948-01-04"},
+            {"from": "1975-06-25", "to": "1980-04-18"},
+            {"from": "1977", "to": "1977-06-27"},
+        ):
+            date = pick_render_date(win)
+            self.assertTrue(render_year_is_accepted(date, win), (win, date))
+            self.assertTrue(win["from"] <= date < win["to"] or win["from"][:4] == date[:4], (win, date))
+
+
 if __name__ == "__main__":
     unittest.main()

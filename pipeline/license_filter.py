@@ -33,8 +33,10 @@ import sys
 from collections.abc import Iterator
 from pathlib import Path
 
+from shapely import make_valid
 from shapely.geometry import MultiPolygon, Point, Polygon, mapping
 from shapely.geometry.base import BaseGeometry
+from shapely.ops import unary_union
 
 sys.path.insert(0, str(Path(__file__).parent))
 from rings import relation_to_polygons  # noqa: E402
@@ -116,7 +118,23 @@ def build_geometry(members: list[dict]) -> BaseGeometry | None:
                 break
 
     polys = [Polygon(outer, holes=holes_by_outer[i]) for i, outer in enumerate(outer_polys)]
-    return polys[0] if len(polys) == 1 else MultiPolygon(polys)
+    geom = polys[0] if len(polys) == 1 else MultiPolygon(polys)
+    if not geom.is_valid:
+        geom = repair_geometry(polys)
+    return geom
+
+
+def repair_geometry(polys: list[Polygon]) -> BaseGeometry:
+    """Dissolves overlapping/nested outer shells instead of dropping the
+    relation. Australia's 1901-1983 relations, for example, have an island
+    ring nested inside another outer ring ("Nested shells"), which made the
+    whole country get discarded as invalid and left it off every globe."""
+    merged = unary_union([make_valid(p) for p in polys])
+    if merged.geom_type in ("Polygon", "MultiPolygon"):
+        return merged
+    # make_valid can emit stray lines/points alongside the polygons
+    areal = [g for g in getattr(merged, "geoms", []) if g.geom_type in ("Polygon", "MultiPolygon")]
+    return unary_union(areal) if areal else merged
 
 
 def entity_name(tags: dict) -> str:
