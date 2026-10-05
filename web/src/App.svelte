@@ -150,15 +150,13 @@
     flex-direction: column;
     height: 100%;
   }
-  /* A centred masthead: the wordmark on top, the navigation as a row of pills beneath it. */
+  /* A centred masthead, floating on the page with no bar behind it: the wordmark on top, the navigation as a row of pills beneath it. */
   header {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 0.7rem;
-    padding: 0.95rem 1rem 0.7rem;
-    background: var(--bar);
-    border-bottom: 1px solid var(--line);
+    padding: 0.95rem 1rem 0.4rem;
   }
   nav {
     display: flex;
