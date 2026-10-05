@@ -199,8 +199,6 @@
     justify-content: center;
     gap: 1.25rem;
     padding: 0.2rem 1rem;
-    background: var(--bar);
-    border-top: 1px solid var(--line);
     font-size: 0.68rem;
     line-height: 1.3;
   }
@@ -225,8 +223,6 @@
     align-items: center;
     gap: 0.75rem;
     padding: 0.5rem 1rem;
-    background: var(--bar);
-    border-bottom: 1px solid var(--line);
     font-size: 0.8rem;
   }
   .help p {
