@@ -11,7 +11,8 @@ import { defineConfig, type Plugin } from 'vite'
 // frame-src), or its ads will be blocked.
 const CSP = [
   "default-src 'self'",
-  "script-src 'self'",
+  // Google's AdSense loader, for site verification (see index.html). Real ad rendering will need more hosts.
+  "script-src 'self' https://pagead2.googlesyndication.com",
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data:",
   "font-src 'self'",
