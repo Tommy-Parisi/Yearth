@@ -16,7 +16,7 @@ The answer is a window, not a single year: the span during which that exact set 
 
 ### Rules
 
-- One puzzle per day, identical for everyone, rolling over at 00:00 UTC. Puzzle number = days since launch.
+- One puzzle per day, identical for everyone, rolling over at midnight US Eastern (EST in winter, EDT in summer). Puzzle number = days since launch.
 - Six guesses. Year range 1800 to the present (launch range set by the data audit), entered by slider or typed.
 - Each miss returns a direction (earlier/later) and a distance band to the nearest edge of the window.
 - The window shown at the end, e.g. "Correct: any year 1975–1979".
@@ -28,10 +28,9 @@ The answer is a window, not a single year: the span during which that exact set 
 | Warm | 6–15 years            | 🟧 |
 | Cold | 16+ years             | 🟥 |
 
-### Hints, spent automatically on misses
+### Hints
 
-- After miss 3: names switch on for players in Blank mode.
-- After miss 5: one tell region pulses (the boundary event closest to your last guess).
+None. Earlier drafts switched names on after miss 3 in Blank mode and pulsed a tell region after miss 5; both were dropped (2026-10-04). Blank mode stays borders-only for the whole game.
 
 ### Modes
 
@@ -147,7 +146,7 @@ Target payload per day: under 300 KB of TopoJSON for the globe, plus the app bun
 
 **Ads.** One display network (AdSense to start) behind a consent banner for EU/UK visitors. Ads sit below the guess bar and on the reveal screen, never over the globe, and load after the puzzle renders so they don't slow the first spin. The `lib/ads/` component keeps the network swappable.
 
-The client loads the puzzle for today's UTC date, renders its globe, and checks guesses locally. Answers are visible to anyone who opens dev tools; Wordle accepted the same trade, and the window is lightly encoded so it isn't readable at a glance.
+The client loads the puzzle for today's Eastern date, renders its globe, and checks guesses locally. Answers are visible to anyone who opens dev tools; Wordle accepted the same trade, and the window is lightly encoded so it isn't readable at a glance.
 
 Later, optional: a Cloudflare Worker + KV for global stats ("38% solved in 3").
 

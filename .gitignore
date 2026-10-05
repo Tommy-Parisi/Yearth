@@ -21,3 +21,8 @@ __pycache__/
 
 # Local tool/session state
 .claude/
+
+# The planned schedule lists every upcoming puzzle's answer in plain text. It is regenerated from the
+# seed (python pipeline/schedule.py), so it stays out of git: it would spoil the whole run if this
+# repo were ever made public.
+build/schedule.json

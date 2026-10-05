@@ -6,20 +6,51 @@ secret date, and guess the year from its borders and names in six tries.
 Full design — gameplay, data model, build pipeline, milestones — is in
 [SPEC.md](SPEC.md).
 
-## Status: M0 spike
+## Status: playable demo
 
-The dated-borders data pipeline (`pipeline/`) doesn't exist yet. What's here
-is the globe renderer, proven against a present-day placeholder dataset
-(`world-atlas`'s 110m countries, via Natural Earth) so the interaction and
-look are validated before the data work starts.
+Daily and Practice modes, six guesses, bands, share text, local stats, and
+ad slots + consent banner, running on 5 hand-exported puzzles
+(`web/public/puzzles/`). The daily puzzle cycles through them until
+`schedule.py` exists. Not yet in the demo: the miss-5 "pulsing tell" hint,
+the reveal time scrubber, and real ads/global stats (both need config).
 
 ```
 cd web
 npm install
-npm run dev
+npm run dev      # or: npm run build && npm run preview
 ```
 
-Drag to spin, scroll/pinch to zoom.
+## Configuration
+
+Copy `web/.env.example` to `web/.env.production` before building. The one setting a launch needs
+is `VITE_FEEDBACK_URL` (where feedback reports go); the ad and stats settings can wait.
+
+## Deploying (GitHub Pages)
+
+`.github/workflows/deploy.yml` builds `web/` and publishes it on every push to `main`. One-time setup:
+
+1. Repo **Settings -> Pages -> Source: GitHub Actions**.
+2. **Custom domain: `yearth.fun`**, then tick *Enforce HTTPS* once the certificate is issued.
+3. At your DNS provider, point the apex domain at GitHub: four `A` records for `yearth.fun` to
+   `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, and a `CNAME` for `www`
+   to `<your-github-username>.github.io`.
+
+The game's data is the finished globes and puzzle files in `web/public`, committed to the repo. The raw
+data (`data/atlas`, `data/raw`, ~10 GB) is git-ignored and never leaves your machine; new puzzles are
+built locally with the pipeline and committed. Note: Pages from a *private* repo needs a paid GitHub
+plan, and the published site is public either way.
+
+## Pipeline
+
+```
+python pipeline/export.py 1977-06-01 --n 1    # one globe + its puzzle file into web/public
+python pipeline/gaps.py --events 1946 2020    # find holes in the data (slow; run after data changes)
+python -m unittest pipeline.tests.test_window pipeline.tests.test_land pipeline.tests.test_undefined pipeline.tests.test_seal pipeline.tests.test_export
+```
+
+Hand fixes to the data live in `data/overrides.yaml` and `data/undefined_borders.yaml`.
+Puzzle files carry their answer sealed (`pipeline/seal.py` / `web/src/lib/game/seal.ts`) and globe
+filenames are opaque hashes, so neither spells out the date.
 
 ## Repo layout
 
