@@ -17,6 +17,8 @@ from schedule import (  # noqa: E402
     NO_OVERLAP_WITHIN_DAYS,
     WEEKDAY_MIN_DAYS,
     Candidate,
+    build_candidates,
+    date_has_hole,
     select_daily,
     select_practice,
 )
@@ -74,6 +76,44 @@ class SelectDailyTests(unittest.TestCase):
     def test_fails_loudly_when_the_pool_runs_dry(self):
         with self.assertRaises(RuntimeError):
             select_daily(pool(n_wide=3, n_narrow=3), self.launch, 40)
+
+
+def bp(date: str, score: float = 50000.0) -> dict:
+    return {"date": date, "score_km2": score, "events": []}
+
+
+class BuildCandidatesTests(unittest.TestCase):
+    def test_the_same_instant_spelled_two_ways_is_one_breakpoint_in_any_order(self):
+        # "1960" and "1960-01-01" are the same instant. However the list is ordered, the windows are the same.
+        a = [bp("1955-03-01"), bp("1960"), bp("1960-01-01"), bp("1964-06-01")]
+        b = [bp("1964-06-01"), bp("1960-01-01"), bp("1960"), bp("1955-03-01")]
+        key = lambda cs: [(c.window_from[:4], c.window_to[:4], c.days, c.render_date) for c in cs]  # noqa: E731
+        self.assertEqual(key(build_candidates(a, [])), key(build_candidates(b, [])))
+        self.assertEqual(len(build_candidates(a, [])), 2)  # 1955-1960 and 1960-1964; never a zero-length window
+
+    def test_a_window_is_weighed_by_the_larger_score_of_a_duplicated_instant(self):
+        # one spelling of 1960 is below the visibility threshold, the other is above: the instant counts as visible
+        cs = build_candidates([bp("1955-03-01"), bp("1960", 100.0), bp("1960-01-01", 60000.0), bp("1964-06-01")], [])
+        self.assertEqual(len(cs), 2)
+
+
+class CoverageTests(unittest.TestCase):
+    gaps = [{"from": "1950-01-01", "to": "1951-01-01", "area_sq_deg": 50.0, "lon": 0.0, "lat": 0.0}]
+
+    def test_the_exact_precheck_wins_when_it_has_the_date(self):
+        covered = {"1950-06-01": {"uncovered_sq_deg": 0.2}}
+        # the (stale) gap scan says this date is inside a hole; the precheck says it is fully covered
+        self.assertFalse(date_has_hole("1950-06-01", self.gaps, covered))
+        holey = {"1950-06-01": {"uncovered_sq_deg": 12.5}}
+        self.assertTrue(date_has_hole("1950-06-01", [], holey))
+
+    def test_the_threshold_is_one_square_degree(self):
+        self.assertFalse(date_has_hole("1960-01-01", [], {"1960-01-01": {"uncovered_sq_deg": 0.99}}))
+        self.assertTrue(date_has_hole("1960-01-01", [], {"1960-01-01": {"uncovered_sq_deg": 1.0}}))
+
+    def test_falls_back_to_the_gap_scan_for_dates_the_precheck_did_not_cover(self):
+        self.assertTrue(date_has_hole("1950-06-01", self.gaps, {"1999-01-01": {"uncovered_sq_deg": 0.0}}))
+        self.assertFalse(date_has_hole("1960-06-01", self.gaps, None))
 
 
 class SelectPracticeTests(unittest.TestCase):

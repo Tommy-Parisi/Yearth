@@ -82,18 +82,50 @@ def export_globe(date: str, out_path: Path, undefined_path: Path, cache: "Featur
     for f in borders:
         f["properties"]["name"] = display_name(f["properties"]["name"])
     apply_tints(borders)  # colonial-power tint (data/powers.yaml); the renderer reads `tint` / `dep`
-    fc = {"type": "FeatureCollection", "features": borders}
     # Undefined/disputed borders ship as a tiny separate file the renderer
     # draws dashed (see undefined.py); 3 decimals is ~100 m, plenty for lines.
     for line in dashed:
         line["geometry"] = mapping(shape(line["geometry"]).simplify(DASHED_SIMPLIFY_DEG))
     undefined_path.write_text(json.dumps(_round_coords({"type": "FeatureCollection", "features": dashed}), separators=(",", ":")))
 
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    # mapshaper occasionally flips the ring of a microscopic feature (Monaco clipped to a 0.07 km2 sliver of
+    # the land mask), and d3 reads a flipped ring as "everything except this shape". The validator catches
+    # it; if the offenders are all invisibly small they are dropped and the globe rebuilt once. A large
+    # offender is a real bug and still fails the export.
+    # Dropping one can shift the cleanup enough to flip another (1937: a border-strip sliver, then Monaco), so
+    # this repeats a few rounds; a failure that is not purely microscopic features still raises at once.
+    for attempt in range(MAX_RESCUE_ROUNDS + 1):
+        _run_mapshaper({"type": "FeatureCollection", "features": borders}, out_path)
+        try:
+            validate_globe(out_path)
+            return
+        except RuntimeError as err:
+            tiny = tiny_inverted_features(borders, str(err))
+            if attempt == MAX_RESCUE_ROUNDS or not tiny:
+                raise
+            print(f"{date}: dropping microscopic feature(s) that mapshaper inverts: {sorted(tiny)}", file=sys.stderr)
+            borders = [f for f in borders if f["properties"]["name"] not in tiny]
+
+
+MAX_RESCUE_ROUNDS = 5
+TINY_FEATURE_SQ_DEG = 1e-3  # ~10 km2 at the equator: far below anything visible on a globe
+
+
+def tiny_inverted_features(borders: list[dict], validator_error: str) -> set[str]:
+    """Names the validator reported as inverted, but only if EVERY one of them is microscopic (else empty:
+    something big is wrong and the export should fail rather than quietly lose a country)."""
+    offenders = set(re.findall(r'inverted winding: "([^"]+)"', validator_error))
+    if not offenders:
+        return set()
+    small = {f["properties"]["name"] for f in borders if shape(f["geometry"]).area < TINY_FEATURE_SQ_DEG}
+    return offenders if offenders <= small else set()
+
+
+def _run_mapshaper(fc: dict, out_path: Path) -> None:
     with tempfile.NamedTemporaryFile(mode="w", suffix=".geojson", delete=False) as f:
         json.dump(fc, f)
         tmp_path = f.name
-
-    out_path.parent.mkdir(parents=True, exist_ok=True)
     try:
         subprocess.run(
             [
@@ -122,7 +154,6 @@ def export_globe(date: str, out_path: Path, undefined_path: Path, cache: "Featur
         raise
     finally:
         Path(tmp_path).unlink(missing_ok=True)
-    validate_globe(out_path)
 
 
 # OHM disambiguates a renamed entity by appending its years, e.g. "Japan (1972-1977)" or

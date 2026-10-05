@@ -1,0 +1,1643 @@
+[
+  {
+    "from": "1917-11-07",
+    "to": "1917-12-06",
+    "area_sq_deg": 3478.6,
+    "lon": 90.9,
+    "lat": 59.2,
+    "near": [
+      "Uzbekistan",
+      "Ukraine",
+      "Turkmenistan",
+      "Turkey",
+      "Tajikistan"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1909-01-01",
+    "area_sq_deg": 1262.8,
+    "lon": 17.0,
+    "lat": 17.3,
+    "near": [
+      "Uganda",
+      "Tunisia",
+      "Togo",
+      "Tanzania",
+      "S. Sudan"
+    ]
+  },
+  {
+    "from": "1898-07-06",
+    "to": "1898-07-07",
+    "area_sq_deg": 834.8,
+    "lon": -99.1,
+    "lat": 39.5,
+    "near": [
+      "United States of America",
+      "Mexico",
+      "Canada"
+    ]
+  },
+  {
+    "from": "1910-08-19",
+    "to": "1910-08-20",
+    "area_sq_deg": 834.8,
+    "lon": -99.1,
+    "lat": 39.5,
+    "near": [
+      "United States of America",
+      "Mexico",
+      "Canada"
+    ]
+  },
+  {
+    "from": "1914-01-01",
+    "to": "1914-07-01",
+    "area_sq_deg": 686.7,
+    "lon": 134.4,
+    "lat": -25.6,
+    "near": [
+      "Australia"
+    ]
+  },
+  {
+    "from": "1898-11-02",
+    "to": "1899-03-24",
+    "area_sq_deg": 343.5,
+    "lon": -66.4,
+    "lat": -35.2,
+    "near": [
+      "Uruguay",
+      "Peru",
+      "Paraguay",
+      "Chile",
+      "Brazil"
+    ]
+  },
+  {
+    "from": "1910-08-19",
+    "to": "1910-08-20",
+    "area_sq_deg": 267.5,
+    "lon": -152.7,
+    "lat": 64.6,
+    "near": [
+      "United States of America",
+      "Canada"
+    ]
+  },
+  {
+    "from": "1898-07-06",
+    "to": "1898-07-07",
+    "area_sq_deg": 259.6,
+    "lon": -153.3,
+    "lat": 64.8,
+    "near": [
+      "United States of America",
+      "Canada"
+    ]
+  },
+  {
+    "from": "1920-04-06",
+    "to": "1922-11-15",
+    "area_sq_deg": 229.9,
+    "lon": 124.7,
+    "lat": 52.0,
+    "near": [
+      "Russia",
+      "North Korea",
+      "Mongolia",
+      "China"
+    ]
+  },
+  {
+    "from": "1940-06-22",
+    "to": "1940-06-25",
+    "area_sq_deg": 212.6,
+    "lon": 2.7,
+    "lat": 28.1,
+    "near": [
+      "Tunisia",
+      "Niger",
+      "Morocco",
+      "W. Sahara",
+      "Mauritania"
+    ]
+  },
+  {
+    "from": "1944-08-09",
+    "to": "1945-04-22",
+    "area_sq_deg": 212.6,
+    "lon": 2.7,
+    "lat": 28.1,
+    "near": [
+      "Tunisia",
+      "Niger",
+      "Morocco",
+      "W. Sahara",
+      "Mauritania"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1932-09-23",
+    "area_sq_deg": 188.4,
+    "lon": 46.0,
+    "lat": 23.8,
+    "near": [
+      "Yemen",
+      "United Arab Emirates",
+      "Syria",
+      "Saudi Arabia",
+      "Qatar"
+    ]
+  },
+  {
+    "from": "1897-01-01",
+    "to": "1898-01-01",
+    "area_sq_deg": 174.3,
+    "lon": 38.7,
+    "lat": 33.6,
+    "near": [
+      "Yemen",
+      "Turkey",
+      "Syria",
+      "Saudi Arabia",
+      "Qatar"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1891-01-01",
+    "area_sq_deg": 148.3,
+    "lon": 27.2,
+    "lat": -15.8,
+    "near": [
+      "Zimbabwe",
+      "Zambia",
+      "Tanzania",
+      "South Africa",
+      "Namibia"
+    ]
+  },
+  {
+    "from": "1943-01-01",
+    "to": "1943-05-13",
+    "area_sq_deg": 147.4,
+    "lon": 18.0,
+    "lat": 27.0,
+    "near": [
+      "Tunisia",
+      "Sudan",
+      "Niger",
+      "Libya",
+      "Egypt"
+    ]
+  },
+  {
+    "from": "1933-01-01",
+    "to": "1934-01-01",
+    "area_sq_deg": 139.4,
+    "lon": 17.7,
+    "lat": 27.4,
+    "near": [
+      "Tunisia",
+      "Sudan",
+      "Niger",
+      "Libya",
+      "Egypt"
+    ]
+  },
+  {
+    "from": "1936-05-09",
+    "to": "1936-06-01",
+    "area_sq_deg": 92.7,
+    "lon": 39.6,
+    "lat": 8.6,
+    "near": [
+      "S. Sudan",
+      "Sudan",
+      "Somalia",
+      "Somaliland",
+      "Kenya"
+    ]
+  },
+  {
+    "from": "1919-06-28",
+    "to": "1920-01-10",
+    "area_sq_deg": 76.7,
+    "lon": 34.8,
+    "lat": -6.3,
+    "near": [
+      "Zambia",
+      "Uganda",
+      "Tanzania",
+      "Rwanda",
+      "Mozambique"
+    ]
+  },
+  {
+    "from": "1890-01-01",
+    "to": "1891-01-01",
+    "area_sq_deg": 69.8,
+    "lon": 35.5,
+    "lat": -17.2,
+    "near": [
+      "Zimbabwe",
+      "Zambia",
+      "Tanzania",
+      "eSwatini",
+      "South Africa"
+    ]
+  },
+  {
+    "from": "1918-10-31",
+    "to": "1921-07-26",
+    "area_sq_deg": 67.6,
+    "lon": 19.4,
+    "lat": 47.9,
+    "near": [
+      "Ukraine",
+      "Switzerland",
+      "Slovakia",
+      "Slovenia",
+      "Serbia"
+    ]
+  },
+  {
+    "from": "1897-01-01",
+    "to": "1898-01-01",
+    "area_sq_deg": 67.4,
+    "lon": 35.5,
+    "lat": -17.3,
+    "near": [
+      "Zimbabwe",
+      "Zambia",
+      "Tanzania",
+      "eSwatini",
+      "South Africa"
+    ]
+  },
+  {
+    "from": "1892-01-01",
+    "to": "1893-01-01",
+    "area_sq_deg": 67.3,
+    "lon": 35.5,
+    "lat": -17.3,
+    "near": [
+      "Zimbabwe",
+      "Zambia",
+      "Tanzania",
+      "eSwatini",
+      "South Africa"
+    ]
+  },
+  {
+    "from": "1925-01-01",
+    "to": "1926-01-01",
+    "area_sq_deg": 66.9,
+    "lon": 35.6,
+    "lat": -17.3,
+    "near": [
+      "Zimbabwe",
+      "Zambia",
+      "Tanzania",
+      "eSwatini",
+      "South Africa"
+    ]
+  },
+  {
+    "from": "1889-01-01",
+    "to": "1893-10-02",
+    "area_sq_deg": 65.0,
+    "lon": 102.0,
+    "lat": 15.7,
+    "near": [
+      "Vietnam",
+      "Thailand",
+      "Malaysia",
+      "Laos",
+      "China"
+    ]
+  },
+  {
+    "from": "1940-06-22",
+    "to": "1940-06-25",
+    "area_sq_deg": 63.3,
+    "lon": 2.5,
+    "lat": 46.6,
+    "near": [
+      "Switzerland",
+      "Spain",
+      "Monaco",
+      "Luxembourg",
+      "Italy"
+    ]
+  },
+  {
+    "from": "1944-08-09",
+    "to": "1945-04-22",
+    "area_sq_deg": 59.9,
+    "lon": 2.3,
+    "lat": 46.5,
+    "near": [
+      "Switzerland",
+      "Spain",
+      "Monaco",
+      "Luxembourg",
+      "Italy"
+    ]
+  },
+  {
+    "from": "1918-01-24",
+    "to": "1922-04-18",
+    "area_sq_deg": 44.4,
+    "lon": 25.1,
+    "lat": 55.0,
+    "near": [
+      "Ukraine",
+      "Russia",
+      "Poland",
+      "Lithuania",
+      "Latvia"
+    ]
+  },
+  {
+    "from": "1945-03-10",
+    "to": "1945-04-08",
+    "area_sq_deg": 43.6,
+    "lon": 105.5,
+    "lat": 17.3,
+    "near": [
+      "Vietnam",
+      "Thailand",
+      "Laos",
+      "China",
+      "Cambodia"
+    ]
+  },
+  {
+    "from": "1945-05-08",
+    "to": "1945-08-01",
+    "area_sq_deg": 41.0,
+    "lon": 19.3,
+    "lat": 52.2,
+    "near": [
+      "Ukraine",
+      "Slovakia",
+      "Russia",
+      "Romania",
+      "Poland"
+    ]
+  },
+  {
+    "from": "1897-01-01",
+    "to": "1898-01-01",
+    "area_sq_deg": 34.5,
+    "lon": 22.7,
+    "lat": 42.3,
+    "near": [
+      "Turkey",
+      "Serbia",
+      "Romania",
+      "Montenegro",
+      "North Macedonia"
+    ]
+  },
+  {
+    "from": "1920-08-10",
+    "to": "1932-09-23",
+    "area_sq_deg": 32.1,
+    "lon": 40.7,
+    "lat": 23.9,
+    "near": [
+      "Yemen",
+      "Saudi Arabia",
+      "Qatar",
+      "Kuwait",
+      "Jordan"
+    ]
+  },
+  {
+    "from": "1922-12-04",
+    "to": "1922-12-05",
+    "area_sq_deg": 29.7,
+    "lon": -2.5,
+    "lat": 53.9,
+    "near": [
+      "United Kingdom"
+    ]
+  },
+  {
+    "from": "1945-09-01",
+    "to": "1945-09-02",
+    "area_sq_deg": 27.6,
+    "lon": 106.3,
+    "lat": 16.7,
+    "near": [
+      "Vietnam",
+      "Laos",
+      "China",
+      "Cambodia"
+    ]
+  },
+  {
+    "from": "1941-04-06",
+    "to": "1941-04-22",
+    "area_sq_deg": 27.5,
+    "lon": 18.9,
+    "lat": 44.1,
+    "near": [
+      "Slovenia",
+      "Serbia",
+      "Romania",
+      "Montenegro",
+      "North Macedonia"
+    ]
+  },
+  {
+    "from": "1939-10-06",
+    "to": "1939-10-26",
+    "area_sq_deg": 24.3,
+    "lon": 20.1,
+    "lat": 51.7,
+    "near": [
+      "Ukraine",
+      "Slovakia",
+      "Poland",
+      "Czechia",
+      "Belarus"
+    ]
+  },
+  {
+    "from": "1944-04-01",
+    "to": "1945-03-09",
+    "area_sq_deg": 23.6,
+    "lon": 25.1,
+    "lat": 45.6,
+    "near": [
+      "Ukraine",
+      "Serbia",
+      "Romania",
+      "Moldova",
+      "Hungary"
+    ]
+  },
+  {
+    "from": "1943-09-08",
+    "to": "1943-09-23",
+    "area_sq_deg": 22.8,
+    "lon": 11.1,
+    "lat": 44.6,
+    "near": [
+      "Vatican",
+      "Switzerland",
+      "Slovenia",
+      "San Marino",
+      "Monaco"
+    ]
+  },
+  {
+    "from": "1917-11-07",
+    "to": "1917-12-06",
+    "area_sq_deg": 22.2,
+    "lon": -175.9,
+    "lat": 66.5,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1903-12-29",
+    "to": "1906-02-11",
+    "area_sq_deg": 20.3,
+    "lon": 16.6,
+    "lat": 6.1,
+    "near": [
+      "Dem. Rep. Congo",
+      "Congo",
+      "Chad",
+      "Central African Rep.",
+      "Cameroon"
+    ]
+  },
+  {
+    "from": "1944-01-01",
+    "to": "1945-03-09",
+    "area_sq_deg": 19.0,
+    "lon": 21.0,
+    "lat": 47.3,
+    "near": [
+      "Ukraine",
+      "Slovakia",
+      "Slovenia",
+      "Serbia",
+      "Romania"
+    ]
+  },
+  {
+    "from": "1914-01-01",
+    "to": "1914-07-01",
+    "area_sq_deg": 17.8,
+    "lon": 144.4,
+    "lat": -7.8,
+    "near": [
+      "Papua New Guinea",
+      "Indonesia"
+    ]
+  },
+  {
+    "from": "1917-09-14",
+    "to": "1917-12-06",
+    "area_sq_deg": 15.9,
+    "lon": 23.7,
+    "lat": 55.1,
+    "near": [
+      "Russia",
+      "Poland",
+      "Lithuania",
+      "Latvia",
+      "Belarus"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1925-08-14",
+    "area_sq_deg": 15.8,
+    "lon": 15.9,
+    "lat": 78.6,
+    "near": [
+      "Norway"
+    ]
+  },
+  {
+    "from": "1918-01-01",
+    "to": "1919-01-01",
+    "area_sq_deg": 15.8,
+    "lon": 26.3,
+    "lat": 45.2,
+    "near": [
+      "Ukraine",
+      "Serbia",
+      "Romania",
+      "Moldova",
+      "Bulgaria"
+    ]
+  },
+  {
+    "from": "1913-08-29",
+    "to": "1913-08-30",
+    "area_sq_deg": 15.2,
+    "lon": 26.2,
+    "lat": 45.3,
+    "near": [
+      "Ukraine",
+      "Serbia",
+      "Romania",
+      "Moldova",
+      "Bulgaria"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1916-09-20",
+    "area_sq_deg": 14.8,
+    "lon": 60.4,
+    "lat": 75.3,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1917-11-07",
+    "to": "1917-12-06",
+    "area_sq_deg": 14.8,
+    "lon": 60.4,
+    "lat": 75.3,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1918-01-24",
+    "to": "1920-01-01",
+    "area_sq_deg": 14.8,
+    "lon": 60.4,
+    "lat": 75.3,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1918-12-01",
+    "to": "1920-11-12",
+    "area_sq_deg": 14.8,
+    "lon": 16.9,
+    "lat": 44.9,
+    "near": [
+      "Slovenia",
+      "Serbia",
+      "Montenegro",
+      "Italy",
+      "Hungary"
+    ]
+  },
+  {
+    "from": "1912-03-30",
+    "to": "1926-05-27",
+    "area_sq_deg": 14.7,
+    "lon": -6.2,
+    "lat": 31.5,
+    "near": [
+      "Morocco",
+      "Algeria"
+    ]
+  },
+  {
+    "from": "1918-11-11",
+    "to": "1922-04-18",
+    "area_sq_deg": 14.6,
+    "lon": 20.7,
+    "lat": 51.9,
+    "near": [
+      "Ukraine",
+      "Russia",
+      "Poland",
+      "Lithuania",
+      "Latvia"
+    ]
+  },
+  {
+    "from": "1940-08-03",
+    "to": "1941-02-25",
+    "area_sq_deg": 14.1,
+    "lon": 46.3,
+    "lat": 9.7,
+    "near": [
+      "Somalia",
+      "Somaliland",
+      "Ethiopia",
+      "Djibouti"
+    ]
+  },
+  {
+    "from": "1913-05-30",
+    "to": "1913-08-10",
+    "area_sq_deg": 11.5,
+    "lon": 22.5,
+    "lat": 41.2,
+    "near": [
+      "Turkey",
+      "Serbia",
+      "Montenegro",
+      "North Macedonia",
+      "Kosovo"
+    ]
+  },
+  {
+    "from": "1918-11-24",
+    "to": "1920-11-12",
+    "area_sq_deg": 11.5,
+    "lon": 20.7,
+    "lat": 43.5,
+    "near": [
+      "Slovenia",
+      "Serbia",
+      "Romania",
+      "Montenegro",
+      "North Macedonia"
+    ]
+  },
+  {
+    "from": "1922-12-04",
+    "to": "1922-12-06",
+    "area_sq_deg": 11.2,
+    "lon": -7.9,
+    "lat": 53.4,
+    "near": [
+      "United Kingdom",
+      "Ireland"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1906-01-01",
+    "area_sq_deg": 10.2,
+    "lon": 105.3,
+    "lat": 12.3,
+    "near": [
+      "Vietnam",
+      "Cambodia"
+    ]
+  },
+  {
+    "from": "1940-08-04",
+    "to": "1940-08-05",
+    "area_sq_deg": 9.8,
+    "lon": 25.0,
+    "lat": 56.9,
+    "near": [
+      "Russia",
+      "Lithuania",
+      "Latvia",
+      "Estonia",
+      "Belarus"
+    ]
+  },
+  {
+    "from": "1940-06-16",
+    "to": "1940-07-21",
+    "area_sq_deg": 9.7,
+    "lon": 25.0,
+    "lat": 56.9,
+    "near": [
+      "Russia",
+      "Lithuania",
+      "Latvia",
+      "Estonia",
+      "Belarus"
+    ]
+  },
+  {
+    "from": "1937-12-28",
+    "to": "1937-12-29",
+    "area_sq_deg": 9.3,
+    "lon": -8.1,
+    "lat": 53.2,
+    "near": [
+      "United Kingdom",
+      "Ireland"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1916-09-20",
+    "area_sq_deg": 8.4,
+    "lon": 54.4,
+    "lat": 72.0,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1917-11-07",
+    "to": "1917-12-06",
+    "area_sq_deg": 8.4,
+    "lon": 54.4,
+    "lat": 72.0,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1918-01-24",
+    "to": "1920-01-01",
+    "area_sq_deg": 8.4,
+    "lon": 54.4,
+    "lat": 72.0,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1916-09-20",
+    "area_sq_deg": 7.3,
+    "lon": 140.6,
+    "lat": 75.4,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1917-11-07",
+    "to": "1917-12-06",
+    "area_sq_deg": 7.3,
+    "lon": 140.6,
+    "lat": 75.4,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1920-01-10",
+    "to": "1922-04-18",
+    "area_sq_deg": 7.3,
+    "lon": 18.1,
+    "lat": 52.9,
+    "near": [
+      "Russia",
+      "Poland",
+      "Lithuania",
+      "Czechia"
+    ]
+  },
+  {
+    "from": "1914-01-01",
+    "to": "1914-07-01",
+    "area_sq_deg": 7.0,
+    "lon": 146.6,
+    "lat": -42.0,
+    "near": [
+      "Australia"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1925-08-14",
+    "area_sq_deg": 6.7,
+    "lon": 22.8,
+    "lat": 79.8,
+    "near": [
+      "Norway"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1908-01-01",
+    "area_sq_deg": 6.3,
+    "lon": 97.0,
+    "lat": 79.5,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1917-11-07",
+    "to": "1917-12-06",
+    "area_sq_deg": 6.3,
+    "lon": 97.0,
+    "lat": 79.5,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1939-03-14",
+    "to": "1939-03-16",
+    "area_sq_deg": 6.1,
+    "lon": 15.5,
+    "lat": 49.6,
+    "near": [
+      "Slovakia",
+      "Poland",
+      "Germany",
+      "Czechia",
+      "Austria"
+    ]
+  },
+  {
+    "from": "1918-01-24",
+    "to": "1919-01-01",
+    "area_sq_deg": 6.0,
+    "lon": 28.5,
+    "lat": 46.9,
+    "near": [
+      "Ukraine",
+      "Romania",
+      "Moldova"
+    ]
+  },
+  {
+    "from": "1944-09-03",
+    "to": "1945-04-22",
+    "area_sq_deg": 5.9,
+    "lon": 4.0,
+    "lat": 50.5,
+    "near": [
+      "Netherlands",
+      "Luxembourg",
+      "Germany",
+      "France",
+      "Belgium"
+    ]
+  },
+  {
+    "from": "1887-10-17",
+    "to": "1906-01-01",
+    "area_sq_deg": 5.8,
+    "lon": 106.1,
+    "lat": 10.6,
+    "near": [
+      "Vietnam",
+      "Cambodia"
+    ]
+  },
+  {
+    "from": "1917-11-07",
+    "to": "1917-12-06",
+    "area_sq_deg": 5.5,
+    "lon": 142.7,
+    "lat": 51.8,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1897-01-01",
+    "area_sq_deg": 5.3,
+    "lon": 31.5,
+    "lat": -27.5,
+    "near": [
+      "eSwatini",
+      "South Africa",
+      "Mozambique"
+    ]
+  },
+  {
+    "from": "1945-04-04",
+    "to": "1945-05-08",
+    "area_sq_deg": 5.3,
+    "lon": 19.5,
+    "lat": 48.8,
+    "near": [
+      "Ukraine",
+      "Slovakia",
+      "Poland",
+      "Hungary",
+      "Czechia"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1909-07-09",
+    "area_sq_deg": 5.2,
+    "lon": 102.5,
+    "lat": 4.3,
+    "near": [
+      "Thailand",
+      "Malaysia"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1908-01-01",
+    "area_sq_deg": 4.7,
+    "lon": 94.8,
+    "lat": 80.6,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1917-11-07",
+    "to": "1917-12-06",
+    "area_sq_deg": 4.7,
+    "lon": 94.8,
+    "lat": 80.6,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1908-01-01",
+    "area_sq_deg": 4.5,
+    "lon": 102.4,
+    "lat": 78.6,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1917-11-07",
+    "to": "1917-12-06",
+    "area_sq_deg": 4.5,
+    "lon": 102.4,
+    "lat": 78.6,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1905-01-01",
+    "to": "1905-09-05",
+    "area_sq_deg": 4.2,
+    "lon": 142.7,
+    "lat": 48.4,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1898-11-02",
+    "to": "1899-03-24",
+    "area_sq_deg": 3.8,
+    "lon": -69.6,
+    "lat": -53.8,
+    "near": [
+      "Chile",
+      "Argentina"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1906-01-01",
+    "area_sq_deg": 3.4,
+    "lon": 104.2,
+    "lat": 19.3,
+    "near": [
+      "Vietnam",
+      "Laos"
+    ]
+  },
+  {
+    "from": "1895-04-17",
+    "to": "1895-05-08",
+    "area_sq_deg": 3.2,
+    "lon": 121.0,
+    "lat": 23.8,
+    "near": [
+      "Taiwan"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1925-08-14",
+    "area_sq_deg": 2.7,
+    "lon": 22.3,
+    "lat": 77.9,
+    "near": [
+      "Norway"
+    ]
+  },
+  {
+    "from": "1893-11-12",
+    "to": "1895-03-11",
+    "area_sq_deg": 2.4,
+    "lon": 72.4,
+    "lat": 37.9,
+    "near": [
+      "Tajikistan",
+      "China",
+      "Afghanistan"
+    ]
+  },
+  {
+    "from": "1890-01-01",
+    "to": "1895-06-16",
+    "area_sq_deg": 2.3,
+    "lon": -15.1,
+    "lat": 15.3,
+    "near": [
+      "Senegal"
+    ]
+  },
+  {
+    "from": "1891-01-01",
+    "to": "1893-11-12",
+    "area_sq_deg": 2.3,
+    "lon": 63.2,
+    "lat": 29.8,
+    "near": [
+      "Pakistan",
+      "Iran",
+      "Afghanistan"
+    ]
+  },
+  {
+    "from": "1918-11-28",
+    "to": "1920-11-12",
+    "area_sq_deg": 2.0,
+    "lon": 19.5,
+    "lat": 42.8,
+    "near": [
+      "Serbia",
+      "Montenegro",
+      "Kosovo",
+      "Bosnia and Herz.",
+      "Albania"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1900-06-27",
+    "area_sq_deg": 1.9,
+    "lon": 10.5,
+    "lat": 1.6,
+    "near": [
+      "Gabon",
+      "Eq. Guinea",
+      "Cameroon"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1916-09-20",
+    "area_sq_deg": 1.9,
+    "lon": 148.4,
+    "lat": 75.1,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1917-11-07",
+    "to": "1917-12-06",
+    "area_sq_deg": 1.9,
+    "lon": 148.4,
+    "lat": 75.1,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1918-11-11",
+    "to": "1918-11-22",
+    "area_sq_deg": 1.8,
+    "lon": 7.1,
+    "lat": 48.6,
+    "near": [
+      "Switzerland",
+      "Luxembourg",
+      "Germany",
+      "France",
+      "Belgium"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1906-01-01",
+    "area_sq_deg": 1.7,
+    "lon": 105.8,
+    "lat": 16.5,
+    "near": [
+      "Vietnam",
+      "Thailand",
+      "Laos"
+    ]
+  },
+  {
+    "from": "1888-01-01",
+    "to": "1895-06-16",
+    "area_sq_deg": 1.7,
+    "lon": -14.1,
+    "lat": 14.0,
+    "near": [
+      "Senegal",
+      "Gambia"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1926-01-01",
+    "area_sq_deg": 1.6,
+    "lon": 49.2,
+    "lat": 80.5,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1943-09-08",
+    "to": "1943-11-29",
+    "area_sq_deg": 1.6,
+    "lon": 19.3,
+    "lat": 42.9,
+    "near": [
+      "Serbia",
+      "Montenegro",
+      "Kosovo",
+      "Croatia",
+      "Bosnia and Herz."
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1916-09-20",
+    "area_sq_deg": 1.5,
+    "lon": 142.0,
+    "lat": 73.6,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1917-11-07",
+    "to": "1917-12-06",
+    "area_sq_deg": 1.5,
+    "lon": 142.0,
+    "lat": 73.6,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1943-03-14",
+    "to": null,
+    "area_sq_deg": 1.4,
+    "lon": 165.5,
+    "lat": -21.3,
+    "near": [
+      "New Caledonia"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1916-09-20",
+    "area_sq_deg": 1.3,
+    "lon": -178.9,
+    "lat": 71.3,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1898-07-06",
+    "to": "1898-07-07",
+    "area_sq_deg": 1.3,
+    "lon": -153.6,
+    "lat": 57.4,
+    "near": [
+      "United States of America"
+    ]
+  },
+  {
+    "from": "1910-08-19",
+    "to": "1910-08-20",
+    "area_sq_deg": 1.3,
+    "lon": -153.6,
+    "lat": 57.4,
+    "near": [
+      "United States of America"
+    ]
+  },
+  {
+    "from": "1917-11-07",
+    "to": "1917-12-06",
+    "area_sq_deg": 1.3,
+    "lon": -178.9,
+    "lat": 71.3,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1898-07-06",
+    "to": "1898-07-07",
+    "area_sq_deg": 1.1,
+    "lon": -137.9,
+    "lat": 59.0,
+    "near": [
+      "United States of America",
+      "Canada"
+    ]
+  },
+  {
+    "from": "1898-07-06",
+    "to": "1898-07-07",
+    "area_sq_deg": 1.1,
+    "lon": -132.8,
+    "lat": 55.6,
+    "near": [
+      "United States of America"
+    ]
+  },
+  {
+    "from": "1910-08-19",
+    "to": "1910-08-20",
+    "area_sq_deg": 1.1,
+    "lon": -132.8,
+    "lat": 55.6,
+    "near": [
+      "United States of America"
+    ]
+  },
+  {
+    "from": "1917-11-07",
+    "to": "1917-12-06",
+    "area_sq_deg": 1.1,
+    "lon": 49.1,
+    "lat": 69.1,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1926-01-01",
+    "area_sq_deg": 1.0,
+    "lon": 55.8,
+    "lat": 80.9,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1926-01-01",
+    "area_sq_deg": 1.0,
+    "lon": 60.7,
+    "lat": 80.7,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1898-07-06",
+    "to": "1898-07-07",
+    "area_sq_deg": 1.0,
+    "lon": -130.5,
+    "lat": 55.5,
+    "near": [
+      "United States of America",
+      "Canada"
+    ]
+  },
+  {
+    "from": "1921-03-31",
+    "to": "1921-10-13",
+    "area_sq_deg": 1.0,
+    "lon": 41.2,
+    "lat": 43.1,
+    "near": [
+      "Russia",
+      "Georgia"
+    ]
+  },
+  {
+    "from": "1893-01-01",
+    "to": "1894-01-01",
+    "area_sq_deg": 0.9,
+    "lon": -155.5,
+    "lat": 19.6,
+    "near": [
+      "United States of America"
+    ]
+  },
+  {
+    "from": "1898-01-01",
+    "to": "1898-07-07",
+    "area_sq_deg": 0.9,
+    "lon": -155.5,
+    "lat": 19.6,
+    "near": [
+      "United States of America"
+    ]
+  },
+  {
+    "from": "1898-11-02",
+    "to": "1899-03-24",
+    "area_sq_deg": 0.9,
+    "lon": -73.9,
+    "lat": -42.6,
+    "near": [
+      "Chile"
+    ]
+  },
+  {
+    "from": "1910-08-19",
+    "to": "1910-08-20",
+    "area_sq_deg": 0.9,
+    "lon": -155.5,
+    "lat": 19.6,
+    "near": [
+      "United States of America"
+    ]
+  },
+  {
+    "from": "1940-06-22",
+    "to": "1940-06-25",
+    "area_sq_deg": 0.9,
+    "lon": 9.1,
+    "lat": 42.2,
+    "near": [
+      "France"
+    ]
+  },
+  {
+    "from": "1944-08-09",
+    "to": "1945-04-22",
+    "area_sq_deg": 0.9,
+    "lon": 9.1,
+    "lat": 42.2,
+    "near": [
+      "France"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1909-07-09",
+    "area_sq_deg": 0.8,
+    "lon": 100.6,
+    "lat": 6.0,
+    "near": [
+      "Thailand",
+      "Malaysia"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1926-01-01",
+    "area_sq_deg": 0.8,
+    "lon": 64.1,
+    "lat": 80.9,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1889-11-15",
+    "to": "1893-01-01",
+    "area_sq_deg": 0.8,
+    "lon": -58.8,
+    "lat": -51.7,
+    "near": [
+      "Falkland Is."
+    ]
+  },
+  {
+    "from": "1898-07-06",
+    "to": "1898-07-07",
+    "area_sq_deg": 0.8,
+    "lon": -135.7,
+    "lat": 57.9,
+    "near": [
+      "United States of America"
+    ]
+  },
+  {
+    "from": "1898-11-02",
+    "to": "1899-03-24",
+    "area_sq_deg": 0.8,
+    "lon": -74.9,
+    "lat": -49.4,
+    "near": [
+      "Chile"
+    ]
+  },
+  {
+    "from": "1899-03-24",
+    "to": "1904-05-02",
+    "area_sq_deg": 0.8,
+    "lon": -58.8,
+    "lat": -51.7,
+    "near": [
+      "Falkland Is."
+    ]
+  },
+  {
+    "from": "1910-08-19",
+    "to": "1910-08-20",
+    "area_sq_deg": 0.8,
+    "lon": -135.7,
+    "lat": 57.9,
+    "near": [
+      "United States of America"
+    ]
+  },
+  {
+    "from": "1913-08-10",
+    "to": "1913-08-30",
+    "area_sq_deg": 0.8,
+    "lon": 27.6,
+    "lat": 43.8,
+    "near": [
+      "Romania",
+      "Bulgaria"
+    ]
+  },
+  {
+    "from": "1917-11-07",
+    "to": "1917-12-06",
+    "area_sq_deg": 0.8,
+    "lon": 59.5,
+    "lat": 70.1,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1898-07-06",
+    "to": "1898-07-07",
+    "area_sq_deg": 0.7,
+    "lon": -166.4,
+    "lat": 60.1,
+    "near": [
+      "United States of America"
+    ]
+  },
+  {
+    "from": "1910-08-19",
+    "to": "1910-08-20",
+    "area_sq_deg": 0.7,
+    "lon": -166.4,
+    "lat": 60.1,
+    "near": [
+      "United States of America"
+    ]
+  },
+  {
+    "from": "1910-08-19",
+    "to": "1910-08-20",
+    "area_sq_deg": 0.7,
+    "lon": -66.5,
+    "lat": 18.2,
+    "near": [
+      "Puerto Rico"
+    ]
+  },
+  {
+    "from": "1920-09-01",
+    "to": "1922-06-28",
+    "area_sq_deg": 0.7,
+    "lon": 36.1,
+    "lat": 35.3,
+    "near": [
+      "Turkey",
+      "Syria",
+      "Lebanon"
+    ]
+  },
+  {
+    "from": "1886-01-01",
+    "to": "1916-09-20",
+    "area_sq_deg": 0.6,
+    "lon": 179.4,
+    "lat": 71.1,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1898-07-06",
+    "to": "1898-07-07",
+    "area_sq_deg": 0.6,
+    "lon": -164.1,
+    "lat": 54.7,
+    "near": [
+      "United States of America"
+    ]
+  },
+  {
+    "from": "1898-07-06",
+    "to": "1898-07-07",
+    "area_sq_deg": 0.6,
+    "lon": -135.1,
+    "lat": 57.0,
+    "near": [
+      "United States of America"
+    ]
+  },
+  {
+    "from": "1898-11-02",
+    "to": "1899-03-24",
+    "area_sq_deg": 0.6,
+    "lon": -74.1,
+    "lat": -44.8,
+    "near": [
+      "Chile"
+    ]
+  },
+  {
+    "from": "1910-08-19",
+    "to": "1910-08-20",
+    "area_sq_deg": 0.6,
+    "lon": -164.1,
+    "lat": 54.7,
+    "near": [
+      "United States of America"
+    ]
+  },
+  {
+    "from": "1910-08-19",
+    "to": "1910-08-20",
+    "area_sq_deg": 0.6,
+    "lon": -135.1,
+    "lat": 57.0,
+    "near": [
+      "United States of America"
+    ]
+  },
+  {
+    "from": "1917-11-07",
+    "to": "1917-12-06",
+    "area_sq_deg": 0.6,
+    "lon": 70.7,
+    "lat": 73.3,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1917-11-07",
+    "to": "1917-12-06",
+    "area_sq_deg": 0.6,
+    "lon": 179.4,
+    "lat": 71.1,
+    "near": [
+      "Russia"
+    ]
+  },
+  {
+    "from": "1917-11-07",
+    "to": "1917-12-06",
+    "area_sq_deg": 0.5,
+    "lon": 112.5,
+    "lat": 74.3,
+    "near": [
+      "Russia"
+    ]
+  }
+]

@@ -55,15 +55,41 @@
 - id: arabia-undefined-interior
   kind: undefined_region
   regions:
+    - [34, 12, 60, 34]        # the Arabian Peninsula and the Syrian desert margin, before Saudi unification
     - [50, 16, 59, 24]        # Rub' al Khali (Empty Quarter): Saudi Arabia / Yemen-Aden / Oman / Trucial States
     - [44, 12.5, 48.5, 16]    # Yemen / Aden Protectorate frontier
-  from: 1946-01-01
+  from: 1886-01-01
   to: 1970-08-09   # the gap in OHM only closes here (Oman's polygon is redrawn); the Saudi polygon alone doesn't cover it
   label: "Arabian Peninsula interior (undefined borders)"
   status: >
-    The Saudi-Yemen (Taif, 1934) border defined only the western section; the eastern desert
-    stayed undefined until the 2000 Treaty of Jeddah. Saudi Arabia, Oman and Abu Dhabi
-    disputed the Buraimi area from 1949 (arbitration collapsed 1955; Saudi-Abu Dhabi settlement 1974).
+    Before 1922 virtually every border in the peninsula was undefined: the Ottoman Empire held the
+    coasts and a few provinces while the interior was tribal, with no fixed frontiers (Rashidi,
+    Saudi and Hejazi rule shifted until Saudi Arabia was proclaimed on 1932-09-23). The Uqair
+    Protocol (1922) fixed only the Kuwait and Iraq frontiers. The Saudi-Yemen (Taif, 1934) border
+    defined only the western section; the eastern desert stayed undefined until the 2000 Treaty of
+    Jeddah. Saudi Arabia, Oman and Abu Dhabi disputed the Buraimi area from 1949 (arbitration
+    collapsed 1955; Saudi-Abu Dhabi settlement 1974).
   sources:
+    - https://en.wikipedia.org/wiki/Saudi_Arabia%E2%80%93Iraq_border
+    - https://en.wikipedia.org/wiki/Unification_of_Saudi_Arabia
     - https://en.wikipedia.org/wiki/Saudi_Arabia%E2%80%93Yemen_border
     - https://en.wikipedia.org/wiki/Buraimi_dispute
+
+- id: sahara-interior-spheres
+  kind: undefined_region
+  regions:
+    - [-5, 10, 30, 32]        # the central Sahara: between French West/Equatorial Africa, Algeria, Tripolitania, Egypt
+  from: 1886-01-01
+  to: 1909-01-01   # OHM only draws the surrounding territories from this date
+  label: "Sahara interior (spheres of influence, undefined borders)"
+  status: >
+    The central Sahara was never partitioned by treaty line in this period. The 1899 Anglo-French
+    declaration delimited only "spheres of influence" in northern Central Africa; Italy recognised
+    France's claims only in 1902, France occupied Niger as a military territory in 1911, and the
+    Algeria-Libya border was delimited in 1919 (Tibesti moved to Chad in 1931). Where OHM leaves
+    the interior uncovered it is split among the bordering territories, with the new lines dashed.
+    Their positions are approximate.
+  sources:
+    - https://en.wikipedia.org/wiki/Anglo-French_Convention_of_1898
+    - https://en.wikipedia.org/wiki/Libya%E2%80%93Niger_border
+

@@ -55,6 +55,8 @@ OLD_ERA_WEIGHT = 1.5
 NARROW_FOR_WEEKEND = 4.0  # on a weekend, favour narrow windows so the wide ones stay for weekdays
 GAP_MIN_AREA_SQ_DEG = 1.0
 PRACTICE_NUMBER_START = 1001
+COVERAGE_PATH = ROOT / "build" / "coverage_check.json"  # from precheck.py: exact uncovered land per render date
+COVERAGE_MAX_SQ_DEG = 1.0
 
 
 @dataclass(frozen=True)
@@ -106,30 +108,54 @@ def load_gaps(paths: list[Path] | None = None) -> list[dict]:
     return out
 
 
+def load_coverage(path: Path = COVERAGE_PATH) -> dict | None:
+    """precheck.py's exact per-date coverage, if it has been run."""
+    return json.loads(path.read_text()) if path.exists() else None
+
+
+def date_has_hole(render_date: str, gaps: list[dict], coverage: dict | None) -> bool:
+    """True if the globe for this date would have a visible hole. precheck.py's exact answer wins when
+    it covers the date; otherwise fall back to the (slower, staler) gap scan."""
+    if coverage is not None and render_date in coverage:
+        return coverage[render_date]["uncovered_sq_deg"] >= COVERAGE_MAX_SQ_DEG
+    return in_gap(render_date, gaps)
+
+
 def in_gap(render_date: str, gaps: list[dict]) -> bool:
     t = _d(render_date)
     return any(_d(g["from"]) <= t and (g["to"] is None or t < _d(g["to"])) for g in gaps)
 
 
-def build_candidates(breakpoints: list[dict], gaps: list[dict]) -> list[Candidate]:
+def build_candidates(breakpoints: list[dict], gaps: list[dict], coverage: dict | None = None) -> list[Candidate]:
     """One candidate per window between consecutive breakpoints that passes the eligibility rules."""
-    by_date = {b["date"]: b for b in breakpoints}
-    dates = sorted({d for d in by_date if FIRST_YEAR <= parse_date(d)[0] <= LAST_YEAR}, key=parse_date)
+    # Breakpoints are keyed by date STRING, and the same instant can be spelled two ways ("1960" and
+    # "1960-01-01"). Collapse each instant to one point, with the most precise spelling and the larger
+    # score, and walk the instants in order. (Sorting a set of strings by date alone left ties in
+    # hash-randomised order, so two runs could form different windows.)
+    instants: dict[tuple, list[dict]] = {}
+    for b in breakpoints:
+        t = parse_date(b["date"])
+        if FIRST_YEAR <= t[0] <= LAST_YEAR:
+            instants.setdefault(t, []).append(b)
+    points = sorted(instants)
+    label = {t: max((b["date"] for b in group), key=lambda d: (len(d), d)) for t, group in instants.items()}
+    score = {t: max(b["score_km2"] for b in group) for t, group in instants.items()}
     out = []
-    for a, b in zip(dates, dates[1:]):
+    for t0, t1 in zip(points, points[1:]):
+        a, b = label[t0], label[t1]
         window = {"from": a, "to": b}
         if _d(b) <= _d(a):
             continue  # '1960' and '1960-01-01' are the same day written two ways: not a window
         first, last = accepted_years(window)
         if not 1 <= last - first + 1 <= MAX_ANSWER_YEARS:
             continue
-        score = min(by_date[a]["score_km2"], by_date[b]["score_km2"])
-        if score < MIN_TELL_KM2:
+        weakest = min(score[t0], score[t1])
+        if weakest < MIN_TELL_KM2:
             continue
         render = pick_render_date(window)
-        if not render_year_is_accepted(render, window) or in_gap(render, gaps):
+        if not render_year_is_accepted(render, window) or date_has_hole(render, gaps, coverage):
             continue
-        out.append(Candidate(render, a, b, (_d(b) - _d(a)).days, first, last, score, a, b))
+        out.append(Candidate(render, a, b, (_d(b) - _d(a)).days, first, last, weakest, a, b))
     return out
 
 
@@ -210,7 +236,7 @@ def max_feasible_days(candidates: list[Candidate], launch: date, cap: int) -> in
 
 def plan(launch: date, days: int | None, practice: int, cap: int = 400) -> dict:
     breakpoints = json.loads(BREAKPOINTS_PATH.read_text())["breakpoints"]
-    candidates = build_candidates(breakpoints, load_gaps())
+    candidates = build_candidates(breakpoints, load_gaps(), load_coverage())
     # Practice is chosen first, so the daily run can't use them up: everything else is fair game for daily
     practice_picks = select_practice(candidates, set(), practice)
     taken = {id(c) for c in practice_picks}

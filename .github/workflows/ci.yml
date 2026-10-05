@@ -37,4 +37,4 @@ jobs:
           python -m unittest
           pipeline.tests.test_window pipeline.tests.test_land pipeline.tests.test_undefined
           pipeline.tests.test_seal pipeline.tests.test_export pipeline.tests.test_schedule
-          pipeline.tests.test_powers -v
+          pipeline.tests.test_powers pipeline.tests.test_suggest_fixes -v

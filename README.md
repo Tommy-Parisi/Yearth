@@ -42,15 +42,31 @@ plan, and the published site is public either way.
 
 ## Pipeline
 
+Building the puzzle set, in order (the first two are slow and only need re-running after the data changes):
+
 ```
-python pipeline/export.py 1977-06-01 --n 1    # one globe + its puzzle file into web/public
-python pipeline/gaps.py --events 1946 2020    # find holes in the data (slow; run after data changes)
-python -m unittest pipeline.tests.test_window pipeline.tests.test_land pipeline.tests.test_undefined pipeline.tests.test_seal pipeline.tests.test_export
+python pipeline/gaps.py --events 1946 2020      # optional: scan the whole timeline for holes in the data
+python pipeline/precheck.py [--all]             # measure uncovered land on every candidate render date
+python pipeline/schedule.py --launch 2026-10-12 --export   # plan 15 practice + as many dailies as fit, build every globe
+python pipeline/validate_puzzles.py             # check the finished set before committing it
 ```
 
-Hand fixes to the data live in `data/overrides.yaml` and `data/undefined_borders.yaml`.
-Puzzle files carry their answer sealed (`pipeline/seal.py` / `web/src/lib/game/seal.ts`) and globe
-filenames are opaque hashes, so neither spells out the date.
+`precheck.py` is what keeps holey globes out: a date whose globe would leave more than 1 sq deg of land
+uncovered is never scheduled. The schedule is deterministic from its seed and the data, so any day's
+puzzle can be regenerated exactly. One date by hand: `python pipeline/export.py 1977-06-01 --n 1`.
+
+Unit tests (no raw data needed):
+
+```
+python -m unittest pipeline.tests.test_window pipeline.tests.test_land pipeline.tests.test_undefined \
+  pipeline.tests.test_seal pipeline.tests.test_export pipeline.tests.test_schedule \
+  pipeline.tests.test_powers pipeline.tests.test_suggest_fixes
+```
+
+Hand fixes to the data live in `data/overrides.yaml` and `data/undefined_borders.yaml`;
+`pipeline/suggest_fixes.py` proposes the routine ones from a gap scan. Puzzle files carry their answer
+sealed (`pipeline/seal.py` / `web/src/lib/game/seal.ts`) and globe filenames are opaque hashes, so
+neither spells out the date.
 
 ## Repo layout
 

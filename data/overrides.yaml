@@ -120,6 +120,74 @@ extend_validity:
   - entity_id: "ohm:2877331"          # Czech and Slovak Federative Republic, ends 1992-12-31
     valid_to: "1993-01-01"
 
+  # --- Handoff gaps 1886-1945: an entity ends and its successor starts later, with nothing in between.
+  # Found by pipeline/gaps.py --events; proposed by pipeline/suggest_fixes.py, which only accepts the
+  # same polity restarting (year-precision dates), a short interregnum (<= 60 days), or a pair reviewed
+  # by hand. Long handoffs between DIFFERENT states (Hungary 1918-21, Poland and the Baltics 1918-22,
+  # Yugoslavia 1918-20, ...) are real upheaval and are deliberately NOT patched.
+  - entity_id: "ohm:2698261"          # Province of Mozambique, ends 1890-01-01; successor State of Eastern Africa starts 1891-01-01 (69.8 sq deg at (35.5, -17.2))
+    valid_to: "1891-01-01"
+  - entity_id: "ohm:2698262"          # State of Eastern Africa, ends 1892-01-01; successor Province of Mozambique starts 1893-01-01 (67.3 sq deg at (35.5, -17.3))
+    valid_to: "1893-01-01"
+  - entity_id: "ohm:2874875"          # Siam, ends 1889-01-01; successor Siam starts 1893-10-02 (65.0 sq deg at (102.0, 15.7))
+    valid_to: "1893-10-02"
+  - entity_id: "ohm:2694488"          # Qing, ends 1895-04-17; successor Empire of Japan starts 1895-05-08 (3.2 sq deg at (121.0, 23.8))
+    valid_to: "1895-05-08"
+  - entity_id: "ohm:2698264"          # Province of Mozambique, ends 1897-01-01; successor Province of Mozambique starts 1898-01-01 (67.4 sq deg at (35.5, -17.3))
+    valid_to: "1898-01-01"
+  - entity_id: "ohm:2803191"          # Ottoman Empire, ends 1897-01-01; successor Ottoman Empire starts 1898-01-01 (34.5 sq deg at (22.7, 42.3))
+    valid_to: "1898-01-01"
+  - entity_id: "ohm:2874801"          # United States, ends 1898-07-06; successor United States starts 1898-07-07 (834.8 sq deg at (-99.1, 39.5))
+    valid_to: "1898-07-07"
+  - entity_id: "ohm:2860949"          # Argentina, ends 1898-11-02; successor Argentina starts 1899-03-24 (343.5 sq deg at (-66.4, -35.2))
+    valid_to: "1899-03-24"
+  - entity_id: "ohm:2943070"          # Chile, ends 1898-11-02; successor Chile starts 1899-03-24 (3.8 sq deg at (-69.6, -53.8))
+    valid_to: "1899-03-24"
+  - entity_id: "ohm:2861546"          # United States, ends 1910-08-19; successor United States starts 1910-08-20 (834.8 sq deg at (-99.1, 39.5))
+    valid_to: "1910-08-20"
+  - entity_id: "ohm:2692219"          # Kingdom of Romania, ends 1913-08-29; successor Kingdom of Romania starts 1913-08-30 (15.2 sq deg at (26.2, 45.3))
+    valid_to: "1913-08-30"
+  - entity_id: "ohm:2828359"          # Australia, ends 1914-01-01; successor Australia starts 1914-07-01 (686.7 sq deg at (134.4, -25.6))
+    valid_to: "1914-07-01"
+  - entity_id: "ohm:2869933"          # Russian Republic, ends 1917-11-07; successor Russian Soviet Federative Socialist Republic starts 1917-12-06 (3478.6 sq deg at (90.9, 59.2))
+    valid_to: "1917-12-06"
+  - entity_id: "ohm:2693260"          # Kingdom of Romania, ends 1918-01-01; successor Kingdom of Romania starts 1919-01-01 (15.8 sq deg at (26.3, 45.2))
+    valid_to: "1919-01-01"
+  - entity_id: "ohm:2852344"          # Russian Soviet Federative Socialist Republic, ends 1918-01-24; successor Russian Soviet Federative Socialist Republic starts 1920-01-01 (14.8 sq deg at (60.4, 75.3))
+    valid_to: "1920-01-01"
+  - entity_id: "ohm:2863618"          # German East Africa, ends 1919-06-28; successor Tanganyika Territory starts 1920-01-10 (76.7 sq deg at (34.8, -6.3))
+    valid_to: "1920-01-10"
+  - entity_id: "ohm:2828388"          # United Kingdom of Great Britain and Ireland, ends 1922-12-04; successor Irish Free State starts 1922-12-06 (11.2 sq deg at (-7.9, 53.4))
+    valid_to: "1922-12-06"
+  - entity_id: "ohm:2863628"          # Province of Mozambique, ends 1925-01-01; successor Colony of Mozambique starts 1926-01-01 (66.9 sq deg at (35.6, -17.3))
+    valid_to: "1926-01-01"
+  - entity_id: "ohm:2690837"          # Italian Tripolitania, ends 1933-01-01; successor Italian Libya starts 1934-01-01 (139.4 sq deg at (17.7, 27.4))
+    valid_to: "1934-01-01"
+  - entity_id: "ohm:2923091"          # Ethiopian Empire, ends 1936-05-09; successor Italian East Africa starts 1936-06-01 (92.7 sq deg at (39.6, 8.6))
+    valid_to: "1936-06-01"
+  - entity_id: "ohm:2697727"          # Irish Free State, ends 1937-12-28; successor Ireland starts 1937-12-29 (9.3 sq deg at (-8.1, 53.2))
+    valid_to: "1937-12-29"
+  - entity_id: "ohm:2857482"          # Czechoslovakia, ends 1939-03-14; successor German Reich starts 1939-03-16 (6.1 sq deg at (15.5, 49.6))
+    valid_to: "1939-03-16"
+  - entity_id: "ohm:2741574"          # Poland, ends 1939-10-06; successor German Reich starts 1939-10-26 (24.3 sq deg at (20.1, 51.7))
+    valid_to: "1939-10-26"
+  - entity_id: "ohm:2696299"          # French Republic, ends 1940-06-22; successor French State starts 1940-06-25 (212.6 sq deg at (2.7, 28.1))
+    valid_to: "1940-06-25"
+  - entity_id: "ohm:2704702"          # Latvia, ends 1940-06-16; successor Latvian Soviet Socialist Republic starts 1940-07-21 (9.7 sq deg at (25.0, 56.9))
+    valid_to: "1940-07-21"
+  - entity_id: "ohm:2694787"          # Latvian Soviet Socialist Republic, ends 1940-08-04; successor Soviet Union starts 1940-08-05 (9.8 sq deg at (25.0, 56.9))
+    valid_to: "1940-08-05"
+  - entity_id: "ohm:2747832"          # Italy, ends 1943-09-08; successor Italian Social Republic starts 1943-09-23 (22.8 sq deg at (11.1, 44.6))
+    valid_to: "1943-09-23"
+  - entity_id: "ohm:2693255"          # Kingdom of Romania, ends 1944-04-01; successor Kingdom of Romania starts 1945-03-09 (23.6 sq deg at (25.1, 45.6))
+    valid_to: "1945-03-09"
+  - entity_id: "ohm:2745895"          # Indochinese Federation, ends 1945-03-10; successor Laos starts 1945-04-08 (43.6 sq deg at (105.5, 17.3))
+    valid_to: "1945-04-08"
+  - entity_id: "ohm:2696300"          # French State, ends 1944-08-09; successor France starts 1945-04-22 (212.6 sq deg at (2.7, 28.1))
+    valid_to: "1945-04-22"
+  - entity_id: "ohm:2747847"          # Slovak Republic, ends 1945-04-04; successor Czechoslovak Republic starts 1945-05-08 (5.3 sq deg at (19.5, 48.8))
+    valid_to: "1945-05-08"
+
 # OHM's Dominion of India (1947-08-15 .. 1949-06-01) leaves holes where princely
 # states had not yet acceded: Bhopal (1.8 sq deg, joined 1949-06-01) in the middle of
 # the country and a 0.9 sq deg hole in the east. No other entity covers them and
@@ -134,6 +202,11 @@ hide:
   # globe scale, and it overlaps both countries, which makes mapshaper's overlap cleanup
   # emit an inverted ring that fills the entire sphere (the ocean turned solid).
   - "ohm:2747937"   # Germany-Luxembourg condominium
+  # Two OHM relations that are a strip of border line, not a country: the Finland-USSR boundary
+  # 1917-12-06 .. 1940-03-13 (one named in English, one in Russian). Invisible as a shape and, like the
+  # condominium, they can come back from mapshaper's cleanup with an inverted ring.
+  - "ohm:2694422"   # "Boundary  Finland-USSR 1917-1940, 1944"
+  - "ohm:2694430"   # "Граница СССР-Финляндия"
 
 fill_from_natural_earth:
   # Germany under four-power occupation. OHM only has the American and British
