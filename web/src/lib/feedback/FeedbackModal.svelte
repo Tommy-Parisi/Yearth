@@ -114,8 +114,8 @@
     cursor: pointer;
   }
   .actions .primary {
-    background: var(--text);
-    border-color: var(--text);
-    color: var(--bg);
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
   }
 </style>

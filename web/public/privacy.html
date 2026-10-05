@@ -5,16 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy - Yearth</title>
 <meta name="description" content="What Yearth stores in your browser, how ads and consent work, and what feedback reports contain.">
-<meta name="theme-color" content="#2c3930">
+<meta name="theme-color" content="#1a1953">
 <link rel="icon" type="image/svg+xml" href="./favicon.svg">
 <style>
   @font-face{font-family:'Cinzel';src:url('./fonts/cinzel-latin.woff2') format('woff2');font-weight:400 900;font-display:swap}
-  :root{color-scheme:dark;--bg:#2c3930;--panel:#3f4f44;--accent:#a27b5c;--accent-bright:#c49a78;--text:#dcd7c9}
+  :root{color-scheme:dark;--bg:#080616;--bar:#1a1953;--line:#2a2e86;--accent:#2f2fe4;--accent-bright:#9aa0ff;--text:#e8eaf8}
   body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,'Segoe UI',sans-serif}
-  main{max-width:42rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
-  .mark{font-family:'Cinzel','Palatino Linotype',Georgia,serif;font-weight:700;font-size:1.5rem;letter-spacing:.34em;padding-left:.34em;text-align:center;margin:.4rem 0 0;color:var(--text);text-decoration:none;display:block}
+  .top{background:var(--bar);border-bottom:1px solid var(--line);padding:.95rem 1rem .7rem;text-align:center}
+  .mark{font-family:'Cinzel','Palatino Linotype',Georgia,serif;font-weight:700;font-size:1.6rem;letter-spacing:.34em;padding-left:.34em;margin:0;color:var(--text);text-decoration:none;display:inline-block;text-shadow:0 2px 0 rgba(0,0,0,.25)}
   .mark b{color:var(--accent-bright);font-weight:inherit}
-  .rule{width:8rem;height:1px;margin:.6rem auto 1.6rem;background:linear-gradient(90deg,transparent,var(--accent),transparent)}
+  .rule{width:8rem;height:1px;margin:.55rem auto 0;background:linear-gradient(90deg,transparent,var(--accent),transparent)}
+  main{max-width:42rem;margin:0 auto;padding:1.6rem 1.25rem 4rem}
   h1{font-family:'Cinzel','Palatino Linotype',Georgia,serif;font-size:1.5rem;letter-spacing:.06em;margin:.5rem 0 1rem}
   h2{font-size:1.05rem;margin:2rem 0 .4rem;color:var(--accent-bright);letter-spacing:.02em}
   a{color:var(--accent-bright)}
@@ -25,9 +26,8 @@
 </style>
 </head>
 <body>
+<div class="top"><a class="mark" href="./" aria-label="Yearth, back to the game"><b>Y</b>EARTH</a><div class="rule"></div></div>
 <main>
-<a class="mark" href="./" aria-label="Yearth, back to the game"><b>Y</b>EARTH</a>
-<div class="rule"></div>
 <p class="back"><a href="./">&larr; Back to the game</a></p>
 <h1>Privacy</h1>
 <p class="note">Last updated 5 October 2026 (launch).</p>

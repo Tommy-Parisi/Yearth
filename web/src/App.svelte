@@ -157,7 +157,7 @@
     align-items: center;
     gap: 0.7rem;
     padding: 0.95rem 1rem 0.7rem;
-    background: linear-gradient(to bottom, var(--bg-deep), var(--bg));
+    background: var(--bar);
     border-bottom: 1px solid var(--line);
   }
   nav {
@@ -184,9 +184,9 @@
     border-color: var(--accent);
   }
   nav button.active {
-    background: var(--text);
-    color: var(--bg);
-    border-color: var(--text);
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
   }
   nav button:focus-visible {
     outline: 2px solid var(--accent-bright);
@@ -200,9 +200,11 @@
     display: flex;
     justify-content: center;
     gap: 1.25rem;
-    padding: 0.35rem 1rem;
+    padding: 0.2rem 1rem;
+    background: var(--bar);
     border-top: 1px solid var(--line);
-    font-size: 0.72rem;
+    font-size: 0.68rem;
+    line-height: 1.3;
   }
   footer a,
   .linklike {
@@ -225,7 +227,7 @@
     align-items: center;
     gap: 0.75rem;
     padding: 0.5rem 1rem;
-    background: var(--bg-deep);
+    background: var(--bar);
     border-bottom: 1px solid var(--line);
     font-size: 0.8rem;
   }
@@ -238,9 +240,9 @@
     font: inherit;
     padding: 0.3rem 0.8rem;
     border-radius: 4px;
-    border: 1px solid var(--text);
-    background: var(--text);
-    color: var(--bg);
+    border: 1px solid var(--accent);
+    background: var(--accent);
+    color: #fff;
     cursor: pointer;
   }
 </style>

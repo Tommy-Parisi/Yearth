@@ -9,7 +9,7 @@
 
   let canvas: HTMLCanvasElement;
 
-  const COLORS = ['#9fba8c', '#c8be8a', '#cba491', '#88b0a8', '#93a9c0', '#b69fc4', '#dcd7c9', '#c49a78', '#a27b5c'];
+  const COLORS = ['#9fba8c', '#c8be8a', '#cba491', '#88b0a8', '#93a9c0', '#b69fc4', '#e8eaf8', '#9aa0ff', '#2f2fe4'];
   const EMOJI = ['🌍', '🌎', '🌏', '✨', '🎉'];
 
   interface Particle {

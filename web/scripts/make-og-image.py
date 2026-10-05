@@ -21,7 +21,7 @@ ROOT = Path(__file__).parent.parent
 FONT = ROOT / "public" / "fonts" / "cinzel-latin.woff2"
 OUT_PNG = ROOT / "public" / "og-image.png"
 
-BG, TEXT, ACCENT, ACCENT_BRIGHT = "#2c3930", "#dcd7c9", "#a27b5c", "#c49a78"
+BG, TEXT, ACCENT, ACCENT_BRIGHT = "#080616", "#e8eaf8", "#2f2fe4", "#9aa0ff"
 
 
 def load_font(weight: int) -> TTFont:
@@ -73,7 +73,7 @@ def main() -> None:
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <defs>
-    <radialGradient id="vg" cx="30%" cy="45%" r="85%"><stop offset="0" stop-color="#3a4a40"/><stop offset="1" stop-color="{BG}"/></radialGradient>
+    <radialGradient id="vg" cx="30%" cy="45%" r="85%"><stop offset="0" stop-color="#1a1953"/><stop offset="1" stop-color="{BG}"/></radialGradient>
     <linearGradient id="rule" x1="0" x2="1"><stop offset="0" stop-color="{ACCENT}"/><stop offset="1" stop-color="{ACCENT}" stop-opacity="0"/></linearGradient>
   </defs>
   <rect width="1200" height="630" fill="url(#vg)"/>

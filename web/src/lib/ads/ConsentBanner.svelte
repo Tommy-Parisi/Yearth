@@ -64,8 +64,9 @@
     cursor: pointer;
   }
   button.primary {
-    background: var(--text);
-    color: var(--bg);
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
     border-color: var(--text);
   }
 </style>

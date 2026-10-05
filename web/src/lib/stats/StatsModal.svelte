@@ -99,12 +99,12 @@
     flex: 1;
   }
   .bar {
-    background: var(--text-dim);
+    background: var(--accent);
     min-width: 1.5rem;
     text-align: right;
     padding: 0.1rem 0.4rem;
     border-radius: 2px;
-    color: var(--bg);
+    color: #fff;
     font-weight: 600;
   }
   .bar-count {

@@ -169,7 +169,7 @@
 {:else if !puzzle}
   <p class="loading">Loading puzzle…</p>
 {:else}
-  <div class="game">
+  <div class="game" class:choosing={blankMode === null}>
     <div class="stage-row">
       {#if wide}<AdSlot slot="side-left" variant="side" />{/if}
       <div class="stage">
@@ -281,6 +281,10 @@
     padding-bottom: 5rem;
     box-sizing: border-box;
   }
+  /* before a mode is chosen there is no guess bar to keep clear of the dock, so no dead space under the buttons */
+  .game.choosing {
+    padding-bottom: 0.6rem;
+  }
   .stage-row {
     display: flex;
     flex: 1 0 auto;
@@ -355,7 +359,7 @@
   }
   .slot.filled {
     border: 1px solid var(--border);
-    background: rgba(220, 215, 201, 0.06);
+    background: var(--slot-fill);
   }
   .slot-n {
     opacity: 0.3;
@@ -421,9 +425,9 @@
     font: inherit;
     padding: 0.5rem 1rem;
     border-radius: 4px;
-    border: 1px solid var(--text);
-    background: var(--text);
-    color: var(--bg);
+    border: 1px solid var(--accent);
+    background: var(--accent);
+    color: #fff;
     cursor: pointer;
     white-space: nowrap;
   }
@@ -441,6 +445,7 @@
   .share.secondary {
     background: transparent;
     color: var(--text);
+    border-color: var(--border);
   }
   .result {
     font-size: 1.1rem;
