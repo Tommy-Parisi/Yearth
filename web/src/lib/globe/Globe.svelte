@@ -91,6 +91,7 @@
     let baseScale = 1;
     let width = 0;
     let height = 0;
+    let bleed = 0;
     let rafId: number | null = null;
     let currentZoom = 1;
     let rotation: [number, number, number] = [0, -10, 0];
@@ -106,6 +107,11 @@
     }
 
     function resize() {
+      // The container reaches up behind the floating header by `bleed` px so the zoomed globe isn't cut off at
+      // the header's lower edge; the globe is still centred in, and sized to, the part below the header.
+      bleed = parseFloat(getComputedStyle(container).getPropertyValue('--header-h')) || 0;
+      container.style.marginTop = `${-bleed}px`;
+      container.style.height = `calc(100% + ${bleed}px)`;
       const rect = container.getBoundingClientRect();
       width = rect.width;
       height = rect.height;
@@ -117,8 +123,8 @@
       scratch.width = canvas.width;
       scratch.height = canvas.height;
       context.setTransform(dpr, 0, 0, dpr, 0, 0);
-      baseScale = Math.min(width, height) / 2.1;
-      projection.scale(baseScale * currentZoom).translate([width / 2, height / 2]);
+      baseScale = Math.min(width, height - bleed) / 2.1;
+      projection.scale(baseScale * currentZoom).translate([width / 2, bleed + (height - bleed) / 2]);
       draw();
     }
 

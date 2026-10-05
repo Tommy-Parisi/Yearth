@@ -21,6 +21,7 @@
   let showStats = $state(false);
   let feedback = $state<ReportContext | null>(null);
   let showHelp = $state(helpUnseen());
+  let headerH = $state(0);
 
   // The daily puzzle rolls over at midnight US Eastern (see todaysPuzzleNumber). A page left open (or a tab woken from sleep)
   // past midnight must move to the new day instead of showing yesterday's puzzle.
@@ -81,8 +82,8 @@
   }
 </script>
 
-<main>
-  <header>
+<main style="--header-h: {headerH}px">
+  <header bind:clientHeight={headerH}>
     <Logo />
     <nav>
       <button class:active={mode === 'daily'} onclick={startDaily}>Daily #{dailyNumber}</button>
@@ -149,9 +150,18 @@
     display: flex;
     flex-direction: column;
     height: 100%;
+    position: relative;
   }
   /* A centred masthead, floating on the page with no bar behind it: the wordmark on top, the navigation as a row of pills beneath it. */
+  /* The header floats over the top of the page; the globe is drawn behind it (see Globe.svelte's bleed) so a
+     zoomed-in globe runs up behind the wordmark and buttons instead of being cut off under them. */
   header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 5;
+    pointer-events: none;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -163,6 +173,10 @@
     justify-content: center;
     gap: 0.45rem;
     flex-wrap: wrap;
+  }
+  header :global(.logo),
+  nav {
+    pointer-events: auto;
   }
   nav button {
     font: inherit;
@@ -219,6 +233,7 @@
   }
   .help {
     order: 0;
+    margin-top: var(--header-h);
     display: flex;
     align-items: center;
     gap: 0.75rem;

@@ -279,6 +279,8 @@
     overflow-y: auto;
     /* keep the guess bar well clear of the bottom edge, where the OS dock pops up */
     padding-bottom: 5rem;
+    /* the header floats above the page; the globe's canvas starts behind it */
+    padding-top: var(--header-h, 0px);
     box-sizing: border-box;
   }
   /* before a mode is chosen there is no guess bar to keep clear of the dock, so no dead space under the buttons */
