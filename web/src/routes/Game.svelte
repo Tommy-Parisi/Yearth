@@ -4,7 +4,7 @@
   import Confetti from '../lib/game/Confetti.svelte';
   import AdSlot from '../lib/ads/AdSlot.svelte';
   import { evaluateGuess, gameStatusAfter, MAX_GUESSES, MIN_YEAR, validYearRange } from '../lib/game/logic';
-  import { shareMessage, BAND_BLOCK, DIRECTION_ARROW, HIT_MARK } from '../lib/game/share';
+  import { shareMessage, shareText, SITE_URL, BAND_BLOCK, DIRECTION_ARROW, HIT_MARK } from '../lib/game/share';
   import type { ReportContext } from '../lib/feedback/report';
   import { loadPuzzle } from '../lib/game/puzzle';
   import type { Guess, Puzzle } from '../lib/game/types';
@@ -151,7 +151,8 @@
     // On a phone the native share sheet is the natural thing (and works without clipboard permission)
     if (typeof navigator.share === 'function' && window.matchMedia('(pointer: coarse)').matches) {
       try {
-        await navigator.share({ text });
+        // the link goes in its own field: iOS drops a bare link from the text, but attaches `url` properly
+        await navigator.share({ text: shareText(puzzle.n, guesses, blankMode ?? false), url: SITE_URL });
         return;
       } catch (e) {
         if (e instanceof DOMException && e.name === 'AbortError') return; // they closed the sheet
