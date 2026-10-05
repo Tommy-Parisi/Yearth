@@ -185,20 +185,21 @@
     text-transform: uppercase;
     padding: 0.38rem 0.95rem;
     border-radius: 999px;
-    border: 1px solid var(--border);
-    background: transparent;
-    color: var(--text-dim);
+    border: 1px solid var(--accent);
+    background: var(--accent);
+    color: #fff;
     cursor: pointer;
     transition: color 0.15s, border-color 0.15s, background 0.15s;
   }
   nav button:hover {
-    color: var(--text);
-    border-color: var(--accent);
+    background: #4747f0;
+    border-color: #4747f0;
   }
+  /* every pill is filled so it reads over the globe; the selected one flips to a light fill with dark text */
   nav button.active {
-    background: var(--accent);
-    color: #fff;
-    border-color: var(--accent);
+    background: var(--text);
+    color: var(--bg);
+    border-color: var(--text);
   }
   nav button:focus-visible {
     outline: 2px solid var(--accent-bright);
