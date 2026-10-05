@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About and credits - Yearth</title>
+<meta name="description" content="How Yearth works, where its borders come from, and credits.">
+<meta name="theme-color" content="#05070d">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<style>
+  :root{color-scheme:dark}
+  body{margin:0;background:#05070d;color:#e8dcc0;font:16px/1.6 system-ui,sans-serif}
+  main{max-width:42rem;margin:0 auto;padding:1.5rem 1.25rem 4rem}
+  h1{font-size:1.6rem;letter-spacing:.04em;margin:.5rem 0 1rem}
+  h2{font-size:1.1rem;margin:2rem 0 .4rem;color:#fff}
+  a{color:#e8b86a}
+  p,li{opacity:.9}
+  .back{font-size:.9rem}
+  .note{font-size:.85rem;opacity:.65}
+  ul{padding-left:1.2rem}
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="./">&larr; Back to the game</a></p>
+<h1>About &amp; credits</h1>
+
+<h2>How it works</h2>
+<p>Every puzzle is a globe drawn as it would have been printed on a secret date. Spin it, zoom in, and name the year in six guesses. The answer is a window of time, not a single year: the stretch during which that exact set of borders and names existed. Any year inside the window wins.</p>
+
+<h2>Where the borders come from</h2>
+<ul>
+  <li><a href="https://www.openhistoricalmap.org/">OpenHistoricalMap</a> &mdash; dated country boundaries. Only elements released under CC0 are used.</li>
+  <li><a href="https://www.wikidata.org/">Wikidata</a> &mdash; names, dates and which country governed each dependency (CC0).</li>
+  <li><a href="https://www.naturalearthdata.com/">Natural Earth</a> &mdash; coastlines, lakes, Antarctica and present-day outlines (public domain).</li>
+  <li><a href="https://www.wikipedia.org/">Wikipedia</a> &mdash; read for research on disputed and undefined borders. No text is copied; the pages used are linked in the project's data files.</li>
+  <li>Yearth's own edits &mdash; where the historical data has gaps, we fill them by hand (for example the four occupation zones of Germany, 1945&ndash;49, and the Italian-administered Trust Territory of Somaliland). These are released as CC0.</li>
+</ul>
+
+<h2>Dashed lines</h2>
+<p>A dashed border marks one that was undefined, provisional or disputed at the time. Where a border was never drawn at all, such as parts of the Arabian interior, its position on the globe is approximate.</p>
+
+<h2>Spot a mistake?</h2>
+<p>Historical data is messy and we will get things wrong. After a game, use <strong>Is this globe wrong?</strong>, or the Feedback button at any time.</p>
+
+<h2>Built with</h2>
+<p><a href="https://svelte.dev/">Svelte</a>, <a href="https://d3js.org/">d3-geo</a>, <a href="https://github.com/topojson/topojson">TopoJSON</a> and <a href="https://github.com/mbloch/mapshaper">mapshaper</a>.</p>
+
+<p class="note"><a href="./privacy.html">Privacy</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,484 @@
+<script lang="ts">
+  import { onMount, untrack } from 'svelte';
+  import Globe from '../lib/globe/Globe.svelte';
+  import Confetti from '../lib/game/Confetti.svelte';
+  import AdSlot from '../lib/ads/AdSlot.svelte';
+  import { evaluateGuess, gameStatusAfter, MAX_GUESSES, MIN_YEAR, validYearRange } from '../lib/game/logic';
+  import { shareText, BAND_BLOCK, DIRECTION_ARROW, HIT_MARK } from '../lib/game/share';
+  import type { ReportContext } from '../lib/feedback/report';
+  import { loadPuzzle } from '../lib/game/puzzle';
+  import type { Guess, Puzzle } from '../lib/game/types';
+  import { loadTodayProgress, recordResult, saveTodayProgress } from '../lib/stats/local';
+  import { fetchGlobalStats, percentileFasterThan, type GlobalStats } from '../lib/stats/global';
+
+  let {
+    puzzleNumber,
+    practice = false,
+    onNext,
+    onReportGlobe,
+    practiceBlank = null,
+    onModeChosen,
+  }: {
+    puzzleNumber: number;
+    practice?: boolean;
+    onNext?: () => void;
+    onReportGlobe?: (ctx: ReportContext) => void;
+    /** practice only: the mode picked earlier this session, so it isn't asked again every globe */
+    practiceBlank?: boolean | null;
+    onModeChosen?: (blank: boolean) => void;
+  } = $props();
+
+  const currentYear = new Date().getFullYear();
+
+  let puzzle = $state<Puzzle | null>(null);
+  let loadError = $state<string | null>(null);
+  let blankMode = $state<boolean | null>(null); // null = not yet chosen
+  let guesses = $state<Guess[]>([]);
+  let guessInput = $state(Math.round((MIN_YEAR + currentYear) / 2));
+  let resultRecorded = $state(false);
+  let globalStats = $state<GlobalStats | null>(null);
+  let copied = $state(false);
+  let globe = $state<{ spin: () => void } | null>(null);
+  let confettiShots = $state(0);
+
+  const status = $derived(gameStatusAfter(guesses));
+  const gameOver = $derived(status !== 'playing');
+
+  $effect(() => {
+    // re-run whenever puzzleNumber changes (practice picks a new one)
+    const n = puzzleNumber;
+    puzzle = null;
+    loadError = null;
+    // untracked: picking a mode updates practiceBlank, which must not restart this game
+    blankMode = practice ? untrack(() => practiceBlank) : null;
+    guesses = [];
+    resultRecorded = false;
+    globalStats = null;
+    copied = false;
+
+    loadPuzzle(n)
+      .then((p) => {
+        puzzle = p;
+        if (!practice) {
+          const saved = loadTodayProgress(n);
+          if (saved) {
+            guesses = saved.guesses;
+            blankMode = saved.blankMode;
+          }
+        }
+      })
+      .catch((e) => {
+        loadError = e instanceof Error ? e.message : String(e);
+      });
+  });
+
+  $effect(() => {
+    if (gameOver && !resultRecorded) {
+      resultRecorded = true;
+      if (!practice) {
+        recordResult(puzzleNumber, status === 'won', guesses.length);
+      }
+      fetchGlobalStats(puzzleNumber).then((s) => (globalStats = s));
+    }
+  });
+
+  // Side ads only on wide (desktop) screens; mounted conditionally so a narrow
+  // screen never loads them at all.
+  let wide = $state(false);
+  onMount(() => {
+    const query = window.matchMedia('(min-width: 1100px)');
+    wide = query.matches;
+    const update = (e: MediaQueryListEvent) => (wide = e.matches);
+    query.addEventListener('change', update);
+    return () => query.removeEventListener('change', update);
+  });
+
+  function chooseMode(blank: boolean) {
+    blankMode = blank;
+    if (practice) onModeChosen?.(blank);
+  }
+
+  // The number box can be empty or out of range (typed, pasted); never let that burn a guess.
+  const validGuess = $derived(
+    Number.isInteger(guessInput) && guessInput >= MIN_YEAR && guessInput <= currentYear,
+  );
+
+  function submitGuess() {
+    if (!puzzle || gameOver || blankMode === null || !validGuess) return;
+    const guess = evaluateGuess(guessInput, puzzle.window, currentYear);
+    guesses = [...guesses, guess];
+    if (guess.band === 'hit') {
+      // celebrate only a win made right now, never one reloaded from saved progress
+      confettiShots += 1;
+      globe?.spin();
+    }
+    if (!practice) {
+      saveTodayProgress({ puzzleNumber, guesses, blankMode });
+    }
+  }
+
+  async function copyShare() {
+    if (!puzzle) return;
+    const text = shareText(puzzle.n, guesses, blankMode ?? false);
+    try {
+      await navigator.clipboard.writeText(text);
+      copied = true;
+      setTimeout(() => (copied = false), 2000);
+    } catch {
+      // clipboard API unavailable (e.g. insecure context) -- nothing to fall
+      // back to that isn't more intrusive than just not copying
+    }
+  }
+
+  const bandTitle: Record<Guess['band'], string> = {
+    hit: 'Inside the window',
+    hot: 'Within 5 years of the window',
+    warm: 'Within 15 years of the window',
+    cold: 'More than 15 years from the window',
+  };
+
+  const liveMessage = $derived.by(() => {
+    const g = guesses[guesses.length - 1];
+    if (!g) return '';
+    const n = guesses.length;
+    if (g.band === 'hit') return `Guess ${n}: ${g.year}. Correct!`;
+    const away = { hot: 'within 5 years', warm: 'within 15 years', cold: 'more than 15 years away' }[g.band];
+    return `Guess ${n}: ${g.year}. ${away}; the answer is ${g.direction}.`;
+  });
+
+  function reportGlobe() {
+    if (!puzzle) return;
+    onReportGlobe?.({
+      kind: 'globe',
+      puzzleNumber,
+      renderDate: puzzle.render_date,
+      window: puzzle.window,
+      tells: puzzle.tells,
+      mode: practice ? 'practice' : 'daily',
+    });
+  }
+</script>
+
+<Confetti fire={confettiShots} />
+
+<!-- announced by screen readers after each guess; the visible slots are not enough on their own -->
+<p class="sr-only" aria-live="polite">{liveMessage}</p>
+
+{#if loadError}
+  <p class="error">Couldn't load this puzzle: {loadError}</p>
+{:else if !puzzle}
+  <p class="loading">Loading puzzle…</p>
+{:else}
+  <div class="game">
+    <div class="stage-row">
+      {#if wide}<AdSlot slot="side-left" variant="side" />{/if}
+      <div class="stage">
+        <Globe bind:this={globe} topoUrl={puzzle.globe} dashedUrl={puzzle.undefined_borders} showNames={blankMode !== true} />
+      </div>
+      {#if wide}<AdSlot slot="side-right" variant="side" />{/if}
+    </div>
+
+    {#if blankMode === null}
+      <div class="mode-choice">
+        <p>How do you want to play?</p>
+        <div class="mode-buttons">
+          <button onclick={() => chooseMode(false)}>Standard<span>borders + names</span></button>
+          <button onclick={() => chooseMode(true)}>Blank ★<span>borders only</span></button>
+        </div>
+      </div>
+    {:else}
+      <div class="guess-area">
+        {#if !gameOver}
+          <div class="guess-input">
+            <input type="range" min={MIN_YEAR} max={currentYear} bind:value={guessInput} aria-label="Year guess slider" />
+            <input
+              type="number"
+              min={MIN_YEAR}
+              max={currentYear}
+              bind:value={guessInput}
+              aria-label="Year guess"
+              onkeydown={(e) => e.key === 'Enter' && submitGuess()}
+            />
+            <button class="submit" onclick={submitGuess} disabled={!validGuess}>Guess ({MAX_GUESSES - guesses.length} left)</button>
+          </div>
+        {:else}
+          {@const [first, last] = validYearRange(puzzle.window, currentYear)}
+          <div class="reveal">
+            <p class="result">{status === 'won' ? 'Solved!' : 'Out of guesses'}</p>
+            <p class="window">
+              {#if first === last}Correct: {first}{:else}Correct: any year {first}&ndash;{last}{/if}
+            </p>
+            <ul class="tells">
+              {#each puzzle.tells as tell (tell.date)}
+                <li>
+                  <a href={`https://www.openhistoricalmap.org/${tell.entity.replace('ohm:', 'relation/')}`} target="_blank" rel="noopener">
+                    {tell.date}: {tell.text}
+                  </a>
+                </li>
+              {/each}
+            </ul>
+
+            {#if globalStats}
+              {@const pct = status === 'won' ? percentileFasterThan(globalStats, guesses.length) : null}
+              <p class="global-stats">
+                {globalStats.totalPlayers} players so far
+                {#if pct !== null}
+                  &mdash; you beat {pct}% of them
+                {/if}
+              </p>
+            {/if}
+
+            <div class="reveal-actions">
+              <button class="share" onclick={copyShare}>{copied ? 'Copied!' : 'Share result'}</button>
+              {#if onNext}
+                <button class="share secondary" onclick={onNext}>{practice ? 'Next globe' : 'Play practice'}</button>
+              {/if}
+            </div>
+            {#if onReportGlobe}
+              <button class="report" onclick={reportGlobe}>Is this globe wrong?</button>
+            {/if}
+          </div>
+        {/if}
+
+        <!-- Six fixed slots, filled left to right, so the window is the same height from
+             the first guess to the last. Keyed by position: the same year can be guessed
+             twice, and duplicate keys would break rendering. -->
+        <div class="guess-slots">
+          {#each { length: MAX_GUESSES } as _, i (i)}
+            {@const g = guesses[i]}
+            <div class="slot" class:filled={!!g}>
+              {#if g}
+                <span class="slot-year">{g.year}</span>
+                <span class="slot-marks">
+                  <span title={bandTitle[g.band]}>{BAND_BLOCK[g.band]}</span><span
+                    title={g.direction ? `The answer is ${g.direction}` : 'Correct'}>{g.direction ? DIRECTION_ARROW[g.direction] : HIT_MARK}</span
+                  >
+                </span>
+              {:else}
+                <span class="slot-n">{i + 1}</span>
+              {/if}
+            </div>
+          {/each}
+        </div>
+        <p class="legend">🟩 hit · 🟨 within 5 yrs · 🟧 within 15 · 🟥 farther &nbsp;|&nbsp; ⬆️ answer is later · ⬇️ earlier</p>
+      </div>
+
+      <AdSlot slot="below-guess-bar" />
+      {#if gameOver}
+        <AdSlot slot="reveal-screen" />
+      {/if}
+    {/if}
+  </div>
+{/if}
+
+<style>
+  .game {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow-y: auto;
+    /* keep the guess bar well clear of the bottom edge, where the OS dock pops up */
+    padding-bottom: 5rem;
+    box-sizing: border-box;
+  }
+  .stage-row {
+    display: flex;
+    flex: 1 0 auto;
+    align-items: stretch;
+    /* the guess list, reveal and ad slots must never squeeze the globe away */
+    min-height: max(55vh, 320px);
+  }
+  .stage {
+    flex: 1;
+    min-width: 0;
+  }
+  .loading,
+  .error {
+    text-align: center;
+    padding: 2rem;
+    opacity: 0.75;
+  }
+  .mode-choice,
+  .guess-area {
+    padding: 0.75rem 1rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+  .mode-choice p {
+    margin: 0;
+    text-align: center;
+    opacity: 0.8;
+  }
+  .mode-buttons {
+    display: flex;
+    gap: 0.75rem;
+    justify-content: center;
+  }
+  .mode-buttons button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.2rem;
+    font: inherit;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    border: 1px solid #5b5143;
+    background: transparent;
+    color: #e8dcc0;
+    cursor: pointer;
+  }
+  .mode-buttons button span {
+    font-size: 0.7rem;
+    opacity: 0.65;
+  }
+  .guess-slots {
+    display: grid;
+    grid-template-columns: repeat(6, 4.6rem);
+    justify-content: center;
+    gap: 0.4rem;
+  }
+  @media (max-width: 520px) {
+    .guess-slots {
+      grid-template-columns: repeat(3, 4.6rem);
+    }
+  }
+  .slot {
+    height: 3.4rem;
+    border: 1px dashed #3a3328;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.1rem;
+  }
+  .slot.filled {
+    border: 1px solid #5b5143;
+    background: rgba(232, 220, 192, 0.05);
+  }
+  .slot-n {
+    opacity: 0.3;
+    font-size: 0.85rem;
+  }
+  .slot-year {
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+  .slot-marks {
+    font-size: 0.85rem;
+    min-height: 1.1rem;
+  }
+  .legend {
+    margin: 0;
+    font-size: 0.7rem;
+    opacity: 0.55;
+    text-align: center;
+  }
+  .report {
+    font: inherit;
+    font-size: 0.8rem;
+    background: none;
+    border: none;
+    color: inherit;
+    opacity: 0.6;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  .guess-input {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  .guess-input input[type='range'] {
+    flex: 1;
+  }
+  .guess-input input[type='number'] {
+    box-sizing: content-box;
+    width: 7ch; /* four digits plus the browser's spinner arrows, which otherwise clip the last digit */
+    font: inherit;
+    background: transparent;
+    border: 1px solid #5b5143;
+    color: inherit;
+    border-radius: 4px;
+    padding: 0.2rem 0.4rem;
+  }
+  .submit:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+  .submit,
+  .share {
+    font: inherit;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    border: 1px solid #e8dcc0;
+    background: #e8dcc0;
+    color: #1a1410;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .reveal {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: center;
+    text-align: center;
+  }
+  .reveal-actions {
+    display: flex;
+    gap: 0.5rem;
+  }
+  .share.secondary {
+    background: transparent;
+    color: #e8dcc0;
+  }
+  .result {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0;
+  }
+  .window {
+    margin: 0;
+    opacity: 0.85;
+  }
+  .tells {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 0.85rem;
+    opacity: 0.8;
+  }
+  .tells a {
+    color: inherit;
+  }
+  .global-stats {
+    margin: 0;
+    font-size: 0.8rem;
+    opacity: 0.7;
+  }
+
+  /* On a phone the slider gets a full-width row of its own: squeezed beside the box and button it
+     is ~90px wide, far too coarse to pick one year out of 226 by touch. */
+  @media (max-width: 520px) {
+    .guess-input input[type='range'] {
+      flex: 1 1 100%;
+      min-height: 2rem;
+    }
+    .guess-input input[type='number'] {
+      flex: 1;
+    }
+    .submit {
+      flex: 1;
+    }
+  }
+</style>

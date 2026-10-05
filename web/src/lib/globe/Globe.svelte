@@ -11,15 +11,28 @@
     type GeoPermissibleObjects,
   } from 'd3-geo';
   import { drag } from 'd3-drag';
-  import { zoom } from 'd3-zoom';
+  import { zoom, zoomIdentity } from 'd3-zoom';
   import { select, pointer } from 'd3-selection';
   import { feature, mesh, neighbors } from 'topojson-client';
+  import { countryColor } from './powers';
   import type { Topology, GeometryCollection } from 'topojson-specification';
 
-  let { topoUrl }: { topoUrl: string } = $props();
+  let {
+    topoUrl,
+    dashedUrl,
+    showNames = true,
+  }: { topoUrl: string; dashedUrl?: string; showNames?: boolean } = $props();
 
   let canvas: HTMLCanvasElement;
   let container: HTMLDivElement;
+
+  let spinFn: (() => void) | null = null;
+  let keyControl: ((e: KeyboardEvent) => void) | null = null;
+  /** Celebration spin: a few fast turns easing to a stop, while the zoom eases back out to the
+   * default view. Grabbing the globe cancels it. */
+  export function spin() {
+    spinFn?.();
+  }
 
   let hoveredName: string | null = $state(null);
   let tooltipX = $state(0);
@@ -57,6 +70,13 @@
     const graticule = geoGraticule10();
 
     let borders: GeoPermissibleObjects | null = null;
+    // Undefined / provisional / disputed borders (see pipeline/undefined.py),
+    // drawn dashed instead of as a solid line.
+    let dashed: GeoPermissibleObjects | null = null;
+    // Scratch canvas: lets us erase the solid border under a dashed one.
+    const scratch = document.createElement('canvas');
+    const scratchContext = scratch.getContext('2d')!;
+    const scratchPath = geoPath(projection, scratchContext);
     let countries: {
       name: string;
       geometry: GeoPermissibleObjects;
@@ -93,6 +113,8 @@
       canvas.height = height * dpr;
       canvas.style.width = `${width}px`;
       canvas.style.height = `${height}px`;
+      scratch.width = canvas.width;
+      scratch.height = canvas.height;
       context.setTransform(dpr, 0, 0, dpr, 0, 0);
       baseScale = Math.min(width, height) / 2.1;
       projection.scale(baseScale * currentZoom).translate([width / 2, height / 2]);
@@ -130,12 +152,43 @@
         context.fill();
       }
 
-      if (borders) {
+      const dpr = window.devicePixelRatio || 1;
+      if (borders && dashed) {
+        // Solid borders go on the scratch canvas first so the stretch that
+        // is really a dashed (undefined) border can be erased from them.
+        scratchContext.setTransform(dpr, 0, 0, dpr, 0, 0);
+        scratchContext.clearRect(0, 0, width, height);
+        scratchContext.globalCompositeOperation = 'source-over';
+        scratchContext.beginPath();
+        scratchPath(borders);
+        scratchContext.strokeStyle = '#5b5143';
+        scratchContext.lineWidth = 0.6;
+        scratchContext.stroke();
+        scratchContext.globalCompositeOperation = 'destination-out';
+        scratchContext.beginPath();
+        scratchPath(dashed);
+        scratchContext.lineWidth = 3;
+        scratchContext.stroke();
+        context.save();
+        context.setTransform(1, 0, 0, 1, 0, 0);
+        context.drawImage(scratch, 0, 0);
+        context.restore();
+      } else if (borders) {
         context.beginPath();
         path(borders);
         context.strokeStyle = '#5b5143';
         context.lineWidth = 0.6;
         context.stroke();
+      }
+
+      if (dashed) {
+        context.beginPath();
+        path(dashed);
+        context.strokeStyle = '#5b5143';
+        context.lineWidth = 0.9;
+        context.setLineDash([4, 3]);
+        context.stroke();
+        context.setLineDash([]);
       }
 
       context.beginPath();
@@ -145,22 +198,126 @@
       context.stroke();
     }
 
+    let spinRaf: number | null = null;
+    const SPIN_TURNS = 3;
+    const SPIN_MS = 2800;
+    function cancelSpin() {
+      if (spinRaf !== null) cancelAnimationFrame(spinRaf);
+      spinRaf = null;
+    }
+    spinFn = () => {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      cancelSpin();
+      cancelInertia();
+      const startedAt = performance.now();
+      const from = rotation[0];
+      const zoomFrom = currentZoom;
+      const step = (now: number) => {
+        const t = Math.min(1, (now - startedAt) / SPIN_MS);
+        const eased = 1 - Math.pow(1 - t, 4); // fast out of the gate, long ease to a stop
+        rotation = [from + 360 * SPIN_TURNS * eased, rotation[1], rotation[2]];
+        projection.rotate(rotation);
+        // Zoom back out to the default view as it spins. Interpolated in log space so it feels even,
+        // and set through d3-zoom's own transform so a later scroll starts from here, not the old zoom.
+        if (zoomFrom !== 1) {
+          const k = Math.exp(Math.log(zoomFrom) * (1 - eased));
+          selection.call(zoomBehavior.transform, zoomIdentity.scale(k));
+        }
+        scheduleDraw();
+        spinRaf = t < 1 ? requestAnimationFrame(step) : null;
+      };
+      spinRaf = requestAnimationFrame(step);
+    };
+
+    // Keyboard: arrows rotate (10 degrees a press), +/- zoom, so the globe isn't mouse-only.
+    keyControl = (e: KeyboardEvent) => {
+      const step = 10;
+      const move: Record<string, [number, number]> = {
+        ArrowLeft: [-step, 0],
+        ArrowRight: [step, 0],
+        ArrowUp: [0, step],
+        ArrowDown: [0, -step],
+      };
+      if (move[e.key]) {
+        e.preventDefault();
+        cancelSpin();
+        cancelInertia();
+        // dragging right turns the globe so the west comes into view: rotation[0] grows
+        rotation = [rotation[0] - move[e.key][0], Math.max(-90, Math.min(90, rotation[1] + move[e.key][1])), rotation[2]];
+        projection.rotate(rotation);
+        scheduleDraw();
+      } else if (e.key === '+' || e.key === '=' || e.key === '-' || e.key === '_') {
+        e.preventDefault();
+        const factor = e.key === '+' || e.key === '=' ? 1.25 : 0.8;
+        currentZoom = Math.max(MIN_SCALE_FACTOR, Math.min(MAX_SCALE_FACTOR, currentZoom * factor));
+        projection.scale(baseScale * currentZoom);
+        scheduleDraw();
+      }
+    };
+
+    // Inertia: a flick keeps the globe turning, easing to a stop like a real one. Velocity is
+    // the smoothed speed of the last few drag events (degrees per millisecond); a drag that
+    // paused before release carries no momentum.
+    let spinVelocity: [number, number] = [0, 0];
+    let lastDragAt = 0;
+    let inertiaRaf: number | null = null;
+    const INERTIA_TIME_CONSTANT_MS = 420; // speed falls to 1/e of itself every 0.42 s
+    const INERTIA_MIN_START = 0.025; // deg/ms (~25 deg/s): slower releases just stop
+    const INERTIA_STOP = 0.004;
+    const MAX_FLICK = 0.9; // deg/ms cap so a wild fling can't whirl
+
+    function cancelInertia() {
+      if (inertiaRaf !== null) cancelAnimationFrame(inertiaRaf);
+      inertiaRaf = null;
+    }
+
+    function startInertia() {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const speed = Math.hypot(spinVelocity[0], spinVelocity[1]);
+      if (speed < INERTIA_MIN_START || performance.now() - lastDragAt > 90) return;
+      let last = performance.now();
+      const step = (now: number) => {
+        const dt = Math.min(48, now - last);
+        last = now;
+        rotation = [
+          rotation[0] + spinVelocity[0] * dt,
+          Math.max(-90, Math.min(90, rotation[1] + spinVelocity[1] * dt)),
+          rotation[2],
+        ];
+        const decay = Math.exp(-dt / INERTIA_TIME_CONSTANT_MS);
+        spinVelocity = [spinVelocity[0] * decay, spinVelocity[1] * decay];
+        projection.rotate(rotation);
+        scheduleDraw();
+        inertiaRaf = Math.hypot(spinVelocity[0], spinVelocity[1]) > INERTIA_STOP ? requestAnimationFrame(step) : null;
+      };
+      inertiaRaf = requestAnimationFrame(step);
+    }
+
     const dragBehavior = drag<HTMLCanvasElement, unknown>()
       .on('start', () => {
+        cancelSpin();
+        cancelInertia();
+        spinVelocity = [0, 0];
+        lastDragAt = performance.now();
         isDragging = true;
       })
       .on('drag', (event) => {
         const sensitivity = 75 / (baseScale * currentZoom);
-        rotation = [
-          rotation[0] + event.dx * sensitivity,
-          Math.max(-90, Math.min(90, rotation[1] - event.dy * sensitivity)),
-          rotation[2],
-        ];
+        const dLon = event.dx * sensitivity;
+        const dLat = -event.dy * sensitivity;
+        rotation = [rotation[0] + dLon, Math.max(-90, Math.min(90, rotation[1] + dLat)), rotation[2]];
         projection.rotate(rotation);
         scheduleDraw();
+        const now = performance.now();
+        const dt = Math.max(1, now - lastDragAt);
+        lastDragAt = now;
+        const clamp = (v: number) => Math.max(-MAX_FLICK, Math.min(MAX_FLICK, v));
+        // blend new samples into the running velocity so one jittery event doesn't set the speed
+        spinVelocity = [spinVelocity[0] * 0.5 + clamp(dLon / dt) * 0.5, spinVelocity[1] * 0.5 + clamp(dLat / dt) * 0.5];
       })
       .on('end', () => {
         isDragging = false;
+        startInertia();
       });
 
     const zoomBehavior = zoom<HTMLCanvasElement, unknown>()
@@ -225,7 +382,10 @@
       }
       if (found?.name !== hovered?.name) {
         hovered = found;
-        hoveredName = found ? found.name : null;
+        // Highlighting the hovered shape is fine in Blank mode (it's
+        // already visible from the border alone) -- only the name text
+        // itself needs to stay hidden.
+        hoveredName = found && showNames ? found.name : null;
         scheduleDraw();
       }
     }
@@ -251,6 +411,18 @@
     const resizeObserver = new ResizeObserver(resize);
     resizeObserver.observe(container);
 
+    if (dashedUrl) {
+      fetch(dashedUrl)
+        .then((r) => r.json())
+        .then((fc: { features?: unknown[] }) => {
+          dashed = fc.features?.length ? (fc as unknown as GeoPermissibleObjects) : null;
+          scheduleDraw();
+        })
+        .catch(() => {
+          // no dashed layer for this globe -- solid borders only
+        });
+    }
+
     fetch(topoUrl)
       .then((r) => r.json())
       .then((topology: Topology) => {
@@ -260,7 +432,7 @@
         borders = mesh(topology, countriesObject, (a, b) => a !== b) as unknown as GeoPermissibleObjects;
 
         const countryFeatures = feature(topology, countriesObject) as unknown as {
-          features: Array<{ properties?: { name?: string }; geometry: unknown }>;
+          features: Array<{ properties?: { name?: string; tint?: string; dep?: number }; geometry: unknown }>;
         };
 
         // Greedy graph coloring: visit countries in order, give each the
@@ -289,7 +461,8 @@
             return {
               name: NAME_OVERRIDES[rawName] ?? rawName,
               geometry,
-              color: colors[i],
+              // colonial powers keep their signature colour; their dependencies are tinted toward it
+              color: countryColor(colors[i], f.properties.tint, !!f.properties.dep),
               centroid: geoCentroid(geometry) as [number, number],
               isTiny: radius < tinyRadiusRadians,
             };
@@ -300,14 +473,26 @@
       });
 
     return () => {
+      cancelSpin();
+      cancelInertia();
       resizeObserver.disconnect();
       if (rafId !== null) cancelAnimationFrame(rafId);
     };
   });
 </script>
 
-<div class="globe-container" bind:this={container}>
-  <canvas bind:this={canvas}></canvas>
+<!-- role="application" is the standard way to expose a custom keyboard-driven widget (arrow keys
+     rotate, +/- zoom); Svelte's linter just doesn't know it is interactive. -->
+<!-- svelte-ignore a11y_no_noninteractive_tabindex, a11y_no_noninteractive_element_interactions -->
+<div
+  class="globe-container"
+  bind:this={container}
+  role="application"
+  tabindex="0"
+  aria-label="Interactive globe. Use the arrow keys to rotate it and plus and minus to zoom."
+  onkeydown={(e) => keyControl?.(e)}
+>
+  <canvas bind:this={canvas} aria-hidden="true"></canvas>
 </div>
 
 {#if hoveredName}
@@ -328,6 +513,10 @@
   }
   canvas {
     display: block;
+  }
+  .globe-container:focus-visible {
+    outline: 2px solid #e8dcc0;
+    outline-offset: -2px;
   }
   .tooltip {
     position: fixed;
