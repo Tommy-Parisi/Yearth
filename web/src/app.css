@@ -28,7 +28,7 @@ body {
   color-scheme: dark;
 
   --bg: #080616; /* the void behind the globe */
-  --bar: #1a1953; /* top and bottom bars */
+  --bar: #080616; /* top and bottom bars */
   --panel: #1a1953; /* modals */
   --panel-hi: #162e93; /* hovered / pressed panels, the sea */
   --accent: #2f2fe4; /* active nav pill, primary buttons */
