@@ -1,8 +1,6 @@
 <script lang="ts">
   import Game from './routes/Game.svelte';
   import StatsModal from './lib/stats/StatsModal.svelte';
-  import ConsentBanner from './lib/ads/ConsentBanner.svelte';
-  import { adsAreOn, reopenConsent } from './lib/ads/consent';
   import { onMount } from 'svelte';
   import FeedbackModal from './lib/feedback/FeedbackModal.svelte';
   import Logo from './lib/Logo.svelte';
@@ -121,7 +119,6 @@
   <footer>
     <a href="./about.html" target="_blank" rel="noopener">About &amp; credits</a>
     <a href="./privacy.html" target="_blank" rel="noopener">Privacy</a>
-    {#if adsAreOn()}<button class="linklike" onclick={reopenConsent}>Ad choices</button>{/if}
   </footer>
 
   {#if showStats}
@@ -132,7 +129,6 @@
     <FeedbackModal context={feedback} onClose={() => (feedback = null)} />
   {/if}
 
-  <ConsentBanner />
 </main>
 
 <style>
@@ -217,19 +213,12 @@
     font-size: 0.68rem;
     line-height: 1.3;
   }
-  footer a,
-  .linklike {
+  footer a {
     color: inherit;
     opacity: 0.55;
     text-decoration: underline;
-    font: inherit;
-    background: none;
-    border: none;
-    padding: 0;
-    cursor: pointer;
   }
-  footer a:hover,
-  .linklike:hover {
+  footer a:hover {
     opacity: 0.9;
   }
   .help {

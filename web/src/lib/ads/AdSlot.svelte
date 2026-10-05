@@ -1,12 +1,11 @@
 <script lang="ts">
   // Keeps the network swappable (spec: "The lib/ads/ component keeps the
-  // network swappable"). No real AdSense publisher ID exists yet -- that's
-  // an account/business decision, not something to fabricate -- so this
-  // renders a neutral placeholder until VITE_ADSENSE_CLIENT is configured.
-  // Loads after mount (never blocks first paint), and only once consent
-  // has been given.
+  // network swappable"). Until VITE_ADSENSE_CLIENT is configured this renders
+  // a neutral placeholder (dev only). Mounts after first paint so an ad never
+  // blocks the puzzle. Consent is not handled here: Google's certified consent
+  // message does that once real ads are switched on.
   import { onMount } from 'svelte';
-  import { adsAreOn, CONSENT_EVENT, getConsent } from './consent';
+  import { adsAreOn } from './config';
 
   let { slot = 'default', variant = 'banner' }: { slot?: string; variant?: 'banner' | 'side' } = $props();
 
@@ -14,30 +13,12 @@
   const adsenseClient = import.meta.env.VITE_ADSENSE_CLIENT as string | undefined;
 
   onMount(() => {
-    let timer: number | undefined;
-    const stop = () => {
-      if (timer === undefined) return;
-      if (typeof cancelIdleCallback === 'function') cancelIdleCallback(timer);
-      clearTimeout(timer);
-      timer = undefined;
-    };
-    const sync = () => {
-      stop();
-      if (getConsent() !== 'accepted') {
-        ready = false; // declined (or asked again): no ad stays on screen
-        return;
-      }
-      // Defer past first paint/puzzle render, same as a real ad script would be.
-      timer =
-        typeof requestIdleCallback === 'function'
-          ? requestIdleCallback(() => (ready = true))
-          : (setTimeout(() => (ready = true), 0) as unknown as number);
-    };
-    sync();
-    window.addEventListener(CONSENT_EVENT, sync);
+    const show = () => (ready = true);
+    // Defer past first paint/puzzle render, same as a real ad script would be.
+    const timer = typeof requestIdleCallback === 'function' ? requestIdleCallback(show) : setTimeout(show, 0);
     return () => {
-      stop();
-      window.removeEventListener(CONSENT_EVENT, sync);
+      if (typeof cancelIdleCallback === 'function') cancelIdleCallback(timer as number);
+      clearTimeout(timer as number);
     };
   });
 </script>

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { adsAreOn } from './consent';
+import { adsAreOn } from './config';
 
 describe('adsAreOn', () => {
   it('is off in production until an ad network is configured', () => {
