@@ -38,6 +38,7 @@
   let resultRecorded = $state(false);
   let globalStats = $state<GlobalStats | null>(null);
   let copied = $state(false);
+  let shareFallback = $state<string | null>(null);
   let globe = $state<{ spin: () => void } | null>(null);
   let confettiShots = $state(0);
 
@@ -55,6 +56,7 @@
     resultRecorded = false;
     globalStats = null;
     copied = false;
+    shareFallback = null;
 
     loadPuzzle(n)
       .then((p) => {
@@ -117,17 +119,58 @@
     }
   }
 
+  // Last resort for pages not served over HTTPS (the async clipboard API is unavailable there): a hidden textarea
+  // and the old copy command.
+  function legacyCopy(text: string): boolean {
+    const box = document.createElement('textarea');
+    box.value = text;
+    box.setAttribute('readonly', '');
+    box.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+    document.body.appendChild(box);
+    box.select();
+    box.setSelectionRange(0, text.length);
+    let ok = false;
+    try {
+      ok = document.execCommand('copy');
+    } catch {
+      ok = false;
+    }
+    box.remove();
+    return ok;
+  }
+
+  function markCopied() {
+    copied = true;
+    shareFallback = null;
+    setTimeout(() => (copied = false), 2000);
+  }
+
   async function copyShare() {
     if (!puzzle) return;
     const text = shareText(puzzle.n, guesses, blankMode ?? false);
+    // On a phone the native share sheet is the natural thing (and works without clipboard permission)
+    if (typeof navigator.share === 'function' && window.matchMedia('(pointer: coarse)').matches) {
+      try {
+        await navigator.share({ text });
+        return;
+      } catch (e) {
+        if (e instanceof DOMException && e.name === 'AbortError') return; // they closed the sheet
+        // anything else: fall through to copying
+      }
+    }
     try {
       await navigator.clipboard.writeText(text);
-      copied = true;
-      setTimeout(() => (copied = false), 2000);
+      markCopied();
+      return;
     } catch {
-      // clipboard API unavailable (e.g. insecure context) -- nothing to fall
-      // back to that isn't more intrusive than just not copying
+      // unavailable or refused: try the older way
     }
+    if (legacyCopy(text)) {
+      markCopied();
+      return;
+    }
+    // nothing worked: show the text so it can be copied by hand
+    shareFallback = text;
   }
 
   const bandTitle: Record<Guess['band'], string> = {
@@ -234,6 +277,9 @@
                 <button class="share secondary" onclick={onNext}>{practice ? 'Next globe' : 'Play practice'}</button>
               {/if}
             </div>
+            {#if shareFallback}
+              <textarea class="share-fallback" readonly rows="8" onfocus={(e) => e.currentTarget.select()} aria-label="Your result, ready to copy">{shareFallback}</textarea>
+            {/if}
             {#if onReportGlobe}
               <button class="report" onclick={reportGlobe}>Is this globe wrong?</button>
             {/if}
@@ -443,6 +489,19 @@
   .reveal-actions {
     display: flex;
     gap: 0.5rem;
+  }
+  .share-fallback {
+    display: block;
+    width: min(16rem, 90%);
+    margin: 0.6rem auto 0;
+    background: var(--slot-fill);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0.5rem;
+    font: inherit;
+    font-size: 0.9rem;
+    resize: none;
   }
   .share.secondary {
     background: transparent;
