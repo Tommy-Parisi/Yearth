@@ -12,11 +12,12 @@ import { defineConfig, type Plugin } from 'vite'
 const CSP = [
   "default-src 'self'",
   // Google's AdSense loader, for site verification (see index.html). Real ad rendering will need more hosts.
-  "script-src 'self' https://pagead2.googlesyndication.com",
+  "script-src 'self' https://pagead2.googlesyndication.com https://static.cloudflareinsights.com",
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data:",
   "font-src 'self'",
-  "connect-src 'self'",
+  // Cloudflare Web Analytics sends its page-view beacon here
+  "connect-src 'self' https://cloudflareinsights.com",
   "manifest-src 'self'",
   "object-src 'none'",
   "base-uri 'self'",
