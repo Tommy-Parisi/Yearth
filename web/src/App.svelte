@@ -21,6 +21,8 @@
   let feedback = $state<ReportContext | null>(null);
   let showHelp = $state(helpUnseen());
   let headerH = $state(0);
+  // true while a daily round is under way: the menu is tucked away so nothing pulls the player out of it
+  let inRound = $state(false);
 
   // The daily puzzle rolls over at midnight US Eastern (see todaysPuzzleNumber). A page left open (or a tab woken from sleep)
   // past midnight must move to the new day instead of showing yesterday's puzzle.
@@ -84,6 +86,7 @@
 <main style="--header-h: {headerH}px">
   <header bind:clientHeight={headerH}>
     <Logo />
+    {#if !(mode === 'daily' && inRound)}
     <nav>
       <button class:active={mode === 'daily'} onclick={startDaily}>Daily #{dailyNumber}</button>
       <button class:active={mode === 'practice'} onclick={startPractice}>Practice</button>
@@ -91,6 +94,7 @@
       <button onclick={() => (feedback = { kind: 'feedback', mode })}>Feedback</button>
       <button onclick={() => (showHelp = true)} aria-label="How to play">?</button>
     </nav>
+    {/if}
   </header>
 
   {#if showHelp}
@@ -105,6 +109,7 @@
         onNext={startPractice}
         {practiceBlank}
         onModeChosen={(blank) => (practiceBlank = blank)}
+        onRoundChange={(r) => (inRound = r)}
         onReportGlobe={(ctx) => (feedback = ctx)}
       />
     {/key}
@@ -199,13 +204,26 @@
     flex: 1;
     min-height: 0;
   }
+  /* like the header, the footer floats over the page with nothing behind it: the game fills the whole height and
+     the links sit on top at the bottom edge (the game keeps its own bottom padding clear of them). */
   footer {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 5;
+    pointer-events: none;
     display: flex;
     justify-content: center;
     gap: 1.25rem;
-    padding: 0.2rem 1rem;
+    padding: 0.9rem 1rem 0.25rem;
     font-size: 0.68rem;
     line-height: 1.3;
+    /* translucent: fades whatever scrolls beneath into the page colour so the links stay readable */
+    background: linear-gradient(to top, rgba(8, 6, 22, 0.88) 35%, rgba(8, 6, 22, 0));
+  }
+  footer a {
+    pointer-events: auto;
   }
   footer a {
     color: inherit;

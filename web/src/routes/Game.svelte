@@ -18,6 +18,7 @@
     onReportGlobe,
     practiceBlank = null,
     onModeChosen,
+    onRoundChange,
   }: {
     puzzleNumber: number;
     practice?: boolean;
@@ -26,6 +27,8 @@
     /** practice only: the mode picked earlier this session, so it isn't asked again every globe */
     practiceBlank?: boolean | null;
     onModeChosen?: (blank: boolean) => void;
+    /** true from the moment a mode is picked until the round ends, so the page can tuck its menu away */
+    onRoundChange?: (inRound: boolean) => void;
   } = $props();
 
   const currentYear = new Date().getFullYear();
@@ -44,6 +47,11 @@
 
   const status = $derived(gameStatusAfter(guesses));
   const gameOver = $derived(status !== 'playing');
+
+  $effect(() => {
+    onRoundChange?.(blankMode !== null && !gameOver);
+    return () => onRoundChange?.(false);
+  });
 
   $effect(() => {
     // re-run whenever puzzleNumber changes (practice picks a new one)
@@ -351,7 +359,7 @@
   }
   /* before a mode is chosen there is no guess bar to keep clear of the dock, so no dead space under the buttons */
   .game.choosing {
-    padding-bottom: 0.6rem;
+    padding-bottom: 2.2rem; /* clear of the footer links floating at the bottom edge */
   }
   /* before a mode is chosen the globe gives up height so the question and both buttons fit on screen with no scroll */
   .game.choosing .stage-row {
