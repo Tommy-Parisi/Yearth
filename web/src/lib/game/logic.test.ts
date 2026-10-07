@@ -17,10 +17,10 @@ describe('bandForDistance', () => {
   it.each([
     [0, 'hit'],
     [1, 'hot'],
-    [5, 'hot'],
-    [6, 'warm'],
-    [15, 'warm'],
-    [16, 'cold'],
+    [10, 'hot'],
+    [11, 'warm'],
+    [30, 'warm'],
+    [31, 'cold'],
     [100, 'cold'],
   ] as const)('distance %i -> %s', (distance, band) => {
     expect(bandForDistance(distance)).toBe(band);
@@ -65,12 +65,12 @@ describe('evaluateGuess', () => {
     expect(evaluateGuess(1979, window, 2026).band).toBe('hit');
   });
   it('points later when guessed too early, banded by distance', () => {
-    expect(evaluateGuess(1970, window, 2026)).toEqual({ year: 1970, band: 'hot', direction: 'later' }); // 5 early
-    expect(evaluateGuess(1960, window, 2026)).toEqual({ year: 1960, band: 'warm', direction: 'later' }); // 15 early
+    expect(evaluateGuess(1965, window, 2026)).toEqual({ year: 1965, band: 'hot', direction: 'later' }); // 10 early
+    expect(evaluateGuess(1945, window, 2026)).toEqual({ year: 1945, band: 'warm', direction: 'later' }); // 30 early
     expect(evaluateGuess(1900, window, 2026)).toEqual({ year: 1900, band: 'cold', direction: 'later' });
   });
   it('points earlier when guessed too late, banded by distance', () => {
-    expect(evaluateGuess(1984, window, 2026)).toEqual({ year: 1984, band: 'hot', direction: 'earlier' }); // 5 late
-    expect(evaluateGuess(2000, window, 2026)).toEqual({ year: 2000, band: 'cold', direction: 'earlier' });
+    expect(evaluateGuess(1989, window, 2026)).toEqual({ year: 1989, band: 'hot', direction: 'earlier' }); // 10 late
+    expect(evaluateGuess(2015, window, 2026)).toEqual({ year: 2015, band: 'cold', direction: 'earlier' }); // 36 late
   });
 });

@@ -24,9 +24,9 @@ The answer is a window, not a single year: the span during which that exact set 
 | Band | Distance from window | Share emoji |
 |------|----------------------|-------------|
 | Hit  | inside                | 🟩 |
-| Hot  | 1–5 years             | 🟨 |
-| Warm | 6–15 years            | 🟧 |
-| Cold | 16+ years             | 🟥 |
+| Hot  | 1–10 years            | 🟨 |
+| Warm | 11–30 years           | 🟧 |
+| Cold | 31+ years             | 🟥 |
 
 ### Hints
 
