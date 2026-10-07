@@ -87,13 +87,16 @@
   <header bind:clientHeight={headerH}>
     <Logo />
     {#if !inRound}
-    <nav>
-      <button class:active={mode === 'daily'} onclick={startDaily}>Daily #{dailyNumber}</button>
-      <button class:active={mode === 'practice'} onclick={startPractice}>Practice</button>
-      <button onclick={() => (showStats = true)}>Stats</button>
-      <button onclick={() => (feedback = { kind: 'feedback', mode })}>Feedback</button>
-      <button onclick={() => (showHelp = true)} aria-label="How to play">?</button>
-    </nav>
+      <nav>
+        <button class:active={mode === 'daily'} onclick={startDaily}>Daily #{dailyNumber}</button>
+        <button class:active={mode === 'practice'} onclick={startPractice}>Practice</button>
+        <button onclick={() => (showStats = true)}>Stats</button>
+        <button onclick={() => (feedback = { kind: 'feedback', mode })}>Feedback</button>
+        <button onclick={() => (showHelp = true)} aria-label="How to play">?</button>
+      </nav>
+    {:else}
+      <!-- the rest of the menu is tucked away mid-round, but the how-to-play button stays, in the top corner -->
+      <button class="help-corner" onclick={() => (showHelp = true)} aria-label="How to play">?</button>
     {/if}
   </header>
 
@@ -186,6 +189,33 @@
     color: #fff;
     cursor: pointer;
     transition: color 0.15s, border-color 0.15s, background 0.15s;
+  }
+  .help-corner {
+    position: absolute;
+    top: 0.7rem;
+    right: 0.75rem;
+    pointer-events: auto;
+    width: 2rem;
+    height: 2rem;
+    padding: 0;
+    display: grid;
+    place-items: center;
+    font: inherit;
+    font-size: 0.85rem;
+    border-radius: 50%;
+    border: 1px solid var(--accent);
+    background: var(--accent);
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .help-corner:hover {
+    background: #4747f0;
+    border-color: #4747f0;
+  }
+  .help-corner:focus-visible {
+    outline: 2px solid var(--accent-bright);
+    outline-offset: 2px;
   }
   nav button:hover {
     background: #4747f0;
