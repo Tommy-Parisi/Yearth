@@ -229,6 +229,14 @@
   <p class="loading">Loading puzzle…</p>
 {:else}
   <div class="game" class:choosing={blankMode === null}>
+    <div class="stage-row">
+      {#if wide}<AdSlot slot="side-left" variant="side" />{/if}
+      <div class="stage">
+        <Globe bind:this={globe} topoUrl={puzzle.globe} dashedUrl={puzzle.undefined_borders} showNames={blankMode !== true} />
+      </div>
+      {#if wide}<AdSlot slot="side-right" variant="side" />{/if}
+    </div>
+
     {#if blankMode === null}
       <div class="mode-choice">
         <p>How do you want to play?</p>
@@ -238,14 +246,6 @@
         </div>
       </div>
     {/if}
-
-    <div class="stage-row">
-      {#if wide}<AdSlot slot="side-left" variant="side" />{/if}
-      <div class="stage">
-        <Globe bind:this={globe} topoUrl={puzzle.globe} dashedUrl={puzzle.undefined_borders} showNames={blankMode !== true} />
-      </div>
-      {#if wide}<AdSlot slot="side-right" variant="side" />{/if}
-    </div>
 
     {#if blankMode !== null}
       <div class="guess-area">
@@ -353,6 +353,11 @@
   .game.choosing {
     padding-bottom: 0.6rem;
   }
+  /* before a mode is chosen the globe gives up height so the question and both buttons fit on screen with no scroll */
+  .game.choosing .stage-row {
+    flex: 1 1 0;
+    min-height: 140px;
+  }
   .stage-row {
     display: flex;
     flex: 1 0 auto;
@@ -376,14 +381,6 @@
     display: flex;
     flex-direction: column;
     gap: 0.6rem;
-  }
-  /* sits above the globe now, so it is visible without scrolling; the globe's canvas reaches up behind the
-     header, so lift this above it to stay clickable */
-  .mode-choice {
-    position: relative;
-    z-index: 2;
-    padding-top: 0.4rem;
-    padding-bottom: 0.2rem;
   }
   .mode-choice p {
     margin: 0;
