@@ -10,7 +10,7 @@
     font-size: clamp(1.7rem, 5.5vw, 2.7rem);
     line-height: 1;
     letter-spacing: 0.34em;
-    /* letter-spacing trails the last letter, so shift right by the same amount to centre the word optically */
+    /* letter-spacing trails the last letter, so shift right by the same amount to center the word optically */
     padding-left: 0.34em;
     color: var(--text);
     text-shadow: 0 2px 0 rgba(0, 0, 0, 0.22);

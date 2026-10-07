@@ -1,5 +1,5 @@
 // Draws Yearth's icons from real geography: Natural Earth land (the world-atlas package),
-// orthographic projection, centred on Europe/Africa. Run: node scripts/make-icons.mjs
+// orthographic projection, centered on Europe/Africa. Run: node scripts/make-icons.mjs
 // It writes public/favicon.svg (transparent, tiny) and scratch SVGs the PNG icons are made from.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { geoOrthographic, geoPath, geoGraticule10 } from 'd3-geo';
@@ -13,7 +13,7 @@ function land(file) {
   return feature(topo, topo.objects.land);
 }
 
-/** SVG for a globe of radius r centred at (cx, cy). `detail` picks the land resolution. */
+/** SVG for a globe of radius r centered at (cx, cy). `detail` picks the land resolution. */
 function globe({ cx, cy, r, detail, graticule, id, digits = 1 }) {
   const projection = geoOrthographic().rotate([-CENTER[0], -CENTER[1]]).translate([cx, cy]).scale(r).clipAngle(90).precision(0.2);
   const path = geoPath(projection).digits(digits);
@@ -55,7 +55,7 @@ writeFileSync(
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="104" fill="#1a1953"/>${globe({ cx: 256, cy: 256, r: 196, detail: 'fine', graticule: true, id: 'i' })}\n</svg>\n`,
 );
 
-// the globe alone, no tile and fine land: for the share image, where it sits straight on the page colour
+// the globe alone, no tile and fine land: for the share image, where it sits straight on the page color
 writeFileSync(
   `${OUT}/globe.svg`,
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">${globe({ cx: 256, cy: 256, r: 214, detail: 'fine', graticule: true, id: 'g' })}\n</svg>\n`,

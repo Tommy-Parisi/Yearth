@@ -1,4 +1,4 @@
-// Canvas colours. A <canvas> can't read CSS variables, so the globe's colours live here as real values;
+// Canvas colors. A <canvas> can't read CSS variables, so the globe's colors live here as real values;
 // keep them in step with the palette in src/app.css (void navy, indigo, royal blue).
 export const GLOBE_THEME = {
   /** the sea: dark navy */

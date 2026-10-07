@@ -31,7 +31,7 @@ from snapshot import iter_atlas_features, parse_date  # noqa: E402
 
 MIN_AREA_SQ_DEG = 2.0  # smaller holes are islands/specks; not worth a hand fix
 MAX_DAYS = 2000  # longer "gaps" are unclaimed territory, not a missing handoff
-REACH_DEG = 0.6  # the predecessor must come this close to the hole's centre
+REACH_DEG = 0.6  # the predecessor must come this close to the hole's center
 
 
 def _day(s: str) -> date:
@@ -62,14 +62,14 @@ def propose(gaps: list[dict]) -> list[dict]:
 
     out = []
     for g in wanted:
-        centre = Point(g["lon"], g["lat"])
+        center = Point(g["lon"], g["lat"])
         end, start = parse_date(g["from"]), parse_date(g["to"])
-        before = [(p, geom) for vt, p, geom in preds if vt == end and geom.distance(centre) <= REACH_DEG]
-        after = [(p, geom) for vf, p, geom in succs if vf == start and geom.contains(centre)]
+        before = [(p, geom) for vt, p, geom in preds if vt == end and geom.distance(center) <= REACH_DEG]
+        after = [(p, geom) for vf, p, geom in succs if vf == start and geom.contains(center)]
         if not before or not after:
             continue
         # prefer the predecessor that actually contains the hole, then the nearest
-        before.sort(key=lambda pg: (not pg[1].contains(centre), pg[1].distance(centre)))
+        before.sort(key=lambda pg: (not pg[1].contains(center), pg[1].distance(center)))
         pred = before[0][0]
         out.append(
             {

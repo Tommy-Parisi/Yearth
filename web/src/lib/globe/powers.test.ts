@@ -15,10 +15,10 @@ describe('countryColor', () => {
     expect(countryColor(base)).toBe(base);
     expect(countryColor(base, 'not-a-power')).toBe(base);
   });
-  it("paints a mother country in its power's colour", () => {
+  it("paints a mother country in its power's color", () => {
     expect(countryColor(base, 'british', false)).toBe(POWER_COLORS.british);
   });
-  it("tints a dependency toward, but not all the way to, its sovereign's colour", () => {
+  it("tints a dependency toward, but not all the way to, its sovereign's color", () => {
     const dep = countryColor(base, 'french', true);
     expect(dep).not.toBe(base);
     expect(dep).not.toBe(POWER_COLORS.french);

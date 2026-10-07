@@ -105,7 +105,7 @@
     canvas.height = h * dpr;
     spawn(0, h, 90, -Math.PI * 0.3, 0.7, 1100); // left cannon, angled up-right
     spawn(w, h, 90, -Math.PI * 0.7, 0.7, 1100); // right cannon, angled up-left
-    spawn(w / 2, h * 0.45, 70, -Math.PI / 2, Math.PI * 2, 650); // centre burst
+    spawn(w / 2, h * 0.45, 70, -Math.PI / 2, Math.PI * 2, 650); // center burst
     if (raf === null) {
       last = performance.now();
       raf = requestAnimationFrame(frame);

@@ -72,7 +72,7 @@ neither spells out the date.
 
 ## Brand artwork
 
-Colours live in `web/src/app.css` (forest green `#2c3930`, panel green `#3f4f44`, copper `#a27b5c`, cream `#dcd7c9`) and,
+Colors live in `web/src/app.css` (near-black navy `#080616`, indigo `#1a1953`, royal blue `#162e93`, electric blue `#2f2fe4`) and,
 for the globe canvas, `web/src/lib/globe/theme.ts`. The icons are drawn from real geography:
 `cd web && node scripts/make-icons.mjs <dir>` writes the globe SVGs, `rsvg-convert` makes the PNGs, and
 `python scripts/make-og-image.py <dir>/globe.svg` builds the share image (needs `pip install fonttools brotli`).

@@ -1,5 +1,5 @@
-// Signature colours of the colonial powers, as on printed globes (British pink, French blue...).
-// Keep in step with data/powers.yaml (a pipeline test checks that the colours match).
+// Signature colors of the colonial powers, as on printed globes (British pink, French blue...).
+// Keep in step with data/powers.yaml (a pipeline test checks that the colors match).
 export const POWER_COLORS: Record<string, string> = {
   british: '#e08fa0',
   french: '#6c9bde',
@@ -15,7 +15,7 @@ export const POWER_COLORS: Record<string, string> = {
   soviet: '#c0625e',
 };
 
-/** How far a dependency is pulled toward its sovereign's colour (the rest is its own base colour). */
+/** How far a dependency is pulled toward its sovereign's color (the rest is its own base color). */
 export const DEPENDENCY_PULL = 0.8;
 
 function parse(hex: string): [number, number, number] {
@@ -32,9 +32,9 @@ export function mixColors(base: string, toward: string, amount: number): string 
 }
 
 /**
- * The fill for a country. Mother countries of a listed power take its colour outright; their
- * dependencies are tinted mostly toward it, keeping a little of their own colour so neighbouring
- * colonies of one power still read as separate places. Everyone else keeps their base colour.
+ * The fill for a country. Mother countries of a listed power take its color outright; their
+ * dependencies are tinted mostly toward it, keeping a little of their own color so neighboring
+ * colonies of one power still read as separate places. Everyone else keeps their base color.
  */
 export function countryColor(base: string, tint?: string, isDependency?: boolean): string {
   const power = tint ? POWER_COLORS[tint] : undefined;

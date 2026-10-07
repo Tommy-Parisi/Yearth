@@ -1,8 +1,8 @@
-# Colonial powers and their signature colours (spec: "Dependencies are tinted toward their
+# Colonial powers and their signature colors (spec: "Dependencies are tinted toward their
 # sovereign's color (British pink, French blue), the way printed globes were. That color is
 # itself a tell"). A feature belongs to a power if its own Wikidata id (the mother country) or its
 # sovereign_id (a dependency) is in that power's `qids`. The mother country is painted in the
-# power's colour; dependencies are tinted mostly toward it.
+# power's color; dependencies are tinted mostly toward it.
 #
 # `names` are the plain-text sovereigns OHM writes in its colony_of / dependency_of / protectorate_of
 # tags; they catch dependencies whose Wikidata link couldn't be resolved.

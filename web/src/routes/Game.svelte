@@ -42,14 +42,14 @@
   let globalStats = $state<GlobalStats | null>(null);
   let copied = $state(false);
   let shareFallback = $state<string | null>(null);
-  let dockH = $state(0); // height of the floating bottom panel, so the globe centres itself above it
+  let dockH = $state(0); // height of the floating bottom panel, so the globe centers itself above it
   let globe = $state<{ spin: () => void; refit: () => void } | null>(null);
   let confettiShots = $state(0);
 
   const status = $derived(gameStatusAfter(guesses));
   const gameOver = $derived(status !== 'playing');
 
-  // the globe centres itself in the space between the header and the bottom panel, so tell it when that changes
+  // the globe centers itself in the space between the header and the bottom panel, so tell it when that changes
   $effect(() => {
     void dockH;
     void gameOver;
@@ -372,7 +372,7 @@
     box-sizing: border-box;
   }
   /* While a round is on, the globe fills the page and the bottom panel floats over its lower part; the panel keeps
-     a soft fade of the page colour behind it so the controls stay readable. */
+     a soft fade of the page color behind it so the controls stay readable. */
   .game.floating {
     padding-bottom: 0;
     /* everything fits on screen during a round, so nothing here should scroll (on a phone it only rubber-bands) */

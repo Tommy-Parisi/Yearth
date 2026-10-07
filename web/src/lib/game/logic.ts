@@ -47,7 +47,7 @@ export function evaluateGuess(year: number, window: Window, maxYear = new Date()
   return { year, band: bandForDistance(distance), direction };
 }
 
-// How far outside the window a guess can be and still earn each colour. Deliberately generous: the colours only say
+// How far outside the window a guess can be and still earn each color. Deliberately generous: the colors only say
 // "closer" or "farther" and should not pin the answer down. The player is never told these numbers.
 export const HOT_MAX_YEARS = 10;
 export const WARM_MAX_YEARS = 30;

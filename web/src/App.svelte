@@ -151,7 +151,7 @@
     height: 100%;
     position: relative;
   }
-  /* A centred masthead, floating on the page with no bar behind it: the wordmark on top, the navigation as a row of pills beneath it. */
+  /* A centered masthead, floating on the page with no bar behind it: the wordmark on top, the navigation as a row of pills beneath it. */
   /* The header floats over the top of the page; the globe is drawn behind it (see Globe.svelte's bleed) so a
      zoomed-in globe runs up behind the wordmark and buttons instead of being cut off under them. */
   header {
@@ -250,7 +250,7 @@
     padding: 0.9rem 1rem 0.25rem;
     font-size: 0.68rem;
     line-height: 1.3;
-    /* translucent: fades whatever scrolls beneath into the page colour so the links stay readable */
+    /* translucent: fades whatever scrolls beneath into the page color so the links stay readable */
     background: linear-gradient(to top, rgba(8, 6, 22, 0.88) 35%, rgba(8, 6, 22, 0));
   }
   footer a {

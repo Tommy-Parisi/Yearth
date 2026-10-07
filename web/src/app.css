@@ -21,7 +21,7 @@ body {
 }
 
 /* The palette: a near-black navy "void" behind the globe, a deep indigo for the top and bottom bars, royal
-   blue for the sea and highlights, electric blue for the accent, and a cool white for text. Every colour in
+   blue for the sea and highlights, electric blue for the accent, and a cool white for text. Every color in
    the app comes from here (the globe canvas reads them from src/lib/globe/theme.ts). */
 :root {
   /* native scrollbars, number-input spinners and form controls follow the dark theme */

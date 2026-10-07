@@ -16,7 +16,7 @@
       </li>
       <li><strong>Guess the year.</strong> You get six tries. Any year inside the correct window wins.</li>
       <li>
-        <strong>After each guess:</strong> the colour shows how near you are: 🟥 far · 🟧 closer · 🟨 close · 🟩 correct. The arrow
+        <strong>After each guess:</strong> the color shows how near you are: 🟥 far · 🟧 closer · 🟨 close · 🟩 correct. The arrow
         tells you whether the real year is earlier (⬇️) or later (⬆️).
       </li>
       <li><strong>Pick a mode.</strong> Standard shows borders and names. Blank shows borders only, for a harder game.</li>

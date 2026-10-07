@@ -33,7 +33,7 @@ used are linked from the `sources:` lists in `data/undefined_borders.yaml` and f
 ## Typeface
 
 The wordmark and headings use **[Cinzel](https://github.com/NDISCOVER/Cinzel)** by the Cinzel Project Authors,
-under the SIL Open Font License 1.1 (self-hosted; the licence is at `web/public/fonts/OFL-Cinzel.txt`).
+under the SIL Open Font License 1.1 (self-hosted; the license is at `web/public/fonts/OFL-Cinzel.txt`).
 
 ## QA only, never redistributed
 

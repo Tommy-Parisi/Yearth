@@ -124,10 +124,10 @@
 
     function resize() {
       // The container reaches up behind the floating header by `bleed` px so the zoomed globe isn't cut off at
-      // the header's lower edge; the globe is still centred in, and sized to, the part below the header.
+      // the header's lower edge; the globe is still centered in, and sized to, the part below the header.
       const css = getComputedStyle(container);
       bleed = parseFloat(css.getPropertyValue('--header-h')) || 0;
-      // the panel floating over the bottom of the globe: the globe is centred above it but can still run behind it
+      // the panel floating over the bottom of the globe: the globe is centered above it but can still run behind it
       bleedBottom = parseFloat(css.getPropertyValue('--dock-h')) || 0;
       container.style.marginTop = `${-bleed}px`;
       container.style.height = `calc(100% + ${bleed}px)`;
@@ -262,8 +262,8 @@
       const move: Record<string, [number, number]> = {
         ArrowLeft: [-step, 0],
         ArrowRight: [step, 0],
-        // Up moves the view north (the centre latitude rises), like panning a map. rotation[1] is minus
-        // the centre latitude, so north means a NEGATIVE change to it.
+        // Up moves the view north (the center latitude rises), like panning a map. rotation[1] is minus
+        // the center latitude, so north means a NEGATIVE change to it.
         ArrowUp: [0, -step],
         ArrowDown: [0, step],
       };
@@ -560,7 +560,7 @@
             return {
               name: NAME_OVERRIDES[rawName] ?? rawName,
               geometry,
-              // colonial powers keep their signature colour; their dependencies are tinted toward it
+              // colonial powers keep their signature color; their dependencies are tinted toward it
               color: countryColor(colors[i], f.properties.tint, !!f.properties.dep),
               centroid: geoCentroid(geometry) as [number, number],
               isTiny: radius < tinyRadiusRadians,
@@ -626,7 +626,7 @@
     outline: 2px solid var(--text);
     outline-offset: -2px;
   }
-  /* under a finger the label would be hidden, so it sits centred above the touch point */
+  /* under a finger the label would be hidden, so it sits centered above the touch point */
   .tooltip.touch {
     transform: translate(-50%, calc(-100% - 28px));
   }
