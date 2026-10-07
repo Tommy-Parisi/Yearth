@@ -380,6 +380,13 @@
     flex: 1 1 0;
     min-height: 0;
   }
+  /* After the round the results sit under the globe, so the globe gets a fixed, smaller height (otherwise it keeps
+     the full-page size it had under the floating panel and pushes the results off the bottom of the screen). */
+  .game:not(.floating) .stage-row {
+    flex: 0 0 auto;
+    height: clamp(260px, 42vh, 480px);
+    min-height: 0;
+  }
   .dock {
     position: absolute;
     left: 0;
