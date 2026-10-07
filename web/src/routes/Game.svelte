@@ -199,9 +199,9 @@
 
   const bandTitle: Record<Guess['band'], string> = {
     hit: 'Inside the window',
-    hot: 'Within 5 years of the window',
-    warm: 'Within 15 years of the window',
-    cold: 'More than 15 years from the window',
+    hot: 'Close',
+    warm: 'Getting closer',
+    cold: 'Far',
   };
 
   const liveMessage = $derived.by(() => {
@@ -209,7 +209,7 @@
     if (!g) return '';
     const n = guesses.length;
     if (g.band === 'hit') return `Guess ${n}: ${g.year}. Correct!`;
-    const away = { hot: 'within 5 years', warm: 'within 15 years', cold: 'more than 15 years away' }[g.band];
+    const away = { hot: 'close', warm: 'getting closer', cold: 'far' }[g.band];
     return `Guess ${n}: ${g.year}. ${away}; the answer is ${g.direction}.`;
   });
 
@@ -334,7 +334,7 @@
             </div>
           {/each}
         </div>
-        <p class="legend">🟩 hit · 🟨 within 5 yrs · 🟧 within 15 · 🟥 farther &nbsp;|&nbsp; ⬆️ answer is later · ⬇️ earlier</p>
+        <p class="legend">🟥 far · 🟧 closer · 🟨 close · 🟩 correct &nbsp;|&nbsp; ⬆️ answer is later · ⬇️ earlier</p>
       </div>
 
       <AdSlot slot="below-guess-bar" />

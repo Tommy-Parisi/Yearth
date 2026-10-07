@@ -18,7 +18,7 @@ The answer is a window, not a single year: the span during which that exact set 
 
 - One puzzle per day, identical for everyone, rolling over at midnight US Eastern (EST in winter, EDT in summer). Puzzle number = days since launch.
 - Six guesses. Year range 1800 to the present (launch range set by the data audit), entered by slider or typed.
-- Each miss returns a direction (earlier/later) and a distance band to the nearest edge of the window.
+- Each miss returns a direction (earlier/later) and a distance band to the nearest edge of the window. The bands are never spelled out to the player (no "within 5 years"); the colours are only described as getting closer: far, closer, close, correct.
 - The window shown at the end, e.g. "Correct: any year 1975–1979".
 
 | Band | Distance from window | Share emoji |
