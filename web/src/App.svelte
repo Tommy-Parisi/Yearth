@@ -21,7 +21,7 @@
   let feedback = $state<ReportContext | null>(null);
   let showHelp = $state(helpUnseen());
   let headerH = $state(0);
-  // true while a daily round is under way: the menu is tucked away so nothing pulls the player out of it
+  // true while any round (daily or practice) is under way: the menu is tucked away so nothing pulls the player out of it
   let inRound = $state(false);
 
   // The daily puzzle rolls over at midnight US Eastern (see todaysPuzzleNumber). A page left open (or a tab woken from sleep)
@@ -86,7 +86,7 @@
 <main style="--header-h: {headerH}px">
   <header bind:clientHeight={headerH}>
     <Logo />
-    {#if !(mode === 'daily' && inRound)}
+    {#if !inRound}
     <nav>
       <button class:active={mode === 'daily'} onclick={startDaily}>Daily #{dailyNumber}</button>
       <button class:active={mode === 'practice'} onclick={startPractice}>Practice</button>
