@@ -105,6 +105,21 @@
     Number.isInteger(guessInput) && guessInput >= MIN_YEAR && guessInput <= currentYear,
   );
 
+  // On a phone, the first tap on Guess while the keyboard is up can be spent closing the keyboard (the page
+  // shifts under the finger and the click never lands). So a touch submits on the touch itself, and the click
+  // that follows it is ignored. A mouse or keyboard (Enter/Space) still goes through the normal click.
+  let lastTouchSubmit = 0;
+  function tapGuess(e: PointerEvent) {
+    if (e.pointerType !== 'touch') return;
+    e.preventDefault();
+    lastTouchSubmit = performance.now();
+    submitGuess();
+  }
+  function clickGuess() {
+    if (performance.now() - lastTouchSubmit < 700) return;
+    submitGuess();
+  }
+
   function submitGuess() {
     if (!puzzle || gameOver || blankMode === null || !validGuess) return;
     const guess = evaluateGuess(guessInput, puzzle.window, currentYear);
@@ -214,14 +229,6 @@
   <p class="loading">Loading puzzle…</p>
 {:else}
   <div class="game" class:choosing={blankMode === null}>
-    <div class="stage-row">
-      {#if wide}<AdSlot slot="side-left" variant="side" />{/if}
-      <div class="stage">
-        <Globe bind:this={globe} topoUrl={puzzle.globe} dashedUrl={puzzle.undefined_borders} showNames={blankMode !== true} />
-      </div>
-      {#if wide}<AdSlot slot="side-right" variant="side" />{/if}
-    </div>
-
     {#if blankMode === null}
       <div class="mode-choice">
         <p>How do you want to play?</p>
@@ -230,7 +237,17 @@
           <button onclick={() => chooseMode(true)}>Blank<span>borders only</span></button>
         </div>
       </div>
-    {:else}
+    {/if}
+
+    <div class="stage-row">
+      {#if wide}<AdSlot slot="side-left" variant="side" />{/if}
+      <div class="stage">
+        <Globe bind:this={globe} topoUrl={puzzle.globe} dashedUrl={puzzle.undefined_borders} showNames={blankMode !== true} />
+      </div>
+      {#if wide}<AdSlot slot="side-right" variant="side" />{/if}
+    </div>
+
+    {#if blankMode !== null}
       <div class="guess-area">
         {#if !gameOver}
           <div class="guess-input">
@@ -241,9 +258,11 @@
               max={currentYear}
               bind:value={guessInput}
               aria-label="Year guess"
+              inputmode="numeric"
+              enterkeyhint="go"
               onkeydown={(e) => e.key === 'Enter' && submitGuess()}
             />
-            <button class="submit" onclick={submitGuess} disabled={!validGuess}>Guess ({MAX_GUESSES - guesses.length} left)</button>
+            <button class="submit" onpointerdown={tapGuess} onclick={clickGuess} disabled={!validGuess}>Guess ({MAX_GUESSES - guesses.length} left)</button>
           </div>
         {:else}
           {@const [first, last] = validYearRange(puzzle.window, currentYear)}
@@ -357,6 +376,14 @@
     display: flex;
     flex-direction: column;
     gap: 0.6rem;
+  }
+  /* sits above the globe now, so it is visible without scrolling; the globe's canvas reaches up behind the
+     header, so lift this above it to stay clickable */
+  .mode-choice {
+    position: relative;
+    z-index: 2;
+    padding-top: 0.4rem;
+    padding-bottom: 0.2rem;
   }
   .mode-choice p {
     margin: 0;

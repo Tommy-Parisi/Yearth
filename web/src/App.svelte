@@ -3,6 +3,7 @@
   import StatsModal from './lib/stats/StatsModal.svelte';
   import { onMount } from 'svelte';
   import FeedbackModal from './lib/feedback/FeedbackModal.svelte';
+  import HelpModal from './lib/HelpModal.svelte';
   import Logo from './lib/Logo.svelte';
   import type { ReportContext } from './lib/feedback/report';
   import { practicePool, randomPracticePuzzleNumber, todaysPuzzleNumber } from './lib/game/puzzle';
@@ -93,14 +94,7 @@
   </header>
 
   {#if showHelp}
-    <div class="help" role="note">
-      <p>
-        This globe is drawn as it was printed on a secret date. Spin it (drag), zoom (scroll), and guess the
-        year in six tries. Any year inside the correct window wins. 🟩 hit · 🟨 within 5 · 🟧 within 15 · 🟥 farther.
-        Blank mode hides country names.
-      </p>
-      <button onclick={dismissHelp}>Got it</button>
-    </div>
+    <HelpModal onClose={dismissHelp} />
   {/if}
 
   <div class="game-host">
@@ -220,28 +214,5 @@
   }
   footer a:hover {
     opacity: 0.9;
-  }
-  .help {
-    order: 0;
-    margin-top: var(--header-h);
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    padding: 0.5rem 1rem;
-    font-size: 0.8rem;
-  }
-  .help p {
-    margin: 0;
-    flex: 1;
-    opacity: 0.85;
-  }
-  .help button {
-    font: inherit;
-    padding: 0.3rem 0.8rem;
-    border-radius: 4px;
-    border: 1px solid var(--accent);
-    background: var(--accent);
-    color: #fff;
-    cursor: pointer;
   }
 </style>
