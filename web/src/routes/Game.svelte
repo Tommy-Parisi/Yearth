@@ -396,8 +396,8 @@
     right: 0;
     bottom: 0;
     z-index: 3;
-    /* clear of the footer links that float at the very bottom edge */
-    padding-bottom: 1.9rem;
+    /* just clears the footer links that float at the very bottom edge (the guess area has its own bottom padding) */
+    padding-bottom: 0.5rem;
     background: linear-gradient(to top, rgba(8, 6, 22, 0.9) 60%, rgba(8, 6, 22, 0));
     padding-top: 1.2rem;
     /* the panel's own area stays click-through so the globe can still be dragged behind it */
