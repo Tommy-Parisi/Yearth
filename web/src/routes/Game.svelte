@@ -42,11 +42,20 @@
   let globalStats = $state<GlobalStats | null>(null);
   let copied = $state(false);
   let shareFallback = $state<string | null>(null);
-  let globe = $state<{ spin: () => void } | null>(null);
+  let dockH = $state(0); // height of the floating bottom panel, so the globe centres itself above it
+  let globe = $state<{ spin: () => void; refit: () => void } | null>(null);
   let confettiShots = $state(0);
 
   const status = $derived(gameStatusAfter(guesses));
   const gameOver = $derived(status !== 'playing');
+
+  // the globe centres itself in the space between the header and the bottom panel, so tell it when that changes
+  $effect(() => {
+    void dockH;
+    void gameOver;
+    void blankMode;
+    globe?.refit();
+  });
 
   $effect(() => {
     onRoundChange?.(blankMode !== null && !gameOver);
@@ -236,7 +245,7 @@
 {:else if !puzzle}
   <p class="loading">Loading puzzle…</p>
 {:else}
-  <div class="game" class:choosing={blankMode === null}>
+  <div class="game" class:choosing={blankMode === null} class:floating={!gameOver} style="--dock-h: {gameOver ? 0 : dockH}px">
     <div class="stage-row">
       {#if wide}<AdSlot slot="side-left" variant="side" />{/if}
       <div class="stage">
@@ -245,108 +254,113 @@
       {#if wide}<AdSlot slot="side-right" variant="side" />{/if}
     </div>
 
-    {#if blankMode === null}
-      <div class="mode-choice">
-        <p>How do you want to play?</p>
-        <div class="mode-buttons">
-          <button onclick={() => chooseMode(false)}>Standard ★<span>borders + names</span></button>
-          <button onclick={() => chooseMode(true)}>Blank<span>borders only</span></button>
-        </div>
-      </div>
-    {/if}
-
-    {#if blankMode !== null}
-      <div class="guess-area">
-        {#if !gameOver}
-          <div class="guess-input">
-            <input type="range" min={MIN_YEAR} max={currentYear} bind:value={guessInput} aria-label="Year guess slider" />
-            <input
-              type="number"
-              min={MIN_YEAR}
-              max={currentYear}
-              bind:value={guessInput}
-              aria-label="Year guess"
-              inputmode="numeric"
-              enterkeyhint="go"
-              onkeydown={(e) => e.key === 'Enter' && submitGuess()}
-            />
-            <button class="submit" onpointerdown={tapGuess} onclick={clickGuess} disabled={!validGuess}>Guess ({MAX_GUESSES - guesses.length} left)</button>
+    <!-- While a round is on, this floats over the bottom of the globe (like the header over the top); once the round
+         is over it drops back into the page so the results can be read and scrolled. -->
+    <div class="bottom" class:dock={!gameOver} bind:clientHeight={dockH}>
+      {#if blankMode === null}
+        <div class="mode-choice">
+          <p>How do you want to play?</p>
+          <div class="mode-buttons">
+            <button onclick={() => chooseMode(false)}>Standard ★<span>borders + names</span></button>
+            <button onclick={() => chooseMode(true)}>Blank<span>borders only</span></button>
           </div>
-        {:else}
-          {@const [first, last] = validYearRange(puzzle.window, currentYear)}
-          <div class="reveal">
-            <p class="result">{status === 'won' ? 'Solved!' : 'Out of guesses'}</p>
-            <p class="window">
-              {#if first === last}Correct: {first}{:else}Correct: any year {first}&ndash;{last}{/if}
-            </p>
-            <ul class="tells">
-              {#each puzzle.tells as tell (tell.date)}
-                <li>
-                  <a href={`https://www.openhistoricalmap.org/${tell.entity.replace('ohm:', 'relation/')}`} target="_blank" rel="noopener">
-                    {tell.date}: {tell.text}
-                  </a>
-                </li>
-              {/each}
-            </ul>
-
-            {#if globalStats}
-              {@const pct = status === 'won' ? percentileFasterThan(globalStats, guesses.length) : null}
-              <p class="global-stats">
-                {globalStats.totalPlayers} players so far
-                {#if pct !== null}
-                  &mdash; you beat {pct}% of them
-                {/if}
-              </p>
-            {/if}
-
-            <div class="reveal-actions">
-              <button class="share" onclick={copyShare}>{copied ? 'Copied!' : 'Share result'}</button>
-              {#if onNext}
-                <button class="share secondary" onclick={onNext}>{practice ? 'Next globe' : 'Play practice'}</button>
-              {/if}
-            </div>
-            {#if shareFallback}
-              <textarea class="share-fallback" readonly rows="8" onfocus={(e) => e.currentTarget.select()} aria-label="Your result, ready to copy">{shareFallback}</textarea>
-            {/if}
-            {#if onReportGlobe}
-              <button class="report" onclick={reportGlobe}>Is this globe wrong?</button>
-            {/if}
-          </div>
-        {/if}
-
-        <!-- Six fixed slots, filled left to right, so the window is the same height from
-             the first guess to the last. Keyed by position: the same year can be guessed
-             twice, and duplicate keys would break rendering. -->
-        <div class="guess-slots">
-          {#each { length: MAX_GUESSES } as _, i (i)}
-            {@const g = guesses[i]}
-            <div class="slot" class:filled={!!g}>
-              {#if g}
-                <span class="slot-year">{g.year}</span>
-                <span class="slot-marks">
-                  <span title={bandTitle[g.band]}>{BAND_BLOCK[g.band]}</span><span
-                    title={g.direction ? `The answer is ${g.direction}` : 'Correct'}>{g.direction ? DIRECTION_ARROW[g.direction] : HIT_MARK}</span
-                  >
-                </span>
-              {:else}
-                <span class="slot-n">{i + 1}</span>
-              {/if}
-            </div>
-          {/each}
         </div>
-        <p class="legend">🟥 far · 🟧 closer · 🟨 close · 🟩 correct &nbsp;|&nbsp; ⬆️ answer is later · ⬇️ earlier</p>
-      </div>
-
-      <AdSlot slot="below-guess-bar" />
-      {#if gameOver}
-        <AdSlot slot="reveal-screen" />
       {/if}
-    {/if}
+
+      {#if blankMode !== null}
+        <div class="guess-area">
+          {#if !gameOver}
+            <div class="guess-input">
+              <input type="range" min={MIN_YEAR} max={currentYear} bind:value={guessInput} aria-label="Year guess slider" />
+              <input
+                type="number"
+                min={MIN_YEAR}
+                max={currentYear}
+                bind:value={guessInput}
+                aria-label="Year guess"
+                inputmode="numeric"
+                enterkeyhint="go"
+                onkeydown={(e) => e.key === 'Enter' && submitGuess()}
+              />
+              <button class="submit" onpointerdown={tapGuess} onclick={clickGuess} disabled={!validGuess}>Guess ({MAX_GUESSES - guesses.length} left)</button>
+            </div>
+          {:else}
+            {@const [first, last] = validYearRange(puzzle.window, currentYear)}
+            <div class="reveal">
+              <p class="result">{status === 'won' ? 'Solved!' : 'Out of guesses'}</p>
+              <p class="window">
+                {#if first === last}Correct: {first}{:else}Correct: any year {first}&ndash;{last}{/if}
+              </p>
+              <ul class="tells">
+                {#each puzzle.tells as tell (tell.date)}
+                  <li>
+                    <a href={`https://www.openhistoricalmap.org/${tell.entity.replace('ohm:', 'relation/')}`} target="_blank" rel="noopener">
+                      {tell.date}: {tell.text}
+                    </a>
+                  </li>
+                {/each}
+              </ul>
+
+              {#if globalStats}
+                {@const pct = status === 'won' ? percentileFasterThan(globalStats, guesses.length) : null}
+                <p class="global-stats">
+                  {globalStats.totalPlayers} players so far
+                  {#if pct !== null}
+                    &mdash; you beat {pct}% of them
+                  {/if}
+                </p>
+              {/if}
+
+              <div class="reveal-actions">
+                <button class="share" onclick={copyShare}>{copied ? 'Copied!' : 'Share result'}</button>
+                {#if onNext}
+                  <button class="share secondary" onclick={onNext}>{practice ? 'Next globe' : 'Play practice'}</button>
+                {/if}
+              </div>
+              {#if shareFallback}
+                <textarea class="share-fallback" readonly rows="8" onfocus={(e) => e.currentTarget.select()} aria-label="Your result, ready to copy">{shareFallback}</textarea>
+              {/if}
+              {#if onReportGlobe}
+                <button class="report" onclick={reportGlobe}>Is this globe wrong?</button>
+              {/if}
+            </div>
+          {/if}
+
+          <!-- Six fixed slots, filled left to right, so the window is the same height from
+               the first guess to the last. Keyed by position: the same year can be guessed
+               twice, and duplicate keys would break rendering. -->
+          <div class="guess-slots">
+            {#each { length: MAX_GUESSES } as _, i (i)}
+              {@const g = guesses[i]}
+              <div class="slot" class:filled={!!g}>
+                {#if g}
+                  <span class="slot-year">{g.year}</span>
+                  <span class="slot-marks">
+                    <span title={bandTitle[g.band]}>{BAND_BLOCK[g.band]}</span><span
+                      title={g.direction ? `The answer is ${g.direction}` : 'Correct'}>{g.direction ? DIRECTION_ARROW[g.direction] : HIT_MARK}</span
+                    >
+                  </span>
+                {:else}
+                  <span class="slot-n">{i + 1}</span>
+                {/if}
+              </div>
+            {/each}
+          </div>
+          <p class="legend">🟥 far · 🟧 closer · 🟨 close · 🟩 correct &nbsp;|&nbsp; ⬆️ answer is later · ⬇️ earlier</p>
+        </div>
+
+        {#if gameOver}
+          <AdSlot slot="below-guess-bar" />
+          <AdSlot slot="reveal-screen" />
+        {/if}
+      {/if}
+    </div>
   </div>
 {/if}
 
 <style>
   .game {
+    position: relative;
     display: flex;
     flex-direction: column;
     height: 100%;
@@ -357,14 +371,31 @@
     padding-top: var(--header-h, 0px);
     box-sizing: border-box;
   }
-  /* before a mode is chosen there is no guess bar to keep clear of the dock, so no dead space under the buttons */
-  .game.choosing {
-    padding-bottom: 2.2rem; /* clear of the footer links floating at the bottom edge */
+  /* While a round is on, the globe fills the page and the bottom panel floats over its lower part; the panel keeps
+     a soft fade of the page colour behind it so the controls stay readable. */
+  .game.floating {
+    padding-bottom: 0;
   }
-  /* before a mode is chosen the globe gives up height so the question and both buttons fit on screen with no scroll */
-  .game.choosing .stage-row {
+  .game.floating .stage-row {
     flex: 1 1 0;
-    min-height: 140px;
+    min-height: 0;
+  }
+  .dock {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 3;
+    /* clear of the footer links that float at the very bottom edge */
+    padding-bottom: 1.9rem;
+    background: linear-gradient(to top, rgba(8, 6, 22, 0.9) 60%, rgba(8, 6, 22, 0));
+    padding-top: 1.2rem;
+    /* the panel's own area stays click-through so the globe can still be dragged behind it */
+    pointer-events: none;
+  }
+  .dock :global(button),
+  .dock :global(input) {
+    pointer-events: auto;
   }
   .stage-row {
     display: flex;
@@ -423,9 +454,21 @@
     justify-content: center;
     gap: 0.4rem;
   }
+  /* on a phone all six slots stay in one row (it keeps the floating panel short, so the globe gets the room) */
   @media (max-width: 520px) {
     .guess-slots {
-      grid-template-columns: repeat(3, 4.6rem);
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 0.25rem;
+      padding: 0 0.75rem;
+    }
+    .slot {
+      height: 3rem;
+    }
+    .slot-year {
+      font-size: 0.8rem;
+    }
+    .slot-marks {
+      font-size: 0.75rem;
     }
   }
   .slot {

@@ -28,9 +28,15 @@
   let container: HTMLDivElement;
 
   let spinFn: (() => void) | null = null;
+  let refitFn: (() => void) | null = null;
   let keyControl: ((e: KeyboardEvent) => void) | null = null;
   /** Celebration spin: a few fast turns easing to a stop, while the zoom eases back out to the
    * default view. Grabbing the globe cancels it. */
+  /** Re-measure after the layout around the globe changed (e.g. the bottom panel appeared or resized). */
+  export function refit() {
+    refitFn?.();
+  }
+
   export function spin() {
     spinFn?.();
   }
@@ -94,6 +100,7 @@
     let width = 0;
     let height = 0;
     let bleed = 0;
+    let bleedBottom = 0;
     let rafId: number | null = null;
     let currentZoom = 1;
     let rotation: [number, number, number] = [0, -10, 0];
@@ -111,7 +118,10 @@
     function resize() {
       // The container reaches up behind the floating header by `bleed` px so the zoomed globe isn't cut off at
       // the header's lower edge; the globe is still centred in, and sized to, the part below the header.
-      bleed = parseFloat(getComputedStyle(container).getPropertyValue('--header-h')) || 0;
+      const css = getComputedStyle(container);
+      bleed = parseFloat(css.getPropertyValue('--header-h')) || 0;
+      // the panel floating over the bottom of the globe: the globe is centred above it but can still run behind it
+      bleedBottom = parseFloat(css.getPropertyValue('--dock-h')) || 0;
       container.style.marginTop = `${-bleed}px`;
       container.style.height = `calc(100% + ${bleed}px)`;
       const rect = container.getBoundingClientRect();
@@ -125,8 +135,9 @@
       scratch.width = canvas.width;
       scratch.height = canvas.height;
       context.setTransform(dpr, 0, 0, dpr, 0, 0);
-      baseScale = Math.min(width, height - bleed) / 2.1;
-      projection.scale(baseScale * currentZoom).translate([width / 2, bleed + (height - bleed) / 2]);
+      const usable = Math.max(120, height - bleed - bleedBottom);
+      baseScale = Math.min(width, usable) / 2.1;
+      projection.scale(baseScale * currentZoom).translate([width / 2, bleed + usable / 2]);
       draw();
     }
 
@@ -488,6 +499,7 @@
         setTimeout(() => updateHover(lastPointer), 0);
       });
 
+    refitFn = resize;
     const resizeObserver = new ResizeObserver(resize);
     resizeObserver.observe(container);
 
