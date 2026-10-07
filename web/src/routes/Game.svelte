@@ -375,6 +375,9 @@
      a soft fade of the page colour behind it so the controls stay readable. */
   .game.floating {
     padding-bottom: 0;
+    /* everything fits on screen during a round, so nothing here should scroll (on a phone it only rubber-bands) */
+    overflow: hidden;
+    overscroll-behavior: none;
   }
   .game.floating .stage-row {
     flex: 1 1 0;
@@ -403,6 +406,15 @@
   .dock :global(button),
   .dock :global(input) {
     pointer-events: auto;
+  }
+  /* a finger on the slider, year box or Guess button must not scroll or bounce the page vertically; the slider
+     keeps its sideways drag */
+  .dock :global(button),
+  .dock :global(input[type='number']) {
+    touch-action: none;
+  }
+  .dock :global(input[type='range']) {
+    touch-action: pan-x;
   }
   .stage-row {
     display: flex;

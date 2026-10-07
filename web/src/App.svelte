@@ -134,6 +134,7 @@
   :global(html, body) {
     margin: 0;
     height: 100%;
+    overscroll-behavior: none; /* no rubber-band bounce on phones */
     background: var(--bg);
     color: var(--text);
     font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
