@@ -457,7 +457,6 @@
   .legend {
     margin: 0;
     font-size: 0.7rem;
-    opacity: 0.55;
     text-align: center;
   }
   .report {
