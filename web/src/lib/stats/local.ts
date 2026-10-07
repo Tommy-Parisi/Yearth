@@ -1,4 +1,4 @@
-import type { Band, Guess } from '../game/types';
+import type { Guess } from '../game/types';
 
 export interface LocalStats {
   played: number;
@@ -90,10 +90,6 @@ export function saveTodayProgress(progress: TodayProgress): void {
   } catch {
     // best-effort
   }
-}
-
-export function bandFromGuesses(guesses: Guess[]): Band | null {
-  return guesses.length > 0 ? guesses[guesses.length - 1].band : null;
 }
 
 /** Practice puzzles this player has already been shown, so Practice can prefer fresh ones. */

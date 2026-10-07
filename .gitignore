@@ -26,3 +26,6 @@ __pycache__/
 # seed (python pipeline/schedule.py), so it stays out of git: it would spoil the whole run if this
 # repo were ever made public.
 build/schedule.json
+
+# Scratch output of pipeline/gaps.py --json, regenerated on demand
+build/gaps.json

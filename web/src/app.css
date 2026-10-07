@@ -20,23 +20,21 @@ body {
   font-display: swap;
 }
 
-/* The palette: a near-black navy "void" behind the globe, a deep indigo for the top and bottom bars, royal
-   blue for the sea and highlights, electric blue for the accent, and a cool white for text. Every color in
+/* The palette: a near-black navy "void" behind the globe, a deep indigo for panels and modals, royal
+   blue for highlights, electric blue for the accent, and a cool white for text. Every color in
    the app comes from here (the globe canvas reads them from src/lib/globe/theme.ts). */
 :root {
   /* native scrollbars, number-input spinners and form controls follow the dark theme */
   color-scheme: dark;
 
   --bg: #080616; /* the void behind the globe */
-  --bar: #080616; /* top and bottom bars */
   --panel: #1a1953; /* modals */
-  --panel-hi: #162e93; /* hovered / pressed panels, the sea */
   --accent: #2f2fe4; /* active nav pill, primary buttons */
   --accent-bright: #9aa0ff; /* the accent lightened enough to read as text and as the logo's Y */
   --text: #e8eaf8;
   --text-dim: rgba(232, 234, 248, 0.72);
   --border: #3a42b5;
-  --line: #2a2e86; /* hairlines on the bars */
+  --line: #2a2e86; /* hairlines, such as the empty guess slots */
   --veil: rgba(8, 6, 22, 0.82);
   --slot-fill: rgba(232, 234, 248, 0.06);
 

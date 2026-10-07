@@ -144,7 +144,7 @@ Ship it as a fully static site: a Python pipeline precomputes every puzzle and g
 
 Target payload per day: under 300 KB of TopoJSON for the globe, plus the app bundle cached after first visit.
 
-**Ads.** One display network (AdSense to start) behind a consent banner for EU/UK visitors. Ads sit below the guess bar and on the reveal screen, never over the globe, and load after the puzzle renders so they don't slow the first spin. The `lib/ads/` component keeps the network swappable.
+**Ads.** One display network (AdSense to start) behind Google's certified consent message (EU/UK and US-state opt-outs). Ads sit below the guess bar and on the reveal screen, never over the globe, and load after the puzzle renders so they don't slow the first spin. The `lib/ads/` component keeps the network swappable.
 
 The client loads the puzzle for today's Eastern date, renders its globe, and checks guesses locally. Answers are visible to anyone who opens dev tools; Wordle accepted the same trade, and the window is lightly encoded so it isn't readable at a glance.
 
@@ -178,10 +178,10 @@ yearth/
 ├── web/
 │   ├── src/
 │   │   ├── lib/globe/       # d3-geo renderer, drag/zoom, labels, tints, dashed disputes
-│   │   ├── lib/game/        # guess logic, bands, hints, share text
+│   │   ├── lib/game/        # guess logic, bands, share text
 │   │   ├── lib/stats/       # localStorage streaks + distribution
-│   │   ├── lib/ads/         # ad slot component, consent banner
-│   │   ├── routes/          # daily, practice, archive, about
+│   │   ├── lib/ads/         # ad slot component
+│   │   ├── routes/          # daily, practice, about
 │   │   └── App.svelte
 │   ├── public/
 │   │   ├── puzzles/         # generated: YYYY-MM-DD.json
@@ -221,9 +221,9 @@ A playable prototype is still a weekend, but building our own dataset makes data
 - [x] **M0 Spike**: render one OHM snapshot on a d3-geo globe with drag-to-spin. Proves data access + look.
 - [x] **M1 Audit**: `audit.py` reports, per decade 1800–today, the share of land area covered by CC0 country polygons and which entities are missing.
 - [x] **M2 Pipeline**: snapshot, conventions, breakpoints, windows, tests against 10 hand-checked dates. (Conventions coverage itself stays thin until M4 -- "conventions for the major disputes" is explicitly that milestone's job; M2 built the mechanism and one real, cited example.)
-- [ ] **M3 Game**: six guesses, bands, share text, local stats, practice mode, ad slots + consent.
+- [x] **M3 Game**: six guesses, bands, share text, local stats, practice mode, ad slots (ads themselves wait on AdSense approval).
 - [ ] **M4 Data build, 1946–today**: fill audit gaps, names for the ~150 best-known renames, conventions for the major disputes. Contribute edits to OHM.
-- [ ] **M5 Launch**: 60 days scheduled from audited decades, attribution page, deploy, post to r/geography and r/geoguessr.
+- [x] **M5 Launch** (live 2026-10-05; 203 dailies scheduled): attribution page, deploy; posting to Reddit and elsewhere is ongoing.
 - [ ] **M6 Extend backward**: 1886–1945, then 1800–1885, one decade at a time; each decade goes live once it passes the audit and has conventions cited from period globes.
 
 ### Open questions

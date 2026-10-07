@@ -31,10 +31,3 @@ export interface Guess {
 }
 
 export type GameStatus = 'playing' | 'won' | 'lost';
-
-export interface GameState {
-  puzzleNumber: number;
-  guesses: Guess[];
-  status: GameStatus;
-  blankMode: boolean;
-}

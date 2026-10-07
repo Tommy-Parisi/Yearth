@@ -8,7 +8,7 @@ Full design — gameplay, data model, build pipeline, milestones — is in
 
 ## Status: live at [yearth.fun](https://yearth.fun)
 
-A daily game: Daily and Practice modes, six guesses with hot/warm/cold bands, local stats, share text, Blank
+A daily game: Daily and Practice modes, six guesses with color feedback, local stats, share text, Blank
 mode, win celebration. 203 daily puzzles (launched 5 Oct 2026) and 15 practice puzzles, 1926-2018, with the
 Practice pool growing as dailies finish. Not built yet: the reveal-screen time scrubber, sovereign-tint
 coverage for every colony, puzzles before 1920, and real ads (the ad slots switch on

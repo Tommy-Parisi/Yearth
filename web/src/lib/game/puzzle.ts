@@ -60,8 +60,8 @@ export interface PracticeOptions {
   now?: Date;
 }
 
-/** Every puzzle Practice may offer right now: the practice-only set, every daily that is already over
- * (the archive), and today's daily only if the player has finished it. Never a future daily. */
+/** Every puzzle Practice may offer right now: the practice-only set, every daily that is already over,
+ * and today's daily only if the player has finished it. Never a future daily. */
 export function practicePool({ includeToday = false, now = new Date() }: PracticeOptions = {}): number[] {
   const today = Math.min(todaysPuzzleNumber(now), DAILY_COUNT + 1);
   const over = Array.from({ length: Math.max(0, today - 1) }, (_, i) => i + 1);

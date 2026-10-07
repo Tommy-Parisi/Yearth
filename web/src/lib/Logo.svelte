@@ -1,4 +1,4 @@
-<!-- The wordmark: Roman capitals with wide spacing, the Y in copper (Y + EARTH). Text, not an image, so it
+<!-- The wordmark: Roman capitals with wide spacing, the Y in the accent color (Y + EARTH). Text, not an image, so it
      stays crisp, selectable and readable by screen readers. -->
 <h1 class="logo" aria-label="Yearth"><span class="y" aria-hidden="true">Y</span><span aria-hidden="true">EARTH</span></h1>
 
@@ -19,7 +19,7 @@
   .y {
     color: var(--accent-bright);
   }
-  /* a hairline of copper under the word, fading at both ends */
+  /* a hairline of the accent color under the word, fading at both ends */
   .logo::after {
     content: '';
     display: block;
