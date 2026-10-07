@@ -249,7 +249,7 @@
     <div class="stage-row">
       {#if wide}<AdSlot slot="side-left" variant="side" />{/if}
       <div class="stage">
-        <Globe bind:this={globe} topoUrl={puzzle.globe} dashedUrl={puzzle.undefined_borders} showNames={blankMode !== true} />
+        <Globe bind:this={globe} topoUrl={puzzle.globe} dashedUrl={puzzle.undefined_borders} showNames={blankMode !== true} pageScrolls={gameOver} />
       </div>
       {#if wide}<AdSlot slot="side-right" variant="side" />{/if}
     </div>

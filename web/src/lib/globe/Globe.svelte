@@ -22,7 +22,14 @@
     topoUrl,
     dashedUrl,
     showNames = true,
-  }: { topoUrl: string; dashedUrl?: string; showNames?: boolean } = $props();
+    pageScrolls = false,
+  }: {
+    topoUrl: string;
+    dashedUrl?: string;
+    showNames?: boolean;
+    /** the page scrolls under the globe (results screen): a vertical swipe on the globe must scroll the page, not turn the globe */
+    pageScrolls?: boolean;
+  } = $props();
 
   let canvas: HTMLCanvasElement;
   let container: HTMLDivElement;
@@ -578,6 +585,7 @@
 <!-- svelte-ignore a11y_no_noninteractive_tabindex, a11y_no_noninteractive_element_interactions -->
 <div
   class="globe-container"
+  class:page-scrolls={pageScrolls}
   bind:this={container}
   role="application"
   tabindex="0"
@@ -603,6 +611,10 @@
     height: 100%;
     touch-action: none;
     cursor: grab;
+  }
+  /* sideways drags still turn the globe; up and down scroll the page */
+  .globe-container.page-scrolls {
+    touch-action: pan-y;
   }
   .globe-container:active {
     cursor: grabbing;
