@@ -28,6 +28,28 @@ describe('todaysPuzzleNumber (rolls over at midnight US Eastern)', () => {
   });
 });
 
+describe('paused days (site outage)', () => {
+  const pauses = [{ from: '2026-11-05', to: '2026-12-13' }];
+  const at = (iso: string) => todaysPuzzleNumber(new Date(`${iso}T12:00:00-05:00`), '2026-10-05', pauses);
+
+  it('is unchanged before the outage', () => {
+    expect(at('2026-11-04')).toBe(31);
+  });
+
+  it('resumes at the first puzzle nobody saw, then counts on normally', () => {
+    expect(at('2026-12-14')).toBe(32);
+    expect(at('2026-12-15')).toBe(33);
+  });
+
+  it('does not move on during the outage itself', () => {
+    expect(at('2026-11-20')).toBe(31);
+  });
+
+  it('is what the real schedule uses', () => {
+    expect(schedule.pauses).toEqual(pauses);
+  });
+});
+
 describe('schedule.json', () => {
   it('has a launch day, a daily count and a practice pool that never overlaps the dailies', () => {
     expect(schedule.launch).toMatch(/^\d{4}-\d{2}-\d{2}$/);

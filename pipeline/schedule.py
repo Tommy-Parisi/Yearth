@@ -296,11 +296,14 @@ def main() -> None:
     schedule = plan(date.fromisoformat(args.launch), args.days, args.practice)
     SCHEDULE_PATH.parent.mkdir(parents=True, exist_ok=True)
     SCHEDULE_PATH.write_text(json.dumps(schedule, indent=2))
+    # outages are history, not something the planner can derive: carry them over from the file being replaced
+    pauses = json.loads(WEB_SCHEDULE_PATH.read_text()).get("pauses", []) if WEB_SCHEDULE_PATH.exists() else []
     # the web app only needs the counts and the launch day, and bundles them (no extra request)
     WEB_SCHEDULE_PATH.write_text(
         json.dumps(
             {
                 "launch": schedule["launch"],
+                "pauses": pauses,
                 "years": schedule["years"],
                 "daily": len(schedule["daily"]),
                 "practice": [p["n"] for p in schedule["practice"]],

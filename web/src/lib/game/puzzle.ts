@@ -13,7 +13,7 @@ const PRACTICE_NUMBER_START = 1001;
 // The daily puzzle rolls over at midnight US Eastern (EST in winter, EDT in summer), so everyone
 // gets the same puzzle on the same calendar day, as seen from New York.
 const ROLLOVER_ZONE = 'America/New_York';
-// Puzzle #1's calendar day, in that zone. Puzzle number = days since launch + 1.
+// Puzzle #1's calendar day, in that zone. Puzzle number = days since launch + 1, minus any paused days.
 
 /** The calendar date (y, m, d) it currently is in the rollover zone. */
 function easternDate(now: Date): { year: number; month: number; day: number } {
@@ -27,14 +27,32 @@ function easternDate(now: Date): { year: number; month: number; day: number } {
   return { year: get('year'), month: get('month'), day: get('day') };
 }
 
-/** Today's puzzle number (rolls over at midnight US Eastern). */
-export function todaysPuzzleNumber(now = new Date(), launchDay = schedule.launch): number {
+/** A run of calendar days (inclusive, US Eastern) the site was down: no puzzle was served, so none is used up. */
+export interface Pause {
+  from: string;
+  to: string;
+}
+const PAUSES: Pause[] = (schedule as { pauses?: Pause[] }).pauses ?? [];
+
+const utcDay = (iso: string): number => {
+  const [y, m, d] = iso.split('-').map(Number);
+  return Date.UTC(y, m - 1, d);
+};
+
+/** Today's puzzle number (rolls over at midnight US Eastern). Paused days are skipped: the number picks up
+ * where it left off, so nobody loses the puzzles that fell inside an outage. */
+export function todaysPuzzleNumber(now = new Date(), launchDay = schedule.launch, pauses: Pause[] = PAUSES): number {
   const { year, month, day } = easternDate(now);
-  const [ly, lm, ld] = launchDay.split('-').map(Number);
   // compare calendar days via UTC midnights, which are always exactly 24h apart (no DST in the way)
   const today = Date.UTC(year, month - 1, day);
-  const launch = Date.UTC(ly, lm - 1, ld);
-  return Math.max(1, Math.round((today - launch) / 86_400_000) + 1);
+  const launch = utcDay(launchDay);
+  let skipped = 0;
+  for (const p of pauses) {
+    const from = utcDay(p.from);
+    const to = Math.min(utcDay(p.to), today);
+    if (to >= from) skipped += Math.round((to - from) / 86_400_000) + 1;
+  }
+  return Math.max(1, Math.round((today - launch) / 86_400_000) + 1 - skipped);
 }
 
 /** Which puzzle file a number lives in. Daily numbers past the last scheduled one start over from #1
