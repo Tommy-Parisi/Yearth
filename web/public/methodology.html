@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data sources and methodology - Yearth</title>
+<meta name="description" content="How Yearth turns dated historical borders into a daily puzzle: data sources, cleaning, how the answer window is found, and known limits.">
+<meta name="theme-color" content="#080616">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<style>
+  @font-face{font-family:'Cinzel';src:url('./fonts/cinzel-latin.woff2') format('woff2');font-weight:400 900;font-display:swap}
+  :root{color-scheme:dark;--bg:#080616;--bar:#080616;--line:#2a2e86;--accent:#2f2fe4;--accent-bright:#9aa0ff;--text:#e8eaf8}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,'Segoe UI',sans-serif}
+  .top{background:var(--bar);border-bottom:1px solid var(--line);padding:.95rem 1rem .7rem;text-align:center}
+  .mark{font-family:'Cinzel','Palatino Linotype',Georgia,serif;font-weight:700;font-size:1.6rem;letter-spacing:.34em;padding-left:.34em;margin:0;color:var(--text);text-decoration:none;display:inline-block;text-shadow:0 2px 0 rgba(0,0,0,.25)}
+  .mark b{color:var(--accent-bright);font-weight:inherit}
+  .rule{width:8rem;height:1px;margin:.55rem auto 0;background:linear-gradient(90deg,transparent,var(--accent),transparent)}
+  main{max-width:42rem;margin:0 auto;padding:1.6rem 1.25rem 4rem}
+  h1{font-family:'Cinzel','Palatino Linotype',Georgia,serif;font-size:1.5rem;letter-spacing:.06em;margin:.5rem 0 1rem}
+  h2{font-size:1.05rem;margin:2rem 0 .4rem;color:var(--accent-bright);letter-spacing:.02em}
+  a{color:var(--accent-bright)}
+  p,li{opacity:.92}
+  .back{font-size:.9rem}
+  .note{font-size:.85rem;opacity:.65}
+  ul{padding-left:1.2rem}
+</style>
+</head>
+<body>
+<div class="top"><a class="mark" href="./" aria-label="Yearth, back to the game"><b>Y</b>EARTH</a><div class="rule"></div></div>
+<main>
+<p class="back"><a href="./">&larr; Back to the game</a></p>
+<h1>Data sources &amp; methodology</h1>
+<p>Yearth shows a world map as it stood on a hidden date and asks you to name the year. Everything on the globe is drawn from open, dated historical data, and every puzzle is built by a script that anyone could rerun. This page explains how, and where the data is still imperfect.</p>
+
+<h2>1. Dated borders</h2>
+<p>The borders come from <a href="https://www.openhistoricalmap.org/">OpenHistoricalMap</a> (OHM), a community project that records each country as a shape with a start date and an end date. Yearth reads the country-level boundaries (admin level 2) and keeps only elements released under CC0, the public-domain dedication. Anything carrying another license is dropped and logged, and in the current build none were. Each shape is paired with <a href="https://www.wikidata.org/">Wikidata</a>, which supplies names, founding and dissolution dates, and, for colonies and protectorates, which country governed them.</p>
+
+<h2>2. Cleaning the map</h2>
+<p>Raw historical data is never a perfect jigsaw, so each date goes through the same steps before it becomes a globe.</p>
+<ul>
+  <li><strong>Land mask.</strong> Every country is clipped to the coastlines and lakes of <a href="https://www.naturalearthdata.com/">Natural Earth</a>, so borders stop at the shore and no country spills into the sea.</li>
+  <li><strong>Gaps.</strong> A script scans the timeline for dates when land belongs to no entity at all. Small slivers are filled from neighboring shapes. Larger holes are fixed by hand, usually by extending the dates of an entity that ended months before its successor began.</li>
+  <li><strong>Overlaps.</strong> Where two shapes cover the same ground, a small enclave is cut out of its larger neighbor so both stay visible.</li>
+  <li><strong>Hand edits.</strong> Where OHM has no usable shape, we draw one, such as the four occupation zones of Germany from 1945 to 1949. These edits live in plain files in the project and are released as CC0.</li>
+  <li><strong>Precheck.</strong> A date is only eligible for a puzzle if less than one square degree of land would be left uncovered. Dates that fail are never scheduled.</li>
+</ul>
+
+<h2>3. Dashed borders</h2>
+<p>Some borders were never settled: provisional lines, disputed frontiers, interiors nobody had surveyed. These are drawn dashed rather than as solid lines. Each one is backed by a short list of sources in the project data, drawn from Wikipedia articles that were read for research. No text was copied.</p>
+
+<h2>4. How the answer is found</h2>
+<p>A change on the map is any date when a country appears, disappears, is renamed or changes hands. The script lists every such date across the timeline the game covers. For a puzzle's hidden date, the answer is the stretch between the change just before it and the change just after it. Within that window the map looks exactly the same, so any year inside it is correct. Those two bounding changes become the &ldquo;tells&rdquo; you see on the reveal screen, for example &ldquo;South Vietnam becomes the Provisional Revolutionary Government&rdquo;. The wording is generated from the data, not written by hand.</p>
+
+<h2>5. Choosing the puzzles</h2>
+<p>Puzzles are picked by a deterministic scheduler seeded with a fixed value, so the same data always produces the same calendar. It avoids scheduling nearly identical maps within a week of each other and skips dates that fail the coverage check. Each answer ships sealed in the game files, so reading the page source does not hand it over. The daily puzzle changes at midnight US Eastern time, the same moment for everyone.</p>
+
+<h2>6. Scoring</h2>
+<p>You get six guesses. A guess inside the answer window is correct. Otherwise its color says only whether it was far, closer or close, measured in years outside the window. The exact distance is never shown.</p>
+
+<h2>Known limits</h2>
+<ul>
+  <li>The data is volunteer-built, so some entities carry the wrong name or an imprecise date, and a few are missing. When a player reports a mistake, we correct the data and rebuild the affected globes.</li>
+  <li>Globes are simplified for the web, so tiny islands and enclaves can be too small to see.</li>
+  <li>Names follow what the data records. They are not a statement on any contested status.</li>
+</ul>
+
+<h2>Report an error</h2>
+<p>After a game, choose <strong>Is this globe wrong?</strong>. The report arrives with the puzzle number and date, so the exact globe can be found and fixed. For credits and licenses see <a href="./about.html">About &amp; credits</a>.</p>
+
+<p class="note"><a href="./about.html">About</a> &middot; <a href="./privacy.html">Privacy</a></p>
+</main>
+</body>
+</html>

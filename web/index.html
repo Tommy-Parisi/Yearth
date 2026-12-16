@@ -43,7 +43,20 @@
     </style>
   </head>
   <body>
-    <div id="app"></div>
+    <div id="app">
+      <!-- Pre-render shell: read by crawlers and browsers without JavaScript. main.ts clears it before the game mounts. -->
+      <main style="max-width:42rem;margin:0 auto;padding:2rem 1.25rem;color:#e8eaf8;font:16px/1.65 system-ui,sans-serif">
+        <h1>Yearth: name the year from the globe</h1>
+        <p>Yearth is a daily game of borders, names and history. Each puzzle is a globe drawn as it would have been printed on a secret date from the last century or so of history. Spin it, zoom in, read the country names and spot the tells, then name the year in six guesses.</p>
+        <h2>How it works</h2>
+        <p>The answer is a window of time, not a single year: the stretch during which that exact set of borders and names existed. Any year inside the window counts as correct. After each guess the color tells you whether you were far, closer or close, and a new puzzle arrives every day at midnight US Eastern time. Practice mode lets you replay earlier puzzles, and Blank mode removes the labels for a harder game.</p>
+        <h2>What to look for</h2>
+        <p>Colonies that have not yet become countries, empires that have not yet split, capitals that have changed names, and borders drawn dashed because they were still in dispute are all clues. Every globe is built from dated historical boundaries, so a country that appears or vanishes on the map pins the year down.</p>
+        <h2>Where the data comes from</h2>
+        <p>Borders come from OpenHistoricalMap and Wikidata, with coastlines from Natural Earth. Read about <a href="/methodology.html">the data sources and methodology</a>, the <a href="/about.html">credits</a>, or the <a href="/privacy.html">privacy policy</a>.</p>
+        <noscript><p>Yearth needs JavaScript to draw the globe. Please enable it to play.</p></noscript>
+      </main>
+    </div>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
