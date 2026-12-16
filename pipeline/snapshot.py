@@ -25,6 +25,7 @@ from pathlib import Path
 import yaml
 from shapely import make_valid
 from shapely.geometry import MultiPolygon, Polygon, mapping, shape
+from shapely.geometry.base import BaseGeometry
 from shapely.ops import unary_union
 
 ATLAS_DIR = Path(__file__).parent.parent / "data" / "atlas"
@@ -50,7 +51,7 @@ def parse_date(s: str) -> tuple[int, int, int]:
 
 def load_overrides() -> dict:
     """data/overrides.yaml: hand fixes for holes and errors in OHM (spec:
-    "hide/merge entities"). Sections: extend_validity, hide,
+    "hide/merge entities"). Sections: extend_validity, hide, rename, cut,
     fill_from_natural_earth -- see the file for what each is for."""
     if not OVERRIDES_PATH.exists():
         return {}
@@ -92,6 +93,16 @@ def _synthetic_fill(spec: dict, features_by_id: dict[str, dict]) -> dict:
     }
 
 
+def _cut_out(geometry: dict, entity_ids: list[str]) -> BaseGeometry:
+    """`geometry` minus the polygons of the given atlas entities. For entities OHM draws on top of another
+    country's shape (Manchukuo inside China): left overlapping, the globe export keeps only one of them."""
+    geom = make_valid(shape(geometry))
+    for entity_id in entity_ids:
+        other = json.loads((ATLAS_DIR / f"{entity_id.removeprefix('ohm:')}.geojson").read_text())
+        geom = geom.difference(make_valid(shape(other["geometry"])))
+    return geom
+
+
 def _fill_small_holes(geom, max_hole_area: float):
     """Drops interior rings smaller than `max_hole_area` sq deg from a (Multi)Polygon."""
     polys = getattr(geom, "geoms", [geom])
@@ -105,6 +116,8 @@ def iter_atlas_features() -> Iterator[dict]:
     overrides = load_overrides()
     validity = {o["entity_id"]: o for o in overrides.get("extend_validity", [])}
     hidden = set(overrides.get("hide", []))
+    renames = {r["entity_id"]: r["name"] for r in overrides.get("rename", [])}
+    cuts = {e: spec["subtract_entities"] for spec in overrides.get("cut", []) for e in spec["entity_ids"]}
     hole_fills = {e: spec["max_hole_area"] for spec in overrides.get("fill_holes", []) for e in spec["entity_ids"]}
     fills = overrides.get("fill_from_natural_earth", [])
     needed_for_subtraction = {
@@ -121,6 +134,10 @@ def iter_atlas_features() -> Iterator[dict]:
             continue
         if entity_id in hole_fills:
             feature["geometry"] = mapping(_fill_small_holes(shape(feature["geometry"]), hole_fills[entity_id]))
+        if entity_id in renames:
+            feature["properties"]["name"] = renames[entity_id]
+        if entity_id in cuts:
+            feature["geometry"] = mapping(_cut_out(feature["geometry"], cuts[entity_id]))
         override = validity.get(entity_id)
         if override:
             for key in ("valid_from", "valid_to"):

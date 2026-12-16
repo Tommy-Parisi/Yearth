@@ -5,6 +5,8 @@
 # Sections:
 #   extend_validity           change an entity's dates to cover a hole/overlap in OHM
 #   hide                      drop an entity entirely
+#   cut                       subtract one entity's shape from others it is drawn on top of
+#   rename                    change an entity's display name (OHM mislabels some)
 #   fill_holes                fill an entity's interior holes smaller than `max_hole_area` sq deg
 #   fill_from_natural_earth   synthetic entity where OHM has no usable polygon. Geometry
 #                             comes from either `ne_names` (today's Natural Earth outline)
@@ -207,6 +209,27 @@ hide:
   # condominium, they can come back from mapshaper's cleanup with an inverted ring.
   - "ohm:2694422"   # "Boundary  Finland-USSR 1917-1940, 1944"
   - "ohm:2694430"   # "Граница СССР-Финляндия"
+
+rename:
+  # OHM labels every Nigerian state from 1963 to 1975 "First Nigerian Republic", but the Republic ended
+  # in the January 1966 coup (https://en.wikipedia.org/wiki/First_Nigerian_Republic). From then until
+  # 1979 Nigeria was under the Federal Military Government, the name OHM already uses for 1966-01-15
+  # .. 07-28 and 1975-07-30 .. 1979. Reported by a player (globe 1975-05-28).
+  - entity_id: "ohm:2828656"   # 1966-07-28 .. 1967-05-30
+    name: "Federal Military Government of Nigeria"
+  - entity_id: "ohm:2828655"   # 1967-05-30 .. 1970-01-15 (civil war)
+    name: "Federal Military Government of Nigeria"
+  - entity_id: "ohm:2828653"   # 1970-01-15 .. 1971-08-26
+    name: "Federal Military Government of Nigeria"
+  - entity_id: "ohm:2886193"   # 1971-08-26 .. 1975-07-30
+    name: "Federal Military Government of Nigeria"
+
+cut:
+  # OHM draws Manchukuo (1932-1945-08-17) as its own country, but every China polygon of those years
+  # still covers all of Manchuria, so the two overlap completely and the globe export drops the
+  # later one: no globe from 1932 to 1945 showed Manchukuo. Found from a player report (globe 1935-06-09).
+  - entity_ids: ["ohm:2889460", "ohm:2694471", "ohm:2948950", "ohm:2948949"]   # China 1930-1935, 1935-38, 1938-39, 1939-45
+    subtract_entities: ["ohm:2885965"]
 
 fill_from_natural_earth:
   # Germany under four-power occupation. OHM only has the American and British
