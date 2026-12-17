@@ -8,6 +8,7 @@
   import type { ReportContext } from './lib/feedback/report';
   import { practicePool, randomPracticePuzzleNumber, todaysPuzzleNumber } from './lib/game/puzzle';
   import { gameStatusAfter } from './lib/game/logic';
+  import { reportPractice } from './lib/stats/events';
   import { loadPracticeSeen, loadTodayProgress, markPracticeSeen } from './lib/stats/local';
 
   type Mode = 'daily' | 'practice';
@@ -72,6 +73,9 @@
   }
 
   function startPractice() {
+    // pickPractice also runs at page load to pre-pick a globe, so the count is taken here, where a round really begins
+    const saved = loadTodayProgress(todaysPuzzleNumber());
+    reportPractice('practice_start', saved && gameStatusAfter(saved.guesses) !== 'playing' ? 'after-daily' : 'daily-unplayed');
     practiceNumber = pickPractice(practiceNumber);
     mode = 'practice';
     nonce++;

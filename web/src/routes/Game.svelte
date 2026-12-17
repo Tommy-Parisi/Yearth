@@ -8,7 +8,8 @@
   import type { ReportContext } from '../lib/feedback/report';
   import { loadPuzzle } from '../lib/game/puzzle';
   import type { Guess, Puzzle } from '../lib/game/types';
-  import { loadTodayProgress, recordResult, saveTodayProgress } from '../lib/stats/local';
+  import { loadStats, loadTodayProgress, recordResult, saveTodayProgress } from '../lib/stats/local';
+  import { reportFinish, reportOnce, reportPractice, reportStart } from '../lib/stats/events';
   import { fetchGlobalStats, percentileFasterThan, type GlobalStats } from '../lib/stats/global';
 
   let {
@@ -31,6 +32,9 @@
     onRoundChange?: (inRound: boolean) => void;
   } = $props();
 
+  // with only a handful of finishers a percentage means nothing, so the comparison waits for a few more
+  const MIN_PLAYERS_TO_COMPARE = 10;
+
   const currentYear = new Date().getFullYear();
 
   let puzzle = $state<Puzzle | null>(null);
@@ -39,6 +43,8 @@
   let guesses = $state<Guess[]>([]);
   let guessInput = $state(Math.round((MIN_YEAR + currentYear) / 2));
   let resultRecorded = $state(false);
+  // when this page saw the first guess; stays null for a game reloaded half way, so no time is reported for it
+  let roundStartedAt: number | null = null;
   let globalStats = $state<GlobalStats | null>(null);
   let copied = $state(false);
   let shareFallback = $state<string | null>(null);
@@ -71,6 +77,7 @@
     blankMode = practice ? untrack(() => practiceBlank) : null;
     guesses = [];
     resultRecorded = false;
+    roundStartedAt = null;
     globalStats = null;
     copied = false;
     shareFallback = null;
@@ -95,7 +102,17 @@
     if (gameOver && !resultRecorded) {
       resultRecorded = true;
       if (!practice) {
+        const gamesBefore = loadStats().played;
         recordResult(puzzleNumber, status === 'won', guesses.length);
+        reportFinish(puzzleNumber, {
+          guesses,
+          won: status === 'won',
+          gamesBefore,
+          blank: blankMode ?? false,
+          elapsedMs: roundStartedAt === null ? null : Date.now() - roundStartedAt,
+        });
+      } else {
+        reportPractice('practice_finish', status === 'won' ? 'win' : 'loss');
       }
       fetchGlobalStats(puzzleNumber).then((s) => (globalStats = s));
     }
@@ -140,6 +157,10 @@
   function submitGuess() {
     if (!puzzle || gameOver || blankMode === null || !validGuess) return;
     const guess = evaluateGuess(guessInput, puzzle.window, currentYear);
+    if (guesses.length === 0) {
+      roundStartedAt = Date.now();
+      if (!practice) reportStart(puzzleNumber);
+    }
     guesses = [...guesses, guess];
     if (guess.band === 'hit') {
       // celebrate only a win made right now, never one reloaded from saved progress
@@ -172,6 +193,7 @@
   }
 
   function markCopied() {
+    if (!practice) reportOnce('share', puzzleNumber, 'copied');
     copied = true;
     shareFallback = null;
     setTimeout(() => (copied = false), 2000);
@@ -185,6 +207,7 @@
       try {
         // the link goes in its own field: iOS drops a bare link from the text, but attaches `url` properly
         await navigator.share({ text: shareText(puzzle.n, guesses, blankMode ?? false), url: SITE_URL });
+        if (!practice) reportOnce('share', puzzleNumber, 'native');
         return;
       } catch (e) {
         if (e instanceof DOMException && e.name === 'AbortError') return; // they closed the sheet
@@ -203,6 +226,7 @@
       return;
     }
     // nothing worked: show the text so it can be copied by hand
+    if (!practice) reportOnce('share', puzzleNumber, 'fallback');
     shareFallback = text;
   }
 
@@ -224,6 +248,7 @@
 
   function reportGlobe() {
     if (!puzzle) return;
+    reportOnce('report', puzzleNumber, 'clicked');
     onReportGlobe?.({
       kind: 'globe',
       puzzleNumber,
@@ -301,14 +326,11 @@
                 {/each}
               </ul>
 
-              {#if globalStats}
+              {#if globalStats && globalStats.totalPlayers >= MIN_PLAYERS_TO_COMPARE}
                 {@const pct = status === 'won' ? percentileFasterThan(globalStats, guesses.length) : null}
-                <p class="global-stats">
-                  {globalStats.totalPlayers} players so far
-                  {#if pct !== null}
-                    &mdash; you beat {pct}% of them
-                  {/if}
-                </p>
+                {#if pct !== null}
+                  <p class="global-stats">You beat {pct}% of players</p>
+                {/if}
               {/if}
 
               <div class="reveal-actions">

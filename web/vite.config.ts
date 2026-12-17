@@ -16,8 +16,8 @@ const CSP = [
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data:",
   "font-src 'self'",
-  // Cloudflare Web Analytics sends its page-view beacon here
-  "connect-src 'self' https://cloudflareinsights.com",
+  // Cloudflare Web Analytics sends its page-view beacon here; the stats worker takes anonymous play counts
+  "connect-src 'self' https://cloudflareinsights.com https://yearth-stats.yearthfun.workers.dev",
   "manifest-src 'self'",
   "object-src 'none'",
   "base-uri 'self'",
