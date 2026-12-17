@@ -125,6 +125,21 @@
   <footer>
     <a href="./about.html" target="_blank" rel="noopener">About &amp; credits</a>
     <a href="./privacy.html" target="_blank" rel="noopener">Privacy</a>
+    <!-- Real, readable text about the game that stays in the page (search engines read the rendered page, and the
+         game replaces the static text in index.html). Styled like the links beside it and closed until opened. -->
+    <details class="what">
+      <summary>What is Yearth?</summary>
+      <div class="what-panel">
+        <p>
+          Yearth is a daily game of borders, names and history. Each puzzle is a globe drawn as it would have been printed on a secret date.
+          Spin it, zoom in, read the country names and spot the tells, then name the year in six guesses. Any year inside the correct window wins.
+        </p>
+        <p>
+          The borders come from OpenHistoricalMap (CC0) and Wikidata. See <a href="./methodology.html" target="_blank" rel="noopener">how the globes are made</a>
+          or <a href="./about.html" target="_blank" rel="noopener">the credits</a>.
+        </p>
+      </div>
+    </details>
   </footer>
 
   {#if showStats}
@@ -266,6 +281,48 @@
     text-decoration: underline;
   }
   footer a:hover {
+    opacity: 0.9;
+  }
+  /* not positioned itself: the panel is placed against the footer, so it stays centred on the page */
+  .what {
+    pointer-events: auto;
+  }
+  .what summary {
+    list-style: none;
+    cursor: pointer;
+    opacity: 0.55;
+    text-decoration: underline;
+  }
+  .what summary::-webkit-details-marker {
+    display: none;
+  }
+  .what summary:hover,
+  .what[open] summary {
+    opacity: 0.9;
+  }
+  /* opens upward over the page, so the footer never grows */
+  .what-panel {
+    position: absolute;
+    bottom: calc(100% + 0.6rem);
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(26rem, 92vw);
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: rgba(8, 6, 22, 0.97); /* near solid, so the game behind it doesn't show through the text */
+    color: var(--text-dim);
+    font-size: 0.8rem;
+    line-height: 1.45;
+    text-align: left;
+  }
+  .what-panel p {
+    margin: 0 0 0.5rem;
+  }
+  .what-panel p:last-child {
+    margin: 0;
+  }
+  .what-panel a {
     opacity: 0.9;
   }
 </style>
