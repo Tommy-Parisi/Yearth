@@ -13,7 +13,7 @@
     <meta name="google-adsense-account" content="ca-pub-5541224464735251" />
     <meta name="theme-color" content="#080616" />
     <meta name="color-scheme" content="dark" />
-    <title>Yearth</title>
+    <title>Yearth: the daily history globe game</title>
     <meta
       name="description"
       content="A daily game: spin a globe drawn as it was printed on a secret date and name the year from its borders and names in six guesses."
@@ -28,6 +28,38 @@
     <meta property="og:url" content="%VITE_SITE_URL%/" />
     <meta property="og:image" content="%VITE_SITE_URL%/og-image.png" />
     <link rel="canonical" href="%VITE_SITE_URL%/" />
+    <!-- Structured data: tells search engines what this page is. A data block, not a script, so the CSP leaves it alone. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "%VITE_SITE_URL%/#website",
+            "name": "Yearth",
+            "url": "%VITE_SITE_URL%/",
+            "inLanguage": "en"
+          },
+          {
+            "@type": "VideoGame",
+            "@id": "%VITE_SITE_URL%/#game",
+            "name": "Yearth",
+            "url": "%VITE_SITE_URL%/",
+            "description": "A daily game: spin a globe drawn as it was printed on a secret date and name the year from its borders and names in six guesses.",
+            "genre": ["Puzzle", "Trivia", "History"],
+            "gamePlatform": "Web browser",
+            "applicationCategory": "Game",
+            "operatingSystem": "Any",
+            "playMode": "SinglePlayer",
+            "inLanguage": "en",
+            "isAccessibleForFree": true,
+            "image": "%VITE_SITE_URL%/og-image.png",
+            "isPartOf": { "@id": "%VITE_SITE_URL%/#website" },
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+          }
+        ]
+      }
+    </script>
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="preload" href="/fonts/cinzel-latin.woff2" as="font" type="font/woff2" crossorigin />
     <style>
