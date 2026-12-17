@@ -74,12 +74,34 @@
       body {
         background: #080616;
       }
+      /* The text below is for search engines, screen readers and visitors without JavaScript. With JavaScript on, the
+         game replaces it within moments, so it is kept out of sight rather than flashing on screen first. */
+      .shell {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+      }
     </style>
+    <noscript>
+      <style>
+        .shell {
+          position: static;
+          width: auto;
+          height: auto;
+          overflow: visible;
+          clip-path: none;
+          white-space: normal;
+        }
+      </style>
+    </noscript>
   </head>
   <body>
     <div id="app">
       <!-- Pre-render shell: read by crawlers and browsers without JavaScript. main.ts clears it before the game mounts. -->
-      <main style="max-width:42rem;margin:0 auto;padding:2rem 1.25rem;color:#e8eaf8;font:16px/1.65 system-ui,sans-serif">
+      <main class="shell" style="max-width:42rem;margin:0 auto;padding:2rem 1.25rem;color:#e8eaf8;font:16px/1.65 system-ui,sans-serif">
         <h1>Yearth: name the year from the globe</h1>
         <p>Yearth is a daily game of borders, names and history. Each puzzle is a globe drawn as it would have been printed on a secret date from the last century or so of history. Spin it, zoom in, read the country names and spot the tells, then name the year in six guesses.</p>
         <h2>How it works</h2>
