@@ -10,6 +10,7 @@
   import type { Guess, Puzzle } from '../lib/game/types';
   import { loadStats, loadTodayProgress, recordResult, saveTodayProgress } from '../lib/stats/local';
   import { reportFinish, reportOnce, reportPractice, reportStart } from '../lib/stats/events';
+  import GuessChart from '../lib/stats/GuessChart.svelte';
   import { fetchGlobalStats, percentileFasterThan, type GlobalStats } from '../lib/stats/global';
 
   let {
@@ -329,8 +330,9 @@
               {#if globalStats && globalStats.totalPlayers >= MIN_PLAYERS_TO_COMPARE}
                 {@const pct = status === 'won' ? percentileFasterThan(globalStats, guesses.length) : null}
                 {#if pct !== null}
-                  <p class="global-stats">You beat {pct}% of players</p>
+                  <p class="global-stats">You beat <strong>{pct}%</strong> of players</p>
                 {/if}
+                <GuessChart stats={globalStats} mine={status === 'won' ? guesses.length : 'loss'} />
               {/if}
 
               <div class="reveal-actions">
@@ -644,9 +646,13 @@
     color: inherit;
   }
   .global-stats {
-    margin: 0;
-    font-size: 0.8rem;
-    opacity: 0.7;
+    margin: 0.3rem 0 0;
+    font-size: 1.35rem;
+    font-weight: 600;
+  }
+  .global-stats strong {
+    color: var(--accent-bright);
+    font-size: 1.6rem;
   }
 
   /* On a phone the slider gets a full-width row of its own: squeezed beside the box and button it
