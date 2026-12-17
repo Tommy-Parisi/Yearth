@@ -1,0 +1,10 @@
+name = "yearth-stats"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+preview_urls = false
+
+# D1 binding filled in after `wrangler d1 create yearth-stats`
+[[d1_databases]]
+binding = "DB"
+database_name = "yearth-stats"
+database_id = "8aa21d99-bd50-4042-82d8-0a8f8481a48e"
