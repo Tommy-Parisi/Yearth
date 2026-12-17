@@ -3,7 +3,11 @@ import { groupCounters, parseEvent, publicStats, summarize, type Row } from './e
 interface Env {
   DB: D1Database;
   ADMIN_TOKEN: string;
+  /** per-visitor limit on POST /event, set in wrangler.toml */
+  LIMITER: { limit(options: { key: string }): Promise<{ success: boolean }> };
 }
+
+const MAX_BODY_BYTES = 1000;
 
 const ALLOWED_ORIGINS = new Set(['https://yearth.fun', 'https://www.yearth.fun', 'http://localhost:5173', 'http://localhost:4173']);
 
@@ -13,7 +17,7 @@ function cors(req: Request): Record<string, string> {
 }
 
 const json = (req: Request, body: unknown, status = 200, extra: Record<string, string> = {}) =>
-  new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json', ...cors(req), ...extra } });
+  new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json', 'X-Content-Type-Options': 'nosniff', ...cors(req), ...extra } });
 
 function timingSafeEqual(a: string, b: string): boolean {
   const enc = new TextEncoder();
@@ -35,9 +39,16 @@ export default {
       // Only the game's own pages may report. This is not security (a script can fake the header), it just
       // keeps stray browser traffic out; the payload checks below are what bound the damage.
       if (!ALLOWED_ORIGINS.has(req.headers.get('Origin') ?? '')) return json(req, { error: 'origin' }, 403);
+      // A real report is a couple of hundred bytes. Refuse anything bigger before reading it.
+      if (Number(req.headers.get('Content-Length') ?? 0) > MAX_BODY_BYTES) return json(req, { error: 'too large' }, 413);
+      // Per visitor, so a script can't flood the database (and use up its free daily write allowance).
+      const { success } = await env.LIMITER.limit({ key: req.headers.get('CF-Connecting-IP') ?? 'unknown' });
+      if (!success) return json(req, { error: 'slow down' }, 429, { 'Retry-After': '60' });
       let raw: unknown;
       try {
-        raw = JSON.parse((await req.text()).slice(0, 1000));
+        const text = await req.text();
+        if (text.length > MAX_BODY_BYTES) return json(req, { error: 'too large' }, 413);
+        raw = JSON.parse(text);
       } catch {
         return json(req, { error: 'bad json' }, 400);
       }

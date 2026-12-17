@@ -8,3 +8,11 @@ preview_urls = false
 binding = "DB"
 database_name = "yearth-stats"
 database_id = "8aa21d99-bd50-4042-82d8-0a8f8481a48e"
+
+# At most 30 reports a minute from one address. A real session sends well under ten.
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "1001"
+  [ratelimits.simple]
+  limit = 30
+  period = 60
