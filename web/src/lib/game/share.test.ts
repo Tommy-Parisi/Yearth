@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { shareMessage, shareText } from './share';
+import { challengeLine, shareBody, shareMessage, shareText } from './share';
 import type { Guess } from './types';
 
 describe('shareText', () => {
@@ -42,9 +42,53 @@ describe('shareText', () => {
   });
 });
 
+describe('streak in the result line', () => {
+  const win: Guess[] = [{ year: 1977, band: 'hit', direction: null }];
+  it('shows a streak of two or more after the score', () => {
+    expect(shareText(35, win, false, 4)).toBe('Yearth #35 1/6 🔥4\n🟩🎉');
+  });
+  it('leaves out a streak of one day, or none', () => {
+    expect(shareText(35, win, false, 1)).toBe('Yearth #35 1/6\n🟩🎉');
+    expect(shareText(35, win, false, 0)).toBe('Yearth #35 1/6\n🟩🎉');
+  });
+  it('never shows a streak on a loss', () => {
+    const loss: Guess[] = Array.from({ length: 6 }, (): Guess => ({ year: 1900, band: 'cold', direction: 'later' }));
+    expect(shareText(35, loss, false, 4)).toMatch(/^Yearth #35 X\/6\n/);
+  });
+  it('sits before the blank-mode star', () => {
+    expect(shareText(35, win, true, 3)).toContain('1/6 🔥3 ★ (No labels)');
+  });
+});
+
+describe('challengeLine', () => {
+  it('invites a friend to beat a win, and says the daily globe is shared', () => {
+    expect(challengeLine(true)).toBe('Same globe for everyone. Can you beat me?');
+  });
+  it('does not claim a practice globe is shared', () => {
+    expect(challengeLine(true, true)).toBe('Can you beat me?');
+  });
+  it('is a dare after a loss', () => {
+    expect(challengeLine(false)).toBe('This globe beat me. Think you can name the year?');
+  });
+});
+
 describe('shareMessage', () => {
-  it('ends with the site link on its own line', () => {
-    const guesses: Guess[] = [{ year: 1977, band: 'hit', direction: null }];
-    expect(shareMessage(1, guesses, false, 'https://yearth.fun')).toBe('Yearth #1 1/6\n🟩🎉\nhttps://yearth.fun');
+  const guesses: Guess[] = [
+    { year: 1960, band: 'hot', direction: 'later' },
+    { year: 1962, band: 'warm', direction: 'earlier' },
+    { year: 1977, band: 'hit', direction: null },
+  ];
+  it('is the result, the challenge line, then the bare site link', () => {
+    expect(shareMessage(35, guesses, false, { streak: 4 }, 'yearth.fun')).toBe(
+      'Yearth #35 3/6 🔥4\n🟨⬆️\n🟧⬇️\n🟩🎉\nSame globe for everyone. Can you beat me?\nyearth.fun',
+    );
+  });
+  it('drops the streak for a practice globe', () => {
+    expect(shareMessage(3, guesses, false, { streak: 4, practice: true }, 'yearth.fun')).toBe(
+      'Yearth #3 3/6\n🟨⬆️\n🟧⬇️\n🟩🎉\nCan you beat me?\nyearth.fun',
+    );
+  });
+  it('shareBody leaves the link off, for the share sheet that attaches it separately', () => {
+    expect(shareBody(35, guesses, false)).not.toMatch(/yearth\.fun/);
   });
 });

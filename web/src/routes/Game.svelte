@@ -4,7 +4,8 @@
   import Confetti from '../lib/game/Confetti.svelte';
   import AdSlot from '../lib/ads/AdSlot.svelte';
   import { evaluateGuess, gameStatusAfter, MAX_GUESSES, MIN_YEAR, validYearRange } from '../lib/game/logic';
-  import { shareMessage, shareText, SITE_URL, BAND_BLOCK, DIRECTION_ARROW, HIT_MARK } from '../lib/game/share';
+  import { shareBody, shareMessage, SITE_URL, BAND_BLOCK, DIRECTION_ARROW, HIT_MARK, MIN_SHARED_STREAK } from '../lib/game/share';
+  import NextGlobe from '../lib/game/NextGlobe.svelte';
   import type { ReportContext } from '../lib/feedback/report';
   import { loadPuzzle } from '../lib/game/puzzle';
   import type { Guess, Puzzle } from '../lib/game/types';
@@ -52,6 +53,13 @@
   let dockH = $state(0); // height of the floating bottom panel, so the globe centers itself above it
   let globe = $state<{ spin: () => void; refit: () => void } | null>(null);
   let confettiShots = $state(0);
+  // the daily streak as of this result, for the results line and the shared text
+  let streak = $state(0);
+  // the "next globe" frost over the globe once the daily is done; it waits for the win to be enjoyed first
+  let showNext = $state(false);
+  let nextTimer: ReturnType<typeof setTimeout> | undefined;
+  // true once a guess has been made on this page, as opposed to a finished game reloaded from saved progress
+  let guessedHere = false;
 
   const status = $derived(gameStatusAfter(guesses));
   const gameOver = $derived(status !== 'playing');
@@ -78,6 +86,10 @@
     blankMode = practice ? untrack(() => practiceBlank) : null;
     guesses = [];
     resultRecorded = false;
+    streak = 0;
+    showNext = false;
+    clearTimeout(nextTimer);
+    guessedHere = false;
     roundStartedAt = null;
     globalStats = null;
     copied = false;
@@ -104,7 +116,9 @@
       resultRecorded = true;
       if (!practice) {
         const gamesBefore = loadStats().played;
-        recordResult(puzzleNumber, status === 'won', guesses.length);
+        streak = recordResult(puzzleNumber, status === 'won', guesses.length).currentStreak;
+        // a game finished just now holds the frost back long enough to enjoy the win (the globe spins, confetti falls)
+        nextTimer = setTimeout(() => (showNext = true), guessedHere ? 2200 : 0);
         reportFinish(puzzleNumber, {
           guesses,
           won: status === 'won',
@@ -158,6 +172,7 @@
   function submitGuess() {
     if (!puzzle || gameOver || blankMode === null || !validGuess) return;
     const guess = evaluateGuess(guessInput, puzzle.window, currentYear);
+    guessedHere = true;
     if (guesses.length === 0) {
       roundStartedAt = Date.now();
       if (!practice) reportStart(puzzleNumber);
@@ -202,12 +217,13 @@
 
   async function copyShare() {
     if (!puzzle) return;
-    const text = shareMessage(puzzle.n, guesses, blankMode ?? false);
+    const options = { streak, practice };
+    const text = shareMessage(puzzle.n, guesses, blankMode ?? false, options);
     // On a phone the native share sheet is the natural thing (and works without clipboard permission)
     if (typeof navigator.share === 'function' && window.matchMedia('(pointer: coarse)').matches) {
       try {
         // the link goes in its own field: iOS drops a bare link from the text, but attaches `url` properly
-        await navigator.share({ text: shareText(puzzle.n, guesses, blankMode ?? false), url: SITE_URL });
+        await navigator.share({ text: shareBody(puzzle.n, guesses, blankMode ?? false, options), url: SITE_URL });
         if (!practice) reportOnce('share', puzzleNumber, 'native');
         return;
       } catch (e) {
@@ -276,6 +292,9 @@
       {#if wide}<AdSlot slot="side-left" variant="side" />{/if}
       <div class="stage">
         <Globe bind:this={globe} topoUrl={puzzle.globe} dashedUrl={puzzle.undefined_borders} showNames={blankMode !== true} pageScrolls={gameOver} />
+        {#if !practice && gameOver && showNext}
+          <NextGlobe won={status === 'won'} {streak} onPractice={onNext} onDismiss={() => (showNext = false)} />
+        {/if}
       </div>
       {#if wide}<AdSlot slot="side-right" variant="side" />{/if}
     </div>
@@ -314,6 +333,9 @@
             {@const [first, last] = validYearRange(puzzle.window, currentYear)}
             <div class="reveal">
               <p class="result">{status === 'won' ? 'Solved!' : 'Out of guesses'}</p>
+              {#if !practice && status === 'won' && streak >= MIN_SHARED_STREAK}
+                <p class="streak">🔥 {streak}-day streak</p>
+              {/if}
               <p class="window">
                 {#if first === last}Correct: {first}{:else}Correct: any year {first}&ndash;{last}{/if}
               </p>
@@ -336,9 +358,11 @@
               {/if}
 
               <div class="reveal-actions">
-                <button class="share" onclick={copyShare}>{copied ? 'Copied!' : 'Share result'}</button>
-                {#if onNext}
-                  <button class="share secondary" onclick={onNext}>{practice ? 'Next globe' : 'Play practice'}</button>
+                <button class="share share-main" onclick={copyShare}>{copied ? 'Copied!' : 'Share result'}</button>
+                {#if !practice}
+                  <p class="share-hint">Everyone gets the same globe today. Send it to a friend.</p>
+                {:else if onNext}
+                  <button class="share secondary" onclick={onNext}>Next globe</button>
                 {/if}
               </div>
               {#if shareFallback}
@@ -450,6 +474,7 @@
   .stage {
     flex: 1;
     min-width: 0;
+    position: relative; /* the "next globe" frost sits over the globe only, not the side ads */
   }
   .loading,
   .error {
@@ -606,7 +631,31 @@
   }
   .reveal-actions {
     display: flex;
+    flex-direction: column;
+    align-items: center;
     gap: 0.5rem;
+    width: 100%;
+    margin-top: 0.4rem;
+  }
+  /* the one thing worth doing on this screen: sharing brings in the next players */
+  .share.share-main {
+    width: min(24rem, 100%);
+    padding: 0.95rem 1.5rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    border-radius: 8px;
+    background: var(--accent);
+    box-shadow: 0 0 0 1px var(--accent-bright), 0 6px 22px rgba(47, 47, 228, 0.5);
+  }
+  .share-hint {
+    margin: 0;
+    font-size: 0.8rem;
+    opacity: 0.6;
+  }
+  .streak {
+    margin: 0;
+    font-weight: 600;
+    color: var(--accent-bright);
   }
   .share-fallback {
     display: block;
