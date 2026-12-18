@@ -105,9 +105,9 @@
     margin-top: 0.2rem;
     padding: 0.5rem 1.4rem;
     border-radius: 4px;
-    border: 1px solid var(--border);
-    background: transparent;
-    color: var(--text);
+    border: 1px solid var(--accent);
+    background: var(--accent);
+    color: #fff;
     cursor: pointer;
   }
   .dismiss {
