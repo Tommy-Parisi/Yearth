@@ -27,6 +27,24 @@ function easternDate(now: Date): { year: number; month: number; day: number } {
   return { year: get('year'), month: get('month'), day: get('day') };
 }
 
+/** When the next daily puzzle appears (the next midnight US Eastern), as epoch milliseconds, to the second.
+ * Searched for rather than worked out from the clock, so the 23 and 25 hour days around a clock change come out right. */
+export function nextPuzzleTime(now = new Date()): number {
+  const key = (t: number) => {
+    const { year, month, day } = easternDate(new Date(t));
+    return year * 10_000 + month * 100 + day;
+  };
+  const today = key(now.getTime());
+  let lo = now.getTime(); // still today
+  let hi = lo + 26 * 3_600_000; // tomorrow for certain
+  while (hi - lo > 1000) {
+    const mid = Math.floor((lo + hi) / 2);
+    if (key(mid) === today) lo = mid;
+    else hi = mid;
+  }
+  return hi;
+}
+
 /** A run of calendar days (inclusive, US Eastern) the site was down: no puzzle was served, so none is used up. */
 export interface Pause {
   from: string;

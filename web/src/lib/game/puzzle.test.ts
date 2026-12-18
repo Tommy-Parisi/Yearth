@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { DAILY_COUNT, practicePool, randomPracticePuzzleNumber, todaysPuzzleNumber } from './puzzle';
+import { DAILY_COUNT, nextPuzzleTime, practicePool, randomPracticePuzzleNumber, todaysPuzzleNumber } from './puzzle';
 import schedule from './schedule.json';
 
 // the schedule's own launch day is a real calendar date the tests below don't depend on
@@ -99,5 +99,25 @@ describe('randomPracticePuzzleNumber', () => {
   it('starts over once everything has been seen', () => {
     const picked = randomPracticePuzzleNumber({ seen: schedule.practice, now: launchMorning });
     expect(schedule.practice).toContain(picked);
+  });
+});
+
+describe('nextPuzzleTime (the next midnight US Eastern)', () => {
+  const within1s = (t: number, iso: string) => {
+    const want = new Date(iso).getTime();
+    expect(t).toBeGreaterThanOrEqual(want);
+    expect(t - want).toBeLessThanOrEqual(1000);
+  };
+  it('is the coming midnight in winter', () => {
+    within1s(nextPuzzleTime(new Date('2026-12-17T23:00:00-05:00')), '2026-12-18T00:00:00-05:00');
+  });
+  it('is the coming midnight in summer', () => {
+    within1s(nextPuzzleTime(new Date('2026-07-01T09:30:00-04:00')), '2026-07-02T00:00:00-04:00');
+  });
+  it('allows for the 23-hour day when the clocks go forward', () => {
+    within1s(nextPuzzleTime(new Date('2026-03-08T00:30:00-05:00')), '2026-03-09T00:00:00-04:00');
+  });
+  it('allows for the 25-hour day when the clocks go back', () => {
+    within1s(nextPuzzleTime(new Date('2026-11-01T00:30:00-04:00')), '2026-11-02T00:00:00-05:00');
   });
 });
