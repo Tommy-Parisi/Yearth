@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { onMount } from 'svelte';
+  import { onMount, untrack } from 'svelte';
   import {
     geoOrthographic,
     geoPath,
@@ -36,6 +36,7 @@
 
   let spinFn: (() => void) | null = null;
   let refitFn: (() => void) | null = null;
+  let clearLabelFn: (() => void) | null = null;
   let keyControl: ((e: KeyboardEvent) => void) | null = null;
   /** Celebration spin: a few fast turns easing to a stop, while the zoom eases back out to the
    * default view. Grabbing the globe cancels it. */
@@ -53,6 +54,16 @@
   let tooltipY = $state(0);
   // a tap (not a hover) put the label there: it sits above the finger instead of under the cursor
   let tooltipFromTouch = $state(false);
+
+  // The label is pinned to the screen where the finger was. When the round ends the page changes under it
+  // (the results replace the guess bar), so a name tapped mid-round would be left floating over the results.
+  // pageScrolls flips exactly then, and showNames turns off while the "next globe" frost is up: either way the
+  // label and its highlight are cleared.
+  $effect(() => {
+    void pageScrolls;
+    void showNames;
+    untrack(() => clearLabelFn?.());
+  });
 
   const MIN_SCALE_FACTOR = 0.4;
   const MAX_SCALE_FACTOR = 12;
@@ -507,6 +518,12 @@
       });
 
     refitFn = resize;
+    clearLabelFn = () => {
+      if (!hovered && !hoveredName) return;
+      hovered = null;
+      hoveredName = null;
+      scheduleDraw();
+    };
     const resizeObserver = new ResizeObserver(resize);
     resizeObserver.observe(container);
 
@@ -595,7 +612,7 @@
   <canvas bind:this={canvas} aria-hidden="true"></canvas>
 </div>
 
-{#if hoveredName}
+{#if hoveredName && showNames}
   <div
     class="tooltip"
     class:touch={tooltipFromTouch}
