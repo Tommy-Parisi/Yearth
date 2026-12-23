@@ -291,7 +291,7 @@
     <div class="stage-row">
       {#if wide}<AdSlot slot="side-left" variant="side" />{/if}
       <div class="stage">
-        <Globe bind:this={globe} topoUrl={puzzle.globe} dashedUrl={puzzle.undefined_borders} showNames={blankMode !== true} pageScrolls={gameOver} />
+        <Globe bind:this={globe} topoUrl={puzzle.globe} dashedUrl={puzzle.undefined_borders} showNames={blankMode !== true && !(gameOver && showNext)} pageScrolls={gameOver} />
         {#if !practice && gameOver && showNext}
           <NextGlobe won={status === 'won'} {streak} onPractice={onNext} onDismiss={() => (showNext = false)} />
         {/if}

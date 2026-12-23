@@ -54,14 +54,20 @@
 </div>
 
 <style>
+  /* The globe's canvas reaches up behind the floating header (see Globe.svelte's bleed), so the frost reaches up
+     with it: otherwise the band behind the logo and buttons stays sharp. It stays under the header (z-index 5),
+     so the buttons sit sharp and tappable on top of the glass, and the card is padded down clear of them. */
   .frost {
     position: absolute;
-    inset: 0;
+    top: calc(-1 * var(--header-h, 0px));
+    right: 0;
+    bottom: 0;
+    left: 0;
     z-index: 4;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 0.75rem;
+    padding: calc(var(--header-h, 0px) + 0.75rem) 0.75rem 0.75rem;
     overflow-y: auto;
     background: rgba(8, 6, 22, 0.5);
     -webkit-backdrop-filter: blur(14px) saturate(1.2);
